@@ -2,12 +2,12 @@
 const $=s=>document.querySelector(s)
 const $$=s=>[...document.querySelectorAll(s)]
 const art={
-  news:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h5v4H7zM15 8h2m-2 4h2M7 16h10"/>',
-  tools:'<path d="M10 3l2.3 6.7L19 12l-6.7 2.3L10 21l-2.3-6.7L1 12l6.7-2.3zM19 2v5m-2.5-2.5h5M20 16v4m-2-2h4"/>',
+  news:'<rect x="6.5" y="3" width="14" height="17" rx="2"/><path d="M6.5 7.5H4a1 1 0 0 0-1 1V19a2 2 0 0 0 2 2h12M10 7h7v3h-7zm0 6h7m-7 3h5"/>',
+  tools:'<path d="M14.1 6.3 17.7 10l4-4A6 6 0 0 1 14 13.6l-7.6 7.5a2.45 2.45 0 0 1-3.5-3.5l7.55-7.5A6 6 0 0 1 18 2.4z"/>',
   github:'<path d="M9 21v-3.2c-3.8 1.2-4.1-1.4-5.5-2.1M15 21v-3.5c0-1-.3-1.8-.9-2.3 3-.4 6.1-1.5 6.1-6.3 0-1.3-.5-2.4-1.3-3.3.2-.7.4-1.9-.1-3.3 0 0-1-.3-3.5 1.2a12.6 12.6 0 0 0-6.6 0C6.2 2 5.2 2.3 5.2 2.3c-.5 1.4-.3 2.6-.1 3.3a4.9 4.9 0 0 0-1.3 3.3c0 4.8 3.1 5.9 6.1 6.3-.5.4-.9 1.3-.9 2.3"/>',
   papers:'<path d="M4 5c4-2 6-1 8 1 2-2 4-3 8-1v14c-4-2-6-1-8 1-2-2-4-3-8-1zm8 1v14"/>',
   medical:'<path d="M20 13c5-6-2-13-8-7C6 0-1 7 4 13l8 8zM3 12h5l2-3 3 6 2-3h6"/>',
-  bookmark:'<path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.5L5 21z"/>',
+  bookmark:'<path d="m12 2.7 3 6.1 6.7.98-4.85 4.72L18 21.2l-6-3.16-6 3.16 1.15-6.7L2.3 9.78 9 8.8z"/>',
   moon:'<path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/>',
   sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
   search:'<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/>',
@@ -22,8 +22,9 @@ const art={
 const icon=(name,size=18)=>'<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true">'+(art[name]||art.news)+'</svg>'
 const esc=str=>String(str??'').replace(/[&<>"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x]))
 const rich=str=>esc(str).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>')
-const labels={news:'热点新闻',tools:'AI 工具',github:'GitHub 热门',papers:'论文速递',medical:'医疗前沿'}
-const tones={news:'blue',tools:'violet',github:'green',papers:'violet',medical:'amber'}
+const labels={news:'AI 热点新闻',tools:'AI 技能发掘',github:'GitHub 热门 AI 项目',papers:'arXiv AI 论文速递',medical:'医疗诊断学术前沿'}
+const shortLabels={news:'热点',tools:'技能',github:'GitHub',papers:'论文',medical:'医疗'}
+const tones={news:'red',tools:'amber',github:'violet',papers:'teal',medical:'blue'}
 const niceDate=d=>d.replace(/^(\d+)-(\d+)-(\d+)$/,(_,y,m,day)=>y+'年'+(+m)+'月'+(+day)+'日')
 const shortDate=d=>d.replaceAll('-','.')
 const safeLink=url=>{try{const u=new URL(url);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u:null}catch{return null}}
@@ -85,18 +86,17 @@ function toggle(id){
   })
   if(page==='saved'&&!query)render()
 }
-function external(item,long=false){
+function external(item){
   const u=safeLink(item.link)
   if(!u)return ''
-  return '<a href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer" class="source" title="访问来源 · '+esc(u.hostname)+'">'+icon('link',15)+esc(long?'访问来源':u.hostname.replace(/^www\./,''))+'</a>'
+  return '<a href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer" class="source" title="查看原文 · '+esc(u.hostname)+'">'+icon('link',14)+'查看原文</a>'
 }
 function card(item,flat=false){
-  return '<article class="card '+tones[item.key]+'"><div class="cardTop">'+
-    (flat?'<span class="where">'+icon(item.key,16)+esc(labels[item.key])+'<time>'+shortDate(item.date)+'</time></span>':external(item))+
-    savedButton(item.id)+'</div><h3><button data-open="'+esc(item.id)+'">'+esc(item.title)+'</button></h3>'+
+  const meta=flat?'<span class="where">'+icon(item.key,16)+esc(labels[item.key])+'<time>'+shortDate(item.date)+'</time></span>':''
+  return '<article class="card '+tones[item.key]+'">'+meta+savedButton(item.id)+
+    '<h3><button data-open="'+esc(item.id)+'" title="专注阅读">'+esc(item.title)+'</button></h3>'+
     '<p class="summary">'+rich(item.description)+'</p>'+
-    '<div class="take">'+icon('bulb',17)+'<p>'+rich(item.highlight)+'</p></div>'+
-    '<div class="readline"><button data-open="'+esc(item.id)+'">阅读全文</button>'+(flat?external(item):'')+'</div></article>'
+    '<p class="note"><span class="take">'+rich(item.highlight)+'</span> '+external(item)+'</p></article>'
 }
 function showDetail(id){
   const item=byID.get(id)
@@ -121,61 +121,73 @@ function picker(){
 }
 function mast(){
   const r=issues[index]
-  const text=$('#mastText')
-  $('#mast').classList.toggle('small',page!=='daily')
+  const mast=$('#mast')
   if(page==='daily'){
-    text.innerHTML='<div class="eyebrow">DAILY BRIEF<span></span>第 '+(issues.length-index)+' 期</div>'+
-      '<h1 id="mastTitle">'+niceDate(r.date)+'<small>'+esc(r.weekday)+'</small></h1>'+
-      '<div class="dateTools"><button data-issue="'+(index+1)+'" '+(index===issues.length-1?'disabled':'')+'>'+icon('prev',16)+'上一期</button>'+
-      '<button data-picker aria-label="选择日期" title="选择日期">'+icon('calendar',18)+'</button>'+
-      '<button data-issue="'+(index-1)+'" '+(!index?'disabled':'')+'>下一期'+icon('next',16)+'</button>'+
-      (index?'<button class="latest" data-issue="0">最新一期</button>':'')+'</div>'
+    mast.innerHTML='<div class="dateTools">'+
+      '<button aria-label="上一期" title="上一期" data-issue="'+(index+1)+'" '+(index===issues.length-1?'disabled':'')+'>'+icon('prev',18)+'</button>'+
+      '<button data-picker title="选择日期" aria-label="选择日期，'+niceDate(r.date)+' '+esc(r.weekday)+'"><time datetime="'+esc(r.date)+'">'+niceDate(r.date)+'</time> '+esc(r.weekday)+'</button>'+
+      '<button aria-label="下一期" title="下一期" data-issue="'+(index-1)+'" '+(!index?'disabled':'')+'>'+icon('next',18)+'</button></div>'+
+      (index?'<button class="latest" data-issue="0">最新一期</button>':'')
   }else{
-    const archive=page==='archive'
-    text.innerHTML='<div class="eyebrow">'+(archive?'ARCHIVE':'BOOKMARKS')+'</div><h1 id="mastTitle">'+(archive?'往期归档':'我的收藏')+'</h1><p>'+
-    (archive?'共 '+issues.length+' 期简报，收录 '+all.length+' 条内容':'共 '+count()+' 条收藏，保存在当前浏览器中')+'</p>'
+    mast.innerHTML='<button class="back" data-page="daily">'+icon('calendar',17)+'返回简报</button>'
   }
 }
 function groups(items){
   const keys=[...new Set(items.map(x=>x.key))]
   if(category!=='all'&&!keys.includes(category))category='all'
   return ['all',...keys].map(k=>'<button data-filter="'+k+'" aria-pressed="'+(k===category)+'">'+
-    (labels[k]||'全部')+'<span>'+(k==='all'?items.length:items.filter(x=>x.key===k).length)+'</span></button>').join('')
+    (shortLabels[k]||'全部')+'<span>'+(k==='all'?items.length:items.filter(x=>x.key===k).length)+'</span></button>').join('')
 }
 function lane(items,key){
   const title=labels[key]
-  return '<section class="lane '+tones[key]+'"><div class="heading"><span class="badge">'+icon(key,20)+'</span><h2>'+title+'</h2><span class="total">'+items.length+'</span><button class="icon focus" aria-label="单独查看'+title+'" title="单独查看'+title+'" data-filter="'+key+'">'+icon('expand',17)+'</button></div>'+items.map(i=>card(i)).join('')+'</section>'
+  return '<section class="lane '+tones[key]+'"><h2><button class="heading" aria-label="单独查看'+title+'" title="单独查看'+title+'" data-filter="'+key+'">'+
+    '<span class="badge">'+icon(key,19)+'</span>'+title+'<span class="total">'+items.length+' 条</span></button></h2>'+
+    items.map(i=>card(i)).join('')+'</section>'
+}
+function daily(r){
+  const keys=[...new Set(r.items.map(x=>x.key))]
+  const sections=keys.map(k=>lane(r.items.filter(i=>i.key===k),k))
+  // Keep each category together. On narrow screens use the original reading order.
+  if(sections.length===3){
+    return '<div class="lanes"><div class="column">'+sections[0]+'</div><div class="column">'+sections.slice(1).join('')+'</div></div>'
+  }
+  return '<div class="lanes">'+sections.join('')+'</div>'
 }
 function render(){
   if(!issues.length)return
-  $$('[data-page]').forEach(b=>b.setAttribute('aria-current',!query&&page===b.dataset.page?'page':'false'))
+  $$('nav [data-page]').forEach(b=>b.setAttribute('aria-current',!query&&page===b.dataset.page?'page':'false'))
   const panel=$('#panel'),feed=$('#feed')
-  $('#mast').hidden=!!query
   panel.innerHTML=''
-  if(!query)mast()
+  mast()
   const r=issues[index]
+  if(!query&&page==='daily'&&category!=='all'&&!r.items.some(item=>item.key===category))category='all'
   if(!query&&page==='archive'){
-    feed.innerHTML='<div class="archive">'+issues.map((issue,i)=>'<button class="archiveRow" data-issue="'+i+'"><div class="when"><b>'+niceDate(issue.date)+'</b><span>'+esc(issue.weekday)+'</span></div><span class="lead">'+esc(issue.items[0]?.title)+'</span><span class="qty">'+issue.items.length+' 条</span>'+icon('next')+'</button>').join('')+'</div>'
+    panel.innerHTML='<div class="result"><h2>往期归档</h2><small>'+issues.length+' 期 · '+all.length+' 条</small></div>'
+    feed.innerHTML='<div class="archive">'+issues.map((issue,i)=>'<button class="archiveRow" data-issue="'+i+'"><span class="when"><b>'+niceDate(issue.date)+'</b><span>'+esc(issue.weekday)+'</span></span><span class="lead">'+esc(issue.items[0]?.title)+'</span><span class="qty">'+issue.items.length+' 条</span>'+icon('next')+'</button>').join('')+'</div>'
   }else if(!query&&page==='daily'&&category==='all'){
-    const keys=[...new Set(r.items.map(x=>x.key))]
     panel.innerHTML='<div class="filters mobileFilters">'+groups(r.items)+'</div>'
-    feed.innerHTML='<div class="lanes '+(keys.length===4?'four':'')+'">'+keys.map(k=>lane(r.items.filter(i=>i.key===k),k)).join('')+'</div>'
+    feed.innerHTML=daily(r)
   }else{
     const items=query?all.filter(m=>[m.title,m.description,m.highlight,m.module,m.date,m.link].join(' ').toLocaleLowerCase().includes(query.toLocaleLowerCase())):
-    page==='saved'?saved.map(s=>byID.get(s.id)).filter(Boolean):r.items
-    panel.innerHTML=(query?'<div class="result"><h1>搜索结果 <small>'+items.length+' 条</small></h1><button data-clear>退出搜索</button></div>':'')+
-      (items.length?'<div class="filters">'+groups(items)+'</div>':'')
-    feed.innerHTML=items.length?'<div class="grid">'+items.filter(i=>category==='all'||category===i.key).map(i=>card(i,true)).join('')+'</div>':
-      '<div class="message">'+icon(query?'search':'bookmark',32)+'<h2>'+(query?'没有匹配的内容':'还没有收藏')+'</h2><p>'+(query?'试试其他关键词，或输入日期搜索往期。':'点击文章右上角的书签，即可在这里继续阅读。')+'</p><button data-page="daily">浏览每日简报</button></div>'
-  }
-  if(page==='saved'&&!query){
-    panel.insertAdjacentHTML('afterbegin','<div class="saveActions"><button data-transfer>导入收藏</button>'+(count()?'<button data-export>导出收藏</button>':'')+'</div>')
+      page==='saved'?saved.map(s=>byID.get(s.id)).filter(Boolean):r.items
+    const tools='<div class="saveActions"><button data-transfer>导入收藏</button>'+(count()?'<button data-export>导出收藏</button>':'')+'</div>'
+    const head=query?'<div class="result"><h2>搜索结果</h2><small>'+items.length+' 条</small></div>':
+      page==='saved'?'<div class="result"><h2>我的收藏</h2><small>'+count()+' 条 · 保存在当前浏览器</small>'+tools+'</div>':''
+    panel.innerHTML=head+(items.length?'<div class="filters">'+groups(items)+'</div>':'')
+    if(!items.length){
+      feed.innerHTML='<div class="message">'+icon(query?'search':'bookmark',32)+'<h2>'+(query?'没有匹配的内容':'还没有收藏')+'</h2><p>'+(query?'试试其他关键词，或输入日期搜索往期。':'点击文章右上角的星标，即可在这里继续阅读。')+'</p><button data-page="daily">浏览每日简报</button></div>'
+    }else if(!query&&page==='daily'){
+      feed.innerHTML=lane(items.filter(i=>category===i.key),category)
+    }else{
+      feed.innerHTML='<div class="grid">'+items.filter(i=>category==='all'||category===i.key).map(i=>card(i,true)).join('')+'</div>'
+    }
   }
   $('#footer').textContent='AI 每日洞察　·　共 '+issues.length+' 期　·　最新收录于 '+niceDate(issues[0].date)
 }
 function go(p,i=index){
   if(!issues[i])return
   clearTimeout(pending)
+  closeSearch()
   page=p;index=i;category='all';query='';$('#search').value=''
   history.replaceState(null,'',p==='daily'?'#daily/'+issues[i].date:'#'+p)
   render();window.scrollTo(0,0)
@@ -185,23 +197,30 @@ document.addEventListener('click',e=>{
   if(!btn)return
   const d=btn.dataset
   if(btn.id==='brand'){e.preventDefault();go('daily',0)}
-  else if(d.page)go(d.page)
+  else if(d.page)go(d.page===page&&!query?'daily':d.page)
   else if('issue' in d){btn.closest('dialog')?.close();go('daily',Number(d.issue))}
   else if('picker' in d)picker()
   else if('close' in d)btn.closest('dialog').close()
   else if('save' in d)toggle(d.save)
   else if('open' in d)showDetail(d.open)
-  else if('filter' in d){category=d.filter;render();if(!query)window.scrollTo(0,0)}
-  else if('clear' in d)go(page)
+  else if('filter' in d){category=d.filter;render();window.scrollTo(0,0)}
+  else if('clear' in d){go(page);$('#searchButton').focus()}
   else if('retry' in d)location.reload()
   else if('transfer' in d)importPanel()
   else if('export' in d)exportList()
 })
 $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close()}}))
 const search=$('#search')
-const mobile=matchMedia('(max-width:640px)')
-function hint(){search.placeholder=mobile.matches?'搜索':'搜索全部内容'}
-mobile.addEventListener('change',hint);hint()
+function openSearch(){
+  $('#searchBox').hidden=false
+  $('#searchButton').setAttribute('aria-expanded','true')
+  search.focus()
+}
+function closeSearch(){
+  $('#searchBox').hidden=true
+  $('#searchButton').setAttribute('aria-expanded','false')
+}
+$('#searchButton').onclick=()=>$('#searchBox').hidden?openSearch():go(page)
 let pending
 search.addEventListener('input',()=>{
   clearTimeout(pending)
@@ -209,8 +228,8 @@ search.addEventListener('input',()=>{
 })
 window.addEventListener('keydown',e=>{
   if(e.isComposing||e.altKey||e.metaKey||e.ctrlKey||$('dialog[open]'))return
-  if(e.key==='Escape'&&(query||search===document.activeElement)){go(page);search.blur();return}
-  if(e.key==='/'&&search!==document.activeElement){e.preventDefault();search.focus();return}
+  if(e.key==='Escape'&&!$('#searchBox').hidden){go(page);$('#searchButton').focus();return}
+  if(e.key==='/'&&search!==document.activeElement){e.preventDefault();openSearch();return}
   if(page!=='daily'||query||search===document.activeElement)return
   if(e.key==='ArrowLeft')go('daily',index+1)
   if(e.key==='ArrowRight')go('daily',index-1)
@@ -225,6 +244,7 @@ async function load(){
     index=Math.max(0,issues.findIndex(r=>r.date===date))
     page=['archive','saved'].includes(tab)?tab:'daily'
     query=search.value.trim()
+    if(query)openSearch()
     render()
   }catch{
     $('#feed').innerHTML='<div class="message">暂时无法加载简报 <button data-retry>重新加载</button></div>'
