@@ -1,0 +1,9 @@
+# 另一项目的构建产物（工具箱应用），不属于 AI 洞察项目
+vue-app-build-backup/
+
+# 本地 git 凭据，绝不上传
+.git/credentials
+*.credentials
+
+# macOS 系统文件
+.DS_Store
