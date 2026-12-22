@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-10",
+  "weekday": "星期四",
+  "backfill": true,
+  "generatedAt": "2026-12-22 16:54",
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "马自达用 AI 改了车头，为什么整车风阻反而变大了？",
+          "description": "马自达给 OpenAI 的 Astra 出了一道题，固定安装点，改进格栅和引擎盖之间的面板。约 **24 小时**内，Astra 跑了几十组仿真，最好的方案把车头局部的**压力亏损降低了 12.8%**。可把车尾也算进去，改变后的气流让**整车阻力反而上升**。在另一轮实验中，研究人员让 **4 组、每组 4 个智能体**围绕同一个整车指标协作，把前脸、车轮和尾翼的设计组合起来。与 **2017 款 CX-5** 相比，新方案的**仿真风阻下降 9.3%**，实际道路表现仍待验证。",
+          "highlight": "给智能体分工时，最容易漏掉的一项测试，是把各自的最优方案**装回同一辆车上**。",
+          "link": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+        },
+        {
+          "title": "Google 给团队 AI 开了独立邮箱，哪些文件它能看？",
+          "description": "Google 在 **12 月 10 日**的中文公告中介绍了 **Gemini minis**，分个人和团队两种。个人版可在你授权的应用里并行处理任务，团队版则有**独立企业身份**、邮箱和 Workspace 账号。团队版默认看不到成员的私人邮件和文件，需要有人把指定文件夹、讨论串或聊天空间**明确共享**给它。每个 mini 都有指定负责人，敏感操作需要**人工批准**。两种版本都处于预览阶段，计划在 **10 天内**陆续开放。",
+          "highlight": "交接项目时，团队可以直接核对**共享给助手的资料清单**，少猜一层权限来自谁。",
+          "link": "https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business/"
+        },
+        {
+          "title": "钉钉、千问办公、Qoder 和瓴羊，阿里把四支团队合到了一起",
+          "description": "**12 月 9 日**，阿里巴巴在 ATH 事业群下成立**企业 AI 事业部**，由陈宇森统筹。千问办公、钉钉、Qoder 和瓴羊 **4 支团队**进入同一部门，分别覆盖办公助手、协作、编程和数据分析。丁宇负责千问办公与 **Qoder** 的产品研发，朋新宇负责组建新的技术服务团队。产品能否真正打通，可以看一个具体场景，钉钉里确认的用户需求，能否带着**原始讨论和验收条件**进入代码评审。",
+          "highlight": "组织调整的效果，可以用一个朴素的指标来衡量，**同一条需求还要重复录入几次**。",
+          "link": "https://www.ithome.com/1/039/100.htm"
+        },
+        {
+          "title": "Google AI Ultra 试点接入 OpenCode 等 7 款编程工具，额度单独算",
+          "description": "谷歌允许符合条件的个人 **AI Ultra** 订阅者在 **7 款第三方工具**中调用 **Gemini 4**，名单包括 OpenCode、Amp 和 OpenClaw。试点设有**独立月额度**，不会占用 Antigravity、Gemini 应用或 AI Studio 的现有配额。试点计划持续至 **2027 年 1 月 9 日**，不覆盖家庭组共享成员和企业账号。谷歌另行说明，工作或商业代码仍需使用**付费 API**。",
+          "highlight": "想判断换模型值不值，现在可以留在熟悉的编辑器里，拿**同一条失败用例**对照修复结果。",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        },
+        {
+          "title": "一次 AI 查询耗多少水？同一份报告里有 0.002 和 0.91 毫升两个答案",
+          "description": "OpenAI 从 **2026 年 7 月**的 ChatGPT 和 Codex 查询中抽样 **0.1%**，估算每次推理消耗的电力和水。样本中，单次查询用电的**中位数为 0.33 瓦时**，数据中心**现场耗水中位数为 0.002 毫升**。研究还追溯了美国站点所用电力的来源，估算**发电环节**每次查询的间接耗水中位数为 **0.91 毫升**。两项用水数字的统计范围不同，且中位数不能直接乘上请求量来估算总耗水。",
+          "highlight": "比较两份推理成本报告，先看它们把水表装在**机房还是发电厂**。",
+          "link": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "Lenz 逐条检查引用，连“链接是真的，结论却对不上”也能查",
+          "description": "给 AI 写的报告做最后一轮审核时，可以直接在 **Claude 或 ChatGPT** 里请 Lenz 查证。它会对照**一手资料**核查数字、日期和引文，标出有疑问的说法，并附上**可回看的证据**。例如，草稿写着“平均耗电”，就能沿引用回到原报告，核对原文用的是**均值还是中位数**。在 **12 月 10 日**收录的 Product Hunt 快照中，Lenz 获 **335 票**。",
+          "highlight": "先让工具圈出**证据与结论不一致的句子**，再由作者决定改措辞还是换来源。",
+          "link": "https://lenz.io/integrations/claude-chatgpt",
+          "evidence": "https://decohack.com/producthunt-daily-2026-12-10/"
+        },
+        {
+          "title": "Switch AI 让编程助手留在群里，合上电脑也能接着跑",
+          "description": "Switch Rooms 把 **Slack 或 Teams** 频道当作团队和编程助手共同工作的房间。开发者可以接入已有的 **Claude Code 或 Codex**，让同事在同一段讨论里追问进度。选择**云端托管**后，任务可以脱离个人电脑继续执行，也可选择自托管。**12 月 10 日**的 Product Hunt 快照记录了 **342 票**。",
+          "highlight": "夜间跑完测试，早班同事能在**原来的讨论串**继续查失败用例，少等一次人工交接。",
+          "link": "https://www.switchagents.ai/blog-posts/switch-cloud-and-hosted-agents-come-to-switch-rooms",
+          "evidence": "https://decohack.com/producthunt-daily-2026-12-10/"
+        },
+        {
+          "title": "Whalesync Workflows 把一句需求变成能定时运行、逐步排错的任务",
+          "description": "通过 **MCP** 把助手接入 Whalesync，就能用自然语言描述流程，例如收到表单后整理字段，再同步到客户系统。流程支持**定时、Webhook、应用事件和手动**这 **4 种触发方式**，每次执行都能逐步查看结果。发布时免费档每月提供 **1,000 点**，按步骤耗时每 **10 秒**消耗一点。**12 月 10 日**的 Product Hunt 快照记录了 **120 票**。",
+          "highlight": "真正省心的地方在于任务漏跑时，能分清**没有收到事件**和**写入那一步失败了**。",
+          "link": "https://www.whalesync.com/blog/introducing-whalesync-workflows",
+          "evidence": "https://decohack.com/producthunt-daily-2026-12-10/"
+        },
+        {
+          "title": "Canva Cora 从一份大纲生成整套材料，下一周还能接着改",
+          "description": "给 **Canva Cora** 一份活动简报和过去用过的设计，它可以沿用**品牌样式**制作演示文稿、网页和视频。生成后可以继续**逐项编辑**文字和图形，适合每周只改几张图表的汇报。还可以把同一份内容改成活动宣传页和社交媒体配图。**12 月 10 日**的 Product Hunt 快照记录了 **133 票**。",
+          "highlight": "试用时可以直接改掉第三页的一组数据，看看能否**保住其余页面的版式**。",
+          "link": "https://www.canva.com/canva-cora/",
+          "evidence": "https://decohack.com/producthunt-daily-2026-12-10/"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "wrong-nebula/sculta 让编程助手在命令行里做三维建模",
+          "description": "Sculta 是用 **Rust** 编写的三维建模引擎，既能从**命令行**运行，也能接入 **MCP**。助手可以组合几何体，用**布尔运算**挖孔、切割，再生成预览图。比如设计一个带螺丝孔的支架，改动孔距后就能重新生成模型，适合批量比较**多个尺寸方案**。Trendar 的 **12 月 10 日**记录为 **17,102 星**，单日增加 **1,743 星**。",
+          "highlight": "**Rust · 17,102 星**，把孔距和厚度留成参数，下一次改尺寸只需重跑建模步骤。",
+          "link": "https://github.com/wrong-nebula/sculta",
+          "evidence": "https://trendar.org/repo/wrong-nebula/sculta"
+        },
+        {
+          "title": "mrnote-ai/MRNote 把白板、笔记和 Office 文件放到同一张工作台上",
+          "description": "这个以 **TypeScript** 为主的项目把笔记、画布和 **Office 文档编辑器**放进同一个工作区。通过 **MCP**，助手可以读取表格、改写文档，再把结果导出为常用文件格式。做周报时，可以让助手先整理数据，再**回读表格和渲染页面**，核对结果后才交付。Trendar 的 **12 月 10 日**记录为 **1,225 星**，单日增加 **43 星**。",
+          "highlight": "**TypeScript · 1,225 星**，让助手直接修改下一位同事要打开的文件，省下从聊天框搬运表格的工夫。",
+          "link": "https://github.com/mrnote-ai/MRNote",
+          "evidence": "https://trendar.org/repo/mrnote-ai/MRNote"
+        },
+        {
+          "title": "NVlabs/nanolize 从大仓库里提取能跑的最小版本",
+          "description": "NVIDIA 研究团队的 **nanolize** 用 **Python** 驱动编程助手，按用户选择的行为精简仓库。比如复现论文时，只保留**一个推理入口**和一组示例输入，把其他训练或部署路径移出精简版本。使用前先写好**行为测试**，精简后再比较新旧输出，没写进测试的边界情况仍需人工检查。Trendar 的 **12 月 10 日**记录为 **833 星**，单日增加 **163 星**。",
+          "highlight": "**Python · 833 星**，先写下最不能丢的那条测试，再决定哪些代码值得留下。",
+          "link": "https://github.com/NVlabs/nanolize",
+          "evidence": "https://trendar.org/repo/NVlabs/nanolize"
+        }
+      ]
+    }
+  }
+}
