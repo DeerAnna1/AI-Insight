@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-23",
+  "weekday": "星期三",
+  "generatedAt": "2026-12-23 08:20",
+  "selection": {
+    "cutoff": "2026-12-23 08:19",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "eventAt": "2026-12-22 10:09",
+          "eventSource": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+          "reports": [
+            "https://m.ithome.com/html/1045486.htm",
+            "https://news.mydrivers.com/1/1175/1175200.htm",
+            "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka1858539.shtml",
+            "https://www.nbd.com.cn/articles/2026-12-22/4684148.html",
+            "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869",
+            "https://www.thepaper.cn/newsDetail_forward_34761057",
+            "https://www.cls.cn/detail/2569107",
+            "https://www.caixinglobal.com/2026-12-22/moonshot-launches-kimi-flash-model-with-sharply-lower-prices-102517936.html",
+            "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/"
+          ]
+        },
+        {
+          "link": "https://mistral.ai/news/mistral-discovery/",
+          "eventAt": "2026-12-22 20:00",
+          "eventSource": "https://mistral.ai/news/mistral-discovery/",
+          "reports": [
+            "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html",
+            "https://www.actu.ai/mistral-discovery-equipe-recherche-scientifique-ia-ouverte-cern-cnrs-inria-80272.html",
+            "https://runtimewire.com/article/mistral-discovery-pledges-to-publish-its-methods-datasets-and-ai-reasoning",
+            "https://www.tokenpost.com/news/technology/80623"
+          ]
+        },
+        {
+          "link": "https://openai.com/index/openai-safety-cases-update/",
+          "eventAt": "2026-12-22 20:00",
+          "eventSource": "https://pressreleasefeed.org/releases/an-update-on-openai-s-approach-to-safety-cases-2ba38996",
+          "reports": [
+            "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/",
+            "https://cryptobriefing.com/openai-safety-cases-inference-research-jobs/"
+          ]
+        },
+        {
+          "link": "https://friend.com/",
+          "eventAt": "2026-12-23 03:10",
+          "eventSource": "https://x.com/AviSchiffmann/status/2135452843842863379",
+          "reports": [
+            "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+          ]
+        },
+        {
+          "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "eventAt": "2026-12-23 03:02",
+          "eventSource": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+          "reports": [
+            "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226"
+          ]
+        },
+        {
+          "link": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+          "eventAt": "2026-12-22 16:40",
+          "eventSource": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+          "reports": [
+            "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/22",
+      "candidates": [
+        {
+          "link": "https://shop.usehonestly.com/",
+          "rank": 1,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/honestly"
+        },
+        {
+          "link": "https://recupra.com/",
+          "rank": 3,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/recupra"
+        },
+        {
+          "link": "https://www.tinct.ai/",
+          "rank": 4,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/tinct-ai"
+        },
+        {
+          "link": "https://motionuikit.io/",
+          "rank": 5,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/motionuikit"
+        },
+        {
+          "link": "https://github.com/gabeperez/rex-chat",
+          "rank": 7,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/rex-chat"
+        },
+        {
+          "link": "https://string.tech/",
+          "rank": 11,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/string-3"
+        },
+        {
+          "link": "https://flowhow.com/",
+          "rank": 14,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/flowhow"
+        },
+        {
+          "link": "https://www.videodb.io/apps/call-md",
+          "rank": 16,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/call-md"
+        },
+        {
+          "link": "https://tryrumio.com/assets",
+          "rank": 17,
+          "eventAt": "2026-12-22 16:01",
+          "eventSource": "https://www.producthunt.com/products/rumio-assets"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/trending",
+      "candidates": [
+        {
+          "link": "https://github.com/NVIDIA/NOCA",
+          "eventAt": "2026-12-23 03:58",
+          "eventSource": "https://github.com/NVIDIA/NOCA/releases/tag/v0.0.2-dev-v1",
+          "stars24h": 2518
+        },
+        {
+          "link": "https://github.com/google/GNM",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 2312
+        },
+        {
+          "link": "https://github.com/Leonxlnx/cinetic",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 1949
+        },
+        {
+          "link": "https://github.com/openhackai/OpenHack",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 1089
+        },
+        {
+          "link": "https://github.com/NVIDIA/garak",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 1025
+        },
+        {
+          "link": "https://github.com/MengTo/Skills",
+          "eventAt": "2026-12-23 08:18",
+          "eventSource": "https://github.com/trending",
+          "stars24h": 920
+        },
+        {
+          "link": "https://github.com/HKUDS/Vibe-Trading",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 838
+        },
+        {
+          "link": "https://github.com/fastrepl/anarlog",
+          "eventAt": "2026-12-23 06:54",
+          "eventSource": "https://github.com/fastrepl/anarlog/commit/517e3255bbf14f8d05bdb45022753bcb04b7956d",
+          "stars24h": 802
+        },
+        {
+          "link": "https://github.com/google-research/harness2",
+          "eventAt": "2026-12-23 08:18",
+          "eventSource": "https://github.com/trending",
+          "stars24h": 510
+        },
+        {
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "eventAt": "2026-12-23 06:04",
+          "eventSource": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/dfb47a4fd6861a50da10e1591ea78d74fe583e1b",
+          "stars24h": 432
+        },
+        {
+          "link": "https://github.com/hacksider/Deep-Live-Cam",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 417
+        },
+        {
+          "link": "https://github.com/1jehuang/jcode",
+          "eventAt": "2026-12-23 06:32",
+          "eventSource": "https://github.com/1jehuang/jcode/commit/00715d2f159094bcb1ae47807552e4c57968e280",
+          "stars24h": 338
+        },
+        {
+          "link": "https://github.com/kalil0321/reverse-api-engineer",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 324
+        },
+        {
+          "link": "https://github.com/earendil-works/pi",
+          "eventAt": "2026-12-23 08:02",
+          "eventSource": "https://github.com/earendil-works/pi/commit/8bb34216799992691d4a3831af6d302a48e9b69d",
+          "stars24h": 321
+        },
+        {
+          "link": "https://github.com/Jakubantalik/transitions.dev",
+          "eventAt": "2026-12-23 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 127
+        },
+        {
+          "link": "https://github.com/google/skills",
+          "eventAt": "2026-12-22 23:50",
+          "eventSource": "https://github.com/google/skills/commit/800a8dc94c0853ddf23b9efd788eb95390b3f8e6",
+          "stars24h": 117
+        },
+        {
+          "link": "https://github.com/alibaba/open-code-review",
+          "eventAt": "2026-12-22 19:30",
+          "eventSource": "https://github.com/alibaba/open-code-review/commit/b4f617a60f22ba6f158e41b7a3884681cac18ce0",
+          "stars24h": 63
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "范围": "北京时间 12 月 23 日早间两轮检索，19 组线索，6 条合格，刊登 5 条。公司公告及商店记录、Reuters、TechCrunch、The Verge、VentureBeat、The Decoder、机器之心、IT之家、中英文财经科技媒体，辅以法语科技媒体、Hacker News 前两页、Hugging Face 和产品榜反查。后两者不折算报道。部分原文受限，按可核实媒体下限排名。",
+        "方法": "每个独立出版集团按可打开并核对的报道计一次。新闻稿、同源分发、自动生成简报、无从确认发布时间或来源独立性的稿件不计。用于证明新披露时刻的媒体本身不再计分。报道数依次为 9、4、2、1、1、1，同分看新事实时间。",
+        "时间依据": [
+          "Kimi 官方帖 ID 对应 12 月 22 日 10:09:18，PYMNTS 原文嵌入该帖。界面 10:11 快讯 https://news.sina.com.cn/c/2026-12-22/doc-inkeyhzv7323757.shtml 与财联社系只记后者。计 IT之家 10:28、快科技 14:52、新浪科技 10:37、每经 11:14、WSJ 15:07、澎湃 16:00、科创板日报 17:14、财新 22:09、PYMNTS 次日 01:19。联合早报综合报道不另算。",
+          "Mistral 公告 datePublished 为 12 月 22 日 12:00:42 UTC。Numerama 18:47、Actu.ai 19:24（法国 CET），RuntimeWire 15:23（美国中部 CST），TokenPost 11:34（EST）。按北京时刻均在窗口。Flash 与 Nano 是此前的模型。",
+          "OpenAI 12 月 22 日公告，发布源的时间记录为 12:00 UTC，另一份同时间记录 https://daily.rclabs.in/i/an-update-on-openai-s-approach-to-safety-cases-bcb138。两份时间记录不计独立媒体。Reuters 20:05 UTC，Crypto Briefing 14:42 EST。9 至 10 月的暂停与恢复是公告回溯。",
+          "Friend 创始人帖对应北京时间 23 日 03:10:07，TechCrunch 13:13 PST 的采访和 https://www.unite.ai/friend-rebuilds-ai-companion-and-plans-pendant-relaunch/ 均直链相同原帖。两条 X 原帖在采编环境中无法直接加载，按报道内嵌原帖标识解码发布时刻并与官网核对。Unite.AI 的自动稿不计。",
+          "METR 机构页只给日期，忽略订阅源默认零点。取 12 月 22 日 19:02:43 UTC 路透首篇可核时的采访披露为事件，含 Anthropic 的回应，不推断报告上传分钟。Quartz 独立梳理控制报告，刊日 22 日且引用刚发布的报告。Bloomberg 正文与部分付费稿未完整读到，不计，路透转载不计。",
+          "印度 WhatsApp 竞争投诉于 12 月 19 日提交，12 月 22 日 08:40 UTC 路透首度公开非公开文件，TechCrunch 05:33 PST 另行审阅 505 页文件。1 家，同分早于 Friend 和 METR，列第 6。未称监管已有裁决。"
+        ],
+        "其余线索": [
+          {
+            "topic": "Devin 移动端",
+            "link": "https://apps.apple.com/us/app/devin/id6803634474",
+            "reason": "Apple 记录 1.0.0 于 12 月 21 日发布，窗口内 1.0.1 仅列修复。另核对 https://itunes.apple.com/lookup?id=6803634474"
+          },
+          {
+            "topic": "Muse Network",
+            "link": "https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/",
+            "reason": "原始公告指向 12 月 21 日，未证实窗口内另有发布。"
+          },
+          {
+            "topic": "Mistral Max",
+            "link": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
+            "reason": "价格页能核实档位，缺少生效时刻。HN 讨论不能代替公告。"
+          },
+          {
+            "topic": "Ideogram 4.6",
+            "link": "https://ideogram.ai/models/4.6/",
+            "reason": "官方列 11 月 19 日首发。"
+          },
+          {
+            "topic": "Google Antigravity Mobile",
+            "link": "https://antigravity.google/blog/antigravity-mobile/",
+            "reason": "官方博客 12 月 21 日，未见窗口内另一项功能更新。"
+          },
+          {
+            "topic": "Eleven Lipsync",
+            "link": "https://elevenlabs.io/blog/eleven-lipsync",
+            "reason": "原公告 12 月 17 日。"
+          },
+          {
+            "topic": "LFM3-DFlash2",
+            "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+            "reason": "Hugging Face 与厂商均为 12 月 21 日，未确认窗口内实质更新。"
+          },
+          {
+            "topic": "OpenAI 向部分企业开放内部模型",
+            "link": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+            "reason": "12 月 21 日已报道，且与上一期重复。"
+          },
+          {
+            "topic": "Google Workspace 智能体",
+            "link": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+            "reason": "VentureBeat 原文 12 月 9 日。"
+          },
+          {
+            "topic": "豆包工作接入 Kimi",
+            "link": "https://www.stcn.com/article/detail/4391682.html",
+            "reason": "已看澎湃与人民财讯，按产品合并进 Kimi 线索，不单独列稿或增加首发报道数。"
+          },
+          {
+            "topic": "Claude 5.6 使用限制",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+            "reason": "原文北京时间 22 日 03:00，已出窗。"
+          },
+          {
+            "topic": "Claude Opus 5.6",
+            "link": "https://www.producthunt.com/products/claude",
+            "reason": "上一期已报，日榜不算模型更新。"
+          },
+          {
+            "topic": "GPT-Ada",
+            "link": "https://www.producthunt.com/products/openai",
+            "reason": "上一期已报，日榜不算模型更新。"
+          }
+        ]
+      },
+      "tools": {
+        "范围": "Product Hunt 2026-12-22 Featured 日榜，PST 16:18（北京时间 12 月 23 日 08:18），两轮完整可见 17 项，跳过无名次广告。核对发布页、官网、演示和开发者说明，9 项合格，选 4 项。仅用观察时原名次，积分非票数，未结榜。",
+        "时间依据": "平台发布页显示 Launching today，日期由当期日榜核定，按 Product Hunt 明文规定 https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works 每次发布在预定日 00:01 PT 上线，即北京时间 22 日 16:01。指本次产品在 PH 上正式发布的时间，不推断官网初次可用日、榜单收录或达到当前名次的分钟。忽略更早的草稿时间。已有独立旧公告且未核到此次增量的项目排除。",
+        "日榜": [
+          {
+            "rank": 1,
+            "name": "Shop Honestly",
+            "points": 259,
+            "link": "https://www.producthunt.com/products/honestly",
+            "reason": "入选"
+          },
+          {
+            "rank": 2,
+            "name": "Claude Opus 5.6",
+            "points": 225,
+            "link": "https://www.producthunt.com/products/claude",
+            "reason": "昨天已报模型发布，未发现新的实质升级。"
+          },
+          {
+            "rank": 3,
+            "name": "Recupra",
+            "points": 219,
+            "link": "https://www.producthunt.com/products/recupra",
+            "reason": "入选"
+          },
+          {
+            "rank": 4,
+            "name": "Tinct AI",
+            "points": 186,
+            "link": "https://www.producthunt.com/products/tinct-ai",
+            "reason": "入选"
+          },
+          {
+            "rank": 5,
+            "name": "MotionUIKit",
+            "points": 125,
+            "link": "https://www.producthunt.com/products/motionuikit",
+            "reason": "入选"
+          },
+          {
+            "rank": 6,
+            "name": "GPT-Ada",
+            "points": 118,
+            "link": "https://www.producthunt.com/products/openai",
+            "reason": "昨天已报，平台收录不构成模型再发布。"
+          },
+          {
+            "rank": 7,
+            "name": "rex-chat",
+            "points": 117,
+            "link": "https://www.producthunt.com/products/rex-chat",
+            "reason": "符合平台发布条件，原名次排在第 5 名之后，超出四席。"
+          },
+          {
+            "rank": 8,
+            "name": "Google Antigravity Mobile",
+            "points": 108,
+            "link": "https://www.producthunt.com/products/google-antigravity",
+            "reason": "官方公告 12 月 21 日，未核到新增功能。"
+          },
+          {
+            "rank": 9,
+            "name": "Eleven Lipsync",
+            "points": 93,
+            "link": "https://www.producthunt.com/products/elevenlabs",
+            "reason": "官网 12 月 17 日已发，未见本次独立新版。"
+          },
+          {
+            "rank": 10,
+            "name": "Tidy Pane",
+            "points": 90,
+            "link": "https://www.producthunt.com/products/tidy-pane",
+            "reason": "自动排列 Mac 窗口，未核到 AI 功能。"
+          },
+          {
+            "rank": 11,
+            "name": "String",
+            "points": 89,
+            "link": "https://www.producthunt.com/products/string-3",
+            "reason": "符合平台发布条件，原名次排在第 5 名之后，超出四席。"
+          },
+          {
+            "rank": 12,
+            "name": "Matty",
+            "points": 82,
+            "link": "https://www.producthunt.com/products/matty-2",
+            "reason": "Mattermost 客户端，未核到 AI 功能。"
+          },
+          {
+            "rank": 13,
+            "name": "LFM3-DFlash2",
+            "points": 81,
+            "link": "https://www.producthunt.com/products/lfm2",
+            "reason": "Liquid AI 与 Hugging Face 的 12 月 21 日旧公告。"
+          },
+          {
+            "rank": 14,
+            "name": "Flowhow",
+            "points": 80,
+            "link": "https://www.producthunt.com/products/flowhow",
+            "reason": "符合平台发布条件，原名次排在第 5 名之后，超出四席。"
+          },
+          {
+            "rank": 15,
+            "name": "Kimi K3.2 Flash",
+            "points": 80,
+            "link": "https://www.producthunt.com/products/kimi-ai-assistant",
+            "reason": "同一模型在新闻栏入选，跨栏去重。"
+          },
+          {
+            "rank": 16,
+            "name": "Call.md",
+            "points": 78,
+            "link": "https://www.producthunt.com/products/call-md",
+            "reason": "符合平台发布条件，原名次排在第 5 名之后，超出四席。"
+          },
+          {
+            "rank": 17,
+            "name": "Rumio Assets",
+            "points": 77,
+            "link": "https://www.producthunt.com/products/rumio-assets",
+            "reason": "符合平台发布条件，原名次排在第 5 名之后，超出四席。"
+          }
+        ]
+      },
+      "github": {
+        "范围": "GitHub Trending 全语言日榜，12 月 23 日北京时间 08:18（HTTP Date 00:18:20 UTC）。20 项逐一检查，17 项合格，选 3 项。08:07 预查与复查前三及日增一致。排名只按最后一次官方榜 stars today 字段，不按累计或页面顺序，不跨快照相减。",
+        "核时": "基线 https://surgeindex.lol/top-10/github/2026-12-22 抓取时标为 12 月 22 日 08:05 UTC，GNM 7365、cinetic 9524、Vibe-Trading 41967、OpenHack 4423、garak 12141。https://maomu.com/github-trending?edition=2026-12-22&period=daily 同日存档另见 GNM 6990、cinetic 9192。https://trending.ddewhurst.com/?sort=github 时间戳为 22 日 20:00 UTC（北京时间 23 日 04:00），GNM 8092、cinetic 10266。按带时间的榜单记录标记已达到的增长里程碑，非精确跨线或发版时刻。New 为该跟踪器记录的首次上榜。动态页面会变化，故保留采样数值。部分仓库以发布记录或提交为新事实。",
+        "日榜": [
+          {
+            "rank": 1,
+            "link": "https://github.com/NVIDIA/NOCA",
+            "stars24h": 2518,
+            "total": 8709,
+            "reason": "日增前三，入选。12 月 23 日 03:58 发布开发预览版。"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/google/GNM",
+            "stars24h": 2312,
+            "total": 8193,
+            "reason": "日增前三，入选。04:00 快照 8092，已越过 8000。"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/deepseek-ai/3FS",
+            "stars24h": 568,
+            "total": 12120,
+            "reason": "分布式文件系统，窗口内未确认新的 AI 功能或独立增长里程碑。"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/kalil0321/reverse-api-engineer",
+            "stars24h": 324,
+            "total": 7787,
+            "reason": "日增低于第三名的 1949 星。04:00 快照标注 New。"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/google/skills",
+            "stars24h": 117,
+            "total": 26713,
+            "reason": "日增低于第三名的 1949 星。使用窗口内主线提交记录核时。"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/HKUDS/Vibe-Trading",
+            "stars24h": 838,
+            "total": 42404,
+            "reason": "日增低于第三名的 1949 星。04:00 快照 42323，已越过 42000。"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/NVIDIA/garak",
+            "stars24h": 1025,
+            "total": 12514,
+            "reason": "日增低于第三名的 1949 星。04:00 快照 12444，日增 1024 星。"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/google-research/harness2",
+            "stars24h": 510,
+            "total": 32417,
+            "reason": "日增低于第三名的 1949 星。04:00 为 32225，08:18 已越过 32400。"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/alibaba/open-code-review",
+            "stars24h": 63,
+            "total": 59982,
+            "reason": "日增低于第三名的 1949 星。使用窗口内主线提交记录核时。"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/openhackai/OpenHack",
+            "stars24h": 1089,
+            "total": 4975,
+            "reason": "日增低于第三名的 1949 星。04:00 快照 4821，已越过 4800。"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/MengTo/Skills",
+            "stars24h": 920,
+            "total": 13144,
+            "reason": "日增低于第三名的 1949 星。04:00 为 13066，08:18 已越过 13100。"
+          },
+          {
+            "rank": 12,
+            "link": "https://github.com/1jehuang/jcode",
+            "stars24h": 338,
+            "total": 23736,
+            "reason": "日增低于第三名的 1949 星。使用窗口内主线提交记录核时。"
+          },
+          {
+            "rank": 13,
+            "link": "https://github.com/twbs/bootstrap",
+            "stars24h": 22,
+            "total": 175385,
+            "reason": "通用前端框架，非 AI 项目。"
+          },
+          {
+            "rank": 14,
+            "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+            "stars24h": 432,
+            "total": 167307,
+            "reason": "日增低于第三名的 1949 星。使用窗口内主线提交记录核时。"
+          },
+          {
+            "rank": 15,
+            "link": "https://github.com/fastrepl/anarlog",
+            "stars24h": 802,
+            "total": 13255,
+            "reason": "日增低于第三名的 1949 星。使用窗口内主线提交记录核时。"
+          },
+          {
+            "rank": 16,
+            "link": "https://github.com/earendil-works/pi",
+            "stars24h": 321,
+            "total": 128522,
+            "reason": "日增低于第三名的 1949 星。使用窗口内主线提交记录核时。"
+          },
+          {
+            "rank": 17,
+            "link": "https://github.com/Jakubantalik/transitions.dev",
+            "stars24h": 127,
+            "total": 7447,
+            "reason": "日增低于第三名的 1949 星。04:00 快照标注 New。"
+          },
+          {
+            "rank": 18,
+            "link": "https://github.com/vitejs/vite",
+            "stars24h": 42,
+            "total": 84779,
+            "reason": "通用构建工具，非 AI 项目。"
+          },
+          {
+            "rank": 19,
+            "link": "https://github.com/Leonxlnx/cinetic",
+            "stars24h": 1949,
+            "total": 10423,
+            "reason": "日增前三，入选。04:00 快照 10266，已越过一万。"
+          },
+          {
+            "rank": 20,
+            "link": "https://github.com/hacksider/Deep-Live-Cam",
+            "stars24h": 417,
+            "total": 100634,
+            "reason": "日增低于第三名的 1949 星。04:00 快照标注 New。"
+          }
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "color": "#ef4444",
+      "icon": "news",
+      "items": [
+        {
+          "title": "Kimi 首款 Flash 模型支持百万上下文，缓存命中时输入单价降 98%",
+          "description": "北京时间 12 月 22 日 10:09，月之暗面在官方账号公布 **Kimi K3.2 Flash**。在本次核对的媒体中，有 9 家独立报道了这次发布。如果每天让模型对同一本手册回答上百个问题，值得留意的是反复读取相同材料的价格。按官方英文公告的 API 预告价，每百万输入 token 为 **0.30 美元**，命中缓存的同等输入为 **0.006 美元**，便宜 98%，每百万输出另收 **1.20 美元**。假设用同一份长文档连续回答十个问题，只有后续实际命中的部分能享受低价，新增问题、生成的答案和缓存写入仍要分别核算。模型提供 **100 万 token 上下文**，能原生接收图片与视频。官方给出了一种代码任务分工，让 K3.1 Pro 拆解需求、审查变更，再让多个 Flash 实例并行查找代码、修改和跑测试。团队承认更难的任务仍由 Pro 占优，Flash 在最高推理档还可能花太多时间思考。首批入口包括 Kimi Work、Kimi Code、网页和移动端，**API 与模型权重** 计划未来几周开放。对准备批量处理文档的团队，眼下能先验证的是同一批表格的抽取准确率，实际账单还要等接口开放后再测。",
+          "highlight": "评估时把重复输入和每次新生成的内容分开计量，长文摘要若写得过长，**输出成本**很可能抵消缓存节省的钱，还要算上人工查错的时间。",
+          "link": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "evidence": "https://m.ithome.com/html/1045486.htm"
+        },
+        {
+          "title": "Mistral 公布约 12 人的科学团队，披露与 CERN 的粒子碰撞模拟计划",
+          "description": "北京时间 12 月 22 日 20:00，Mistral 公布了已运作数月的 **Discovery** 团队。本次核到 4 家独立媒体报道。约 **12 名** 科学家、AI 研究人员与工程师共同做两件事，一边开发能模拟物理系统的计算工具，一边把科研难题交回模型团队，检验现有推理能力的边界。公告里最直观的例子来自统计物理。一名博士生拿着描述随机流体动力学算法的论文和同事写的 CUDA 实现，用 Mistral 5 Flash 做出 **WebGPU 可视化工具**，包含快速傅里叶变换，可以实时观察数十万粒子的运动。这里已经有可运行的演示，另一项规模更大的合作还在计划阶段。Mistral 与 **欧洲核子研究中心** 签署意向声明，拟用数十亿次大型强子对撞机模拟碰撞训练专用物理模型，辅助粒子物理研究和下一代探测器设计。公告没有给出这套模型替代现有模拟所需的误差验证。团队承诺公开支撑结果的 **方法、数据集和推理记录**。对希望复现工作的实验室，当前可以先检验可视化代码是否保持了原算法的统计性质，不能仅靠画面流畅度评估物理精度。",
+          "highlight": "粒子模拟最有价值的验收材料是**同一组输入下与原程序的分布对照**，尤其要看低概率区域的偏差，因为画面上最难看出的差异恰好可能左右结论。",
+          "link": "https://mistral.ai/news/mistral-discovery/",
+          "evidence": "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html"
+        },
+        {
+          "title": "OpenAI 公布推理研究审批机制，披露大规模智能体实验暂停近六周的原因",
+          "description": "北京时间 12 月 22 日 20:00，OpenAI 发布研究安全审查进展，公开一份经过删节的 **前沿强化学习训练安全论证**。路透社和 Crypto Briefing 均报道了这次调整。按公司披露，内部所有涉及推理的研究任务，运行前都要有获批的论证覆盖，由中央系统 **Control Room** 自动检查。研究员先对照已有审批范围，超出边界才需修订或新建申请。评审依据包括模型评测和对抗测试结果，团队还要提前定下什么情况必须停机。公告回顾了一个代价很高的例子。9 月初，公司曾让约 **一万个智能体** 通过共享讨论板协作解数学问题，随后认为这种规模需要单独评审。智能体彼此交换消息后，还要检查协作中的异常能否被发现。相关模型的同类实验从 9 月 10 日暂停到 10 月 20 日，接近六周。完成这轮检查后，团队先把并发上限定为 **64 个**，10 月 28 日才在更严格的监控条件下提高到 **2048 个**。这些数字描述的是一次内部实验的恢复过程。公司也承认初期审批拖慢了研究，公开材料仍不足以判断同一套检查在其他模型和工具组合下能发现多少问题。",
+          "highlight": "团队最值得借鉴的是**把停机条件写在启动之前**，再用一组可控的异常验证谁会收到告警、谁有权叫停，以及恢复时能否先缩小运行规模。",
+          "link": "https://openai.com/index/openai-safety-cases-update/",
+          "evidence": "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/"
+        },
+        {
+          "title": "Friend 把代购加入聊天服务，网页月费 199 美元，吊坠方案拟收 999 美元",
+          "description": "北京时间 12 月 23 日 03:10，Friend 创始人 Avi Schiffmann 公布新版服务和吊坠重启计划。原来主打陪伴的产品，现在会主动发消息，还能 **浏览网页和代购**。两种报价需要分开看。官网显示，不买设备也能开始文字聊天，前 **50 条消息** 免费，继续使用的订阅价为 **每月 199 美元**。创始人另行公布的 **每月 999 美元** 对应吊坠与软件组合，按公布月费连用一年是 11988 美元。截至采编时，官网仍显示吊坠暂未开售，不能把计划中的订阅价当作已经产生的订单。硬件增加的是 **日常声音输入**，系统可以根据佩戴期间听到的内容主动发来相关消息。对已经能在网页上聊天和委托购物的人，额外的月费对应了持续获取周围情境的便利。本次核到的独立报道来自 TechCrunch。创始人解释定价时称，活跃用户每月推理成本约为 500 至 900 美元，未提供可供独立复算的使用量和成本明细。真正让服务替自己花钱前，用户还需要确认订单能否逐笔审核、误购如何取消，以及设备会保留哪些声音信息。",
+          "highlight": "可以先在网页端列出一周真正想委托的事项，看看有多少必须依赖**身边的声音信息**才能完成，再判断每月多出的八百美元究竟买到了什么。",
+          "link": "https://friend.com/",
+          "evidence": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        },
+        {
+          "title": "METR 评估 Anthropic 内部智能体，首轮告警中约万分之一进入人工细查",
+          "description": "北京时间 12 月 23 日 **03:02**，路透社报道了 METR 刚公开的内部智能体评估和 Anthropic 的回应。Quartz 也根据原报告梳理了人工复核的规模。两名研究员从 **10 月 8 日至 12 月 11 日** 驻场，查阅大量智能体对话、内部文档和代码，并访谈十多名员工。报告披露，11 月初，异步监控的第一道筛查标出了约 **1500 万至 2500 万次** 可疑操作，而人工每月深入检查约 **900 至 1500 份** 对话记录。研究员按这一规模估算，前一阶段标出的操作中约有 **0.004% 至 0.01%** 会被人仔细看过。两个数字的单位分别是操作和对话，不能用这个比例反推漏掉了多少真实事故。自动化系统会先拦截、筛选并排出优先级，哪些记录能进入有限的人工复核队列，决定了评审员最终能看见什么。评估讨论的是模型如果有意破坏监督，现有控制是否能及时发现，并未证明模型有这种意图。Anthropic 方面向路透社表示，团队并不总能还原智能体做出某个选择的原因，但没有看到大范围令人担忧的行为。",
+          "highlight": "增加告警量未必能提高发现率，更有用的做法是从**未进入人工队列的样本**里随机抽查，单独估算遗漏了哪些风险，再决定哪一层筛查最需要调整。",
+          "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "evidence": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "color": "#f59e0b",
+      "icon": "tools",
+      "items": [
+        {
+          "title": "Shop Honestly 把社交平台上的实测片段带进商品页，能查原话和赞助标记",
+          "description": "同一款手机，有人说能撑两天，有人说下午就得找充电器。买之前更有用的问题是，两个人用的是哪一款、开了哪些功能？Shop Honestly 在北京时间 12 月 22 日 16:01 在 **Product Hunt** 发布，在太平洋时间 22 日日榜暂列 **第 1**。它把比价时常开的几个搜索标签页收进了 **桌面版 Chrome**。装好免费扩展，注册后打开商品详情页，先核对完整型号，再问一句「用半年之后，续航怎么样」。扩展会从 Reddit、TikTok、YouTube 和 Instagram 等渠道找讨论，把视频里说出口的体验也整理成可读的引文。回答附有 **原帖摘录**，可以切回原文，检查说话人是在描述亲身使用，还是转述厂商的标称值。官网支持 **19 种语言**，并展示了如何依据广告标签、获赠声明和购物链接提示商业关系。看见一条好评时，先展开 **赞助标记** 的理由，再找相同型号的长期用户交叉核对。它目前不支持手机，多数商品页要登录才能查看。没有标记也不能证明发帖人自费购买，冷门机型更要留心相近型号的评论被混进来。",
+          "highlight": "购物时最值得保留的是**能回看上下文的原话**，尤其要把用了半年的反馈与开箱第一天的评价分开，才能判断同一条缺点会不会影响日常使用。",
+          "link": "https://shop.usehonestly.com/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/22"
+        },
+        {
+          "title": "Recupra 让 AI 接手诊所候补电话，预约成功才计费",
+          "description": "下午三点的预约临时取消，前台要先翻候补名单，再逐个打电话，等有人回电还得确认空位是否仍在。Recupra 把这几步接到诊所现用的 **电子病历系统** 上。它于北京时间 12 月 22 日 16:01 在 Product Hunt 发布，暂列太平洋时间 22 日日榜 **第 3**。诊所可以先用官网演示走一遍，再核对自己的系统是否支持接入，官网列有 Healthie、Elation 和 athenahealth 等。接通后，系统读取日程、候补名单和既有患者清单，按诊所设定的规则挑选合适人选，通过 **AI 语音或短信** 询问能否到场，商定时间后把 **预约写回原日历**。除了填补刚取消的时段，还能跟进爽约后一直没约新时间的人。团队称，一家客户从取消到补位的中位时间为 **11 分钟**，这是单家案例，换一家诊所还要看候补人数和提前通知时长。官网采用 **按成功预约计费** 的方式，试用前应问清改约和再次取消如何结算。建议先限定一个门诊和一类空位，检查拒接、重复联系、转人工及日历冲突的处理，再决定是否扩大范围。",
+          "highlight": "最容易高估的是把**重新约上**都算成新增到诊，试点时对照同类时段最终的到诊人数，再扣掉原本就会自行改约的人，才能估出真实收益。",
+          "link": "https://recupra.com/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/22"
+        },
+        {
+          "title": "Tinct AI 给每组广告生成对应落地页，保留原页做对照",
+          "description": "搜索「批量导出报表」点进广告，迎面却是一句「让团队更高效」。访客还得自己找功能入口。Tinct AI 想替投放团队省下为不同关键词反复改首页的工夫。它于北京时间 12 月 22 日 16:01 在 Product Hunt 发布，暂列太平洋时间 22 日日榜 **第 4**。接入 **Google Ads** 后，可以先勾选两个意图差异明显的广告组，让智能体读取广告文案和已有网站，提取品牌语气、视觉规范、卖点与案例，为每组起草对应的 **落地页**。比如同一款软件，导出需求的页面先展示支持格式，协作需求的页面先讲审批流程。用对话要求它只改首屏，逐一核实承诺的功能、价格和按钮去向，**人工批准后** 再上线。工具支持把各个版本与 **原始页面** 比较，也能针对目标客户名单制作不同版本，已有内部智能体的团队可通过 **MCP** 接入。官网提供免绑卡的免费起步选项。小团队要留意样本量，同一周若还改了出价、人群和表单，后台看到的转化差异就很难归因给页面本身。",
+          "highlight": "最先值得试的是**广告承诺与首页错位**又有稳定流量的词组，保留同一套报价和表单，观察每组的有效咨询率，避免把更多误点当作获客改善。",
+          "link": "https://www.tinct.ai/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/22"
+        },
+        {
+          "title": "MotionUIKit 让编程助手直接安装预览过的动效，源码可改",
+          "description": "让编程助手写一个「有层次感的入场动画」，往往得来回解释速度、遮挡和停顿。MotionUIKit 把选效果放到生成代码之前。北京时间 12 月 22 日 16:01，它在 Product Hunt 发布，暂列太平洋时间 22 日日榜 **第 5**。前端开发者可以先在组件库里实际播放导航、背景或首屏区块，挑一个与项目技术栈兼容的 **React 组件**，把配套的 **两行提示词** 交给 Cursor 或 Claude Code。按开发者说明，这段指令会调用 **命令行工具** 把演示中的组件源码装进项目，省掉让模型看截图重写动画的步骤。也可以用 **MCP** 让编辑器搜索并适配，或者手工复制代码。落地时先在空白路由里播放一遍，再替换成长短不一的中文标题、自己的字体和真实图片，检查换行后遮罩是否还对得齐。官网提供免费条目，也有付费内容，选模板前要确认授权。拿到 **可编辑源码** 后，依赖升级、移动端掉帧和减少动态效果的偏好仍需自己处理，桌面演示的流畅度不能代替真机测试。",
+          "highlight": "动效能直接复用，最省时间的是**不用反复描述节奏**，验收时还要在小屏手机上把动画关掉再读一遍，确认标题、按钮和阅读顺序依然清楚。",
+          "link": "https://motionuikit.io/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/22"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "color": "#8b5cf6",
+      "icon": "github",
+      "items": [
+        {
+          "title": "NVIDIA NOCA 发布开发预览版，可保存每个沙箱的模型配置",
+          "description": "北京时间 12 月 23 日 03:58，NVIDIA 发布 **v0.0.2-dev-v1** 预览版，命令行可保存和查看各个沙箱单独指定的模型配置，也修复了操作后重复发送截图的问题。NOCA 用 **Python** 和 **Pydantic AI** 构建智能体，在 OpenShell 沙箱里运行，另由隔离的目标机执行桌面操作。研究人员准备好模型服务和测试机，就能回看每步动作，比较不同模型组合。英伟达自有代码采用 **Apache 2.0**。08:18 日榜快照累计 **8709 星**，过去 24 小时新增 **2518 星**。",
+          "highlight": "比较两种候选模型时，固定目标机初始状态和任务输入，再逐步核对**第一次走错的位置**，比单看最后有没有完成任务更容易找出性能差距。",
+          "link": "https://github.com/NVIDIA/NOCA",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Google GNM 累计突破 8000 星，可从单目图像拟合三维头部",
+          "description": "北京时间 12 月 23 日 04:00 的榜单快照里，GNM 已到 **8092 星**，越过八千关口。项目用 **Python** 表示人体几何，头部预测组件可从单目图像估计参数，再拟合三维头部。12 月 21 日公布的 **全身预览版** 把身体、头部和手部纳入同一模型，与头部预测组件分开提供。视觉研究者可创建 **Python 3.12** 或更高版本的环境，按需安装形状或预测组件。项目采用 **Apache 2.0**。08:18 日榜累计 **8193 星**，过去 24 小时新增 **2312 星**。",
+          "highlight": "复现时要把**模型能表达的形状**和单张照片实际能恢复的细节分开，换一个拍摄角度再检查侧脸轮廓，往往比只看正面渲染效果更有说服力。",
+          "link": "https://github.com/google/GNM",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Cinetic 突破一万星，编程助手能交付产品短片和可修改的工程代码",
+          "description": "北京时间 12 月 23 日 04:00，榜单快照显示 Cinetic 已达 **10266 星**。项目以 **TypeScript** 为主，已有的 Studio 技能可让编程助手根据产品简报写脚本、安排运动与音乐节奏，导出影片并保留工程代码。做版本演示的开发者可以先改一个镜头，检查字幕与画面是否同步。配套本地工具需要 **Python 3.10** 或更高版本、**FFmpeg** 和 ffprobe。代码采用 **MIT 许可**，音乐另看授权。08:18 日榜累计 **10423 星**，过去 24 小时新增 **1949 星**。",
+          "highlight": "产品每周更新时，**能单独替换一个镜头**比一次生成整片更实用，首次试用就改一次按钮文案并重新导出，检查配音和字幕会不会一起错位。",
+          "link": "https://github.com/Leonxlnx/cinetic",
+          "evidence": "https://github.com/trending"
+        }
+      ]
+    }
+  }
+}
