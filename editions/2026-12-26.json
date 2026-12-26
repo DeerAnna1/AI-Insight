@@ -1,0 +1,615 @@
+{
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "generatedAt": "2026-12-26 08:10",
+  "selection": {
+    "cutoff": "2026-12-26 08:09",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://en.yna.co.kr/view/AEN20261225002551320",
+          "eventAt": "2026-12-25 13:43",
+          "eventSource": "https://www.yna.co.kr/view/AKR20261225038000002",
+          "reports": [
+            "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+            "https://world.kbs.co.kr/service/news_view.htm?Seq_Code=206395&lang=e",
+            "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590082.html",
+            "https://www.itdaily.kr/news/articleView.html?idxno=243956"
+          ]
+        },
+        {
+          "link": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202612/t20261225_12086538.shtml",
+          "eventAt": "2026-12-25 15:17",
+          "eventSource": "https://www.thepaper.cn/newsDetail_forward_34785429",
+          "reports": [
+            "https://news.bjd.com.cn/2026/12/25/12081234.shtml",
+            "https://www.chinanews.com.cn/gn/2026/12-25/10754822.shtml",
+            "https://www.theweek.in/wire-updates/business/2026/12/25/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures.html"
+          ]
+        },
+        {
+          "link": "https://zcode.z.ai/",
+          "eventAt": "2026-12-25 19:02",
+          "eventSource": "https://x.com/zcode_ai/status/2136417258276569553",
+          "reports": [
+            "https://www.ithome.com/1/047/736.htm",
+            "https://digialps.com/zcode-glm-5-4-token-gift/"
+          ]
+        },
+        {
+          "link": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "eventAt": "2026-12-25 19:22",
+          "eventSource": "https://github.com/vllm-project/vllm/pull/77379",
+          "reports": [
+            "https://www.orcarouter.ai/zh-CN/blog/ling-3-3-flash-price-card-claim-sheet"
+          ]
+        },
+        {
+          "link": "https://www.ithome.com/1/047/520.htm",
+          "eventAt": "2026-12-25 15:48",
+          "eventSource": "https://www.ithome.com/1/047/520.htm",
+          "reports": [
+            "https://news.mydrivers.com/1/1176/1176121.htm"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/25",
+      "candidates": [
+        {
+          "link": "https://pushary.com/",
+          "rank": 1,
+          "eventAt": "2026-12-25 16:01",
+          "eventSource": "https://www.producthunt.com/products/pushary"
+        },
+        {
+          "link": "https://comilla.app/",
+          "rank": 7,
+          "eventAt": "2026-12-25 16:01",
+          "eventSource": "https://www.producthunt.com/products/comilla"
+        },
+        {
+          "link": "https://airgen.ai/",
+          "rank": 9,
+          "eventAt": "2026-12-25 16:01",
+          "eventSource": "https://www.producthunt.com/products/airgen"
+        },
+        {
+          "link": "https://hey-mint.pages.dev/",
+          "rank": 10,
+          "eventAt": "2026-12-25 16:01",
+          "eventSource": "https://www.producthunt.com/products/hey-mint"
+        },
+        {
+          "link": "https://fixa.dev/",
+          "rank": 12,
+          "eventAt": "2026-12-25 16:01",
+          "eventSource": "https://www.producthunt.com/products/fixa-dev"
+        },
+        {
+          "link": "https://github.com/oney-erge/Creature-Lab",
+          "rank": 13,
+          "eventAt": "2026-12-25 16:01",
+          "eventSource": "https://www.producthunt.com/products/creature-lab"
+        },
+        {
+          "link": "https://diffkind.com/",
+          "rank": 14,
+          "eventAt": "2026-12-25 16:01",
+          "eventSource": "https://www.producthunt.com/products/diffkind"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/trending",
+      "candidates": [
+        {
+          "link": "https://github.com/ccch1mneyyy/dsh-Go",
+          "eventAt": "2026-12-26 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 2375
+        },
+        {
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "eventAt": "2026-12-26 06:10",
+          "eventSource": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/91feba57786a35c2b397ce060ed9075f0179b447",
+          "stars24h": 1962
+        },
+        {
+          "link": "https://github.com/kalil0321/reverse-api-engineer",
+          "eventAt": "2026-12-26 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 1504
+        },
+        {
+          "link": "https://github.com/pingdotgg/t3code",
+          "eventAt": "2026-12-26 07:38",
+          "eventSource": "https://github.com/pingdotgg/t3code/commit/5c6524073417bfa8456eb7e0cd3c0f6e41f031fd",
+          "stars24h": 1281
+        },
+        {
+          "link": "https://github.com/Thysrael/Horizon",
+          "eventAt": "2026-12-26 07:57",
+          "eventSource": "https://github.com/trending",
+          "stars24h": 950
+        },
+        {
+          "link": "https://github.com/google-gemini/demolab",
+          "eventAt": "2026-12-26 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 870
+        },
+        {
+          "link": "https://github.com/alibaba/open-code-review",
+          "eventAt": "2026-12-25 23:47",
+          "eventSource": "https://github.com/alibaba/open-code-review/commit/428089487c36fb6a6212076958ef53b389d25ff9",
+          "stars24h": 469
+        },
+        {
+          "link": "https://github.com/thesysdev/openui",
+          "eventAt": "2026-12-26 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 354
+        },
+        {
+          "link": "https://github.com/pydantic/monty",
+          "eventAt": "2026-12-25 16:58",
+          "eventSource": "https://github.com/pydantic/monty/commit/39a02a1feb657ce151dd52afa4f00441f44164ac",
+          "stars24h": 294
+        },
+        {
+          "link": "https://github.com/Gamer92000/echo-dot-assist",
+          "eventAt": "2026-12-26 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 281
+        },
+        {
+          "link": "https://github.com/BerriAI/litellm",
+          "eventAt": "2026-12-26 06:57",
+          "eventSource": "https://github.com/BerriAI/litellm/commit/c0384e8300eb1695a56f41aea2e9ca1136bee835",
+          "stars24h": 271
+        },
+        {
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "eventAt": "2026-12-26 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 142
+        },
+        {
+          "link": "https://github.com/ccch1mneyyy/dsh-TUI",
+          "eventAt": "2026-12-26 04:00",
+          "eventSource": "https://trending.ddewhurst.com/?sort=github",
+          "stars24h": 83
+        },
+        {
+          "link": "https://github.com/mlflow/mlflow",
+          "eventAt": "2026-12-26 07:15",
+          "eventSource": "https://github.com/mlflow/mlflow/commit/26b722a41088cc1b6decd79dcd64b2183f613b1a",
+          "stars24h": 69
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "time": "北京时间 26 日 08:09 完成第二轮交叉核对。按已打开的独立署名报道域去重，时间来源不计数，非全网统计。",
+        "source": "中英关键词交叉检索芯片法案、出口、海关、泄露、模型发布、推理适配、训练及产品公告，核对公司与机构原文、路透、The Verge、TechCrunch、VentureBeat、The Decoder、机器之心、IT之家及当地媒体，另查 Hacker News 首页 30 项、Hugging Face 模型提交和 Spaces。",
+        "checked": 21,
+        "eligible": 5,
+        "selected": 5,
+        "excluded": [
+          [
+            "Grok预告25日06:08",
+            "https://elonmuskarchive.org/posts/2136222634945790377"
+          ],
+          [
+            "混元12月24日",
+            "https://www.ithome.com/1/046/799.htm"
+          ],
+          [
+            "安全论坛23日",
+            "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/"
+          ],
+          [
+            "Things实发22日",
+            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+          ],
+          [
+            "豆包输入法23日",
+            "https://www.ithome.com/1/046/354.htm"
+          ],
+          [
+            "影驰24日",
+            "https://m.ithome.com/html/1046807.htm"
+          ],
+          [
+            "混元回应23日晚",
+            "https://www.thepaper.cn/newsDetail_forward_34771783"
+          ],
+          [
+            "EIM调查24日",
+            "https://m.ithome.com/html/1046702.htm"
+          ],
+          [
+            "荷兰判决24日",
+            "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+          ],
+          [
+            "印度征求意见24日",
+            "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf#page=1"
+          ],
+          [
+            "谈判首发时间不可核",
+            "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+          ],
+          [
+            "MultiVerse未见窗口内发布",
+            "https://github.com/google-deepmind/MultiVerse"
+          ],
+          [
+            "FlashCUA最后可核提交25日01:38",
+            "https://github.com/Pranjal2041/FlashCUA"
+          ],
+          [
+            "Sage权重24日",
+            "https://www.orcarouter.ai/blog/sage-ncp-preview-9b-instruct-quiet-release"
+          ],
+          [
+            "InferenceCooperative未核到首发时间",
+            "https://docs.inference.coop/"
+          ],
+          [
+            "Phai-E1 最近可核更新24日15:14",
+            "https://huggingface.co/PhaiModelLab/Phai-E1/commits/main"
+          ]
+        ],
+        "verification": [
+          "韩国按 KST 减一小时，韩联社两语种及路透转载不另计。",
+          "外交部记者会按澎湃现场快讯，实录18:20；PTI转载仅计原社一次。",
+          "ZCode 按原帖编号及嵌文核对预告，X 直读受限，活动首轮 21:00，未把公告算作独立媒体。",
+          "Ling 按合入时间，权重 24 日已有。补充文档 https://huggingface.co/inclusionAI/Ling-3.3-flash/commit/9511d331b622ba5d4bf9c36beb1655ec007496d5",
+          "沙箱按 IT之家署名稿两类镜像对照公开时间，快科技独立署名稿佐证异构数据，未独立实测。更早合作材料 https://www.cctime.com/html/2026-12-25/1749081.htm 及同源通稿不计。"
+        ]
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/leaderboard/daily/2026/12/25",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "time": "太平洋标准时间 12 月 25 日精选日榜。eventAt 按平台当期发布日和官方 00:01 PST 规则换算，仅指本轮平台发布，不推断官网首发分钟。北京时间 26 日 08:06 复核前十，与完整可见榜入选区间一致，进行中，未使用积分。",
+        "checked": 15,
+        "eligible": 7,
+        "selected": 4,
+        "rows": [
+          {
+            "rank": 1,
+            "name": "Pushary for Partners",
+            "url": "https://www.producthunt.com/products/pushary",
+            "reason": "入选"
+          },
+          {
+            "rank": 2,
+            "name": "Bun 1.5",
+            "url": "https://www.producthunt.com/products/bun-4",
+            "reason": "通用 JS 工具链，未见独立 AI 功能首发"
+          },
+          {
+            "rank": 3,
+            "name": "Hunted Space 3",
+            "url": "https://www.producthunt.com/products/hunted-space",
+            "reason": "榜单分析平台，本次更新未核到明确 AI 新功能"
+          },
+          {
+            "rank": 4,
+            "name": "Neutrino-2",
+            "url": "https://www.producthunt.com/products/neutrino-2",
+            "reason": "23 日已有正式发布 https://www.fermionresearch.com/newsroom/"
+          },
+          {
+            "rank": 5,
+            "name": "LangChain raven-1",
+            "url": "https://www.producthunt.com/products/langchain",
+            "reason": "16 日已有发布 https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+          },
+          {
+            "rank": 6,
+            "name": "Apps in ElevenCreative",
+            "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+            "reason": "17 日已有发布 https://elevenlabs.io/blog/elevencreative-apps"
+          },
+          {
+            "rank": 7,
+            "name": "Comilla",
+            "url": "https://www.producthunt.com/products/comilla",
+            "reason": "入选"
+          },
+          {
+            "rank": 8,
+            "name": "Vercel Drives",
+            "url": "https://www.producthunt.com/products/vercel",
+            "reason": "23 日已有发布 https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox"
+          },
+          {
+            "rank": 9,
+            "name": "Airgen",
+            "url": "https://www.producthunt.com/products/airgen",
+            "reason": "入选"
+          },
+          {
+            "rank": 10,
+            "name": "HeyMint",
+            "url": "https://www.producthunt.com/products/hey-mint",
+            "reason": "入选"
+          },
+          {
+            "rank": 11,
+            "name": "Sound Generation in ChatGPT and Codex",
+            "url": "https://www.producthunt.com/products/chatgpt",
+            "reason": "23 日已有发布 https://deploymentsafety.openai.com/sound"
+          },
+          {
+            "rank": 12,
+            "name": "Fixa 2.0",
+            "url": "https://www.producthunt.com/products/fixa-dev",
+            "reason": "合格，原名次低于第 10 名"
+          },
+          {
+            "rank": 13,
+            "name": "Creature Lab",
+            "url": "https://www.producthunt.com/products/creature-lab",
+            "reason": "合格，原名次低于第 10 名"
+          },
+          {
+            "rank": 14,
+            "name": "Diffkind",
+            "url": "https://www.producthunt.com/products/diffkind",
+            "reason": "合格，原名次低于第 10 名"
+          },
+          {
+            "rank": 15,
+            "name": "Key Weave",
+            "url": "https://www.producthunt.com/products/key-weave",
+            "reason": "键盘工具，未核到 AI 功能"
+          }
+        ]
+      },
+      "github": {
+        "source": "https://github.com/trending",
+        "checked": 15,
+        "eligible": 14,
+        "selected": 3,
+        "time": "北京时间 26 日 07:57 初查，08:04、08:06 复核，取 08:06 完整日榜 stars today，不用前次快照混排。事件按提交或有时标的当轮增长、榜单变化记录。",
+        "earlier": [
+          "https://trending.ddewhurst.com/?sort=github",
+          "https://surgeindex.lol/top-10/github/2026-12-25"
+        ],
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/Thysrael/Horizon",
+            "stars24h": 950,
+            "total": 18019,
+            "detail": "04:00 榜无，07:57 已上榜",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/ccch1mneyyy/dsh-Go",
+            "stars24h": 2375,
+            "total": 77596,
+            "detail": "跟踪榜标记 New",
+            "reason": "入选"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/google-gemini/demolab",
+            "stars24h": 870,
+            "total": 10177,
+            "detail": "升破一万星，04:00 为 10076",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/alibaba/open-code-review",
+            "stars24h": 469,
+            "total": 61264,
+            "detail": "fix(session): avoid resolving findings during running reviews (#2430)",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/mlflow/mlflow",
+            "stars24h": 69,
+            "total": 30303,
+            "detail": "Show `sample_rate` and `filter_string` when printing a scorer (#29459)",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+            "stars24h": 1962,
+            "total": 171737,
+            "detail": "fix(search): match shorthand hex colors against palette roles (#715)",
+            "reason": "入选"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/kalil0321/reverse-api-engineer",
+            "stars24h": 1504,
+            "total": 11497,
+            "detail": "单日增幅在此快照达 1522，累计 11300",
+            "reason": "入选"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/Gamer92000/echo-dot-assist",
+            "stars24h": 281,
+            "total": 3756,
+            "detail": "跟踪榜标记 New",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/ccch1mneyyy/dsh-TUI",
+            "stars24h": 83,
+            "total": 9657,
+            "detail": "跟踪榜标记 New",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/pydantic/monty",
+            "stars24h": 294,
+            "total": 10204,
+            "detail": "Fix Clippy and the heap reader snapshot on Rust 1.101 (#1752)",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/armanlife/arman-vpn-client",
+            "stars24h": 340,
+            "total": 2474,
+            "reason": "VPN 客户端，非 AI 项目"
+          },
+          {
+            "rank": 12,
+            "link": "https://github.com/thesysdev/openui",
+            "stars24h": 354,
+            "total": 25988,
+            "detail": "当轮增长至 25842 星，复查再次增长",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 13,
+            "link": "https://github.com/BerriAI/litellm",
+            "stars24h": 271,
+            "total": 66046,
+            "detail": "fix(proxy): bill what a Responses stream sent before a guardrail refused it (#61738)",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 14,
+            "link": "https://github.com/0x0funky/agent-sprite-forge",
+            "stars24h": 142,
+            "total": 7396,
+            "detail": "跟踪榜标记 New",
+            "reason": "合格，日增低于 1504"
+          },
+          {
+            "rank": 15,
+            "link": "https://github.com/pingdotgg/t3code",
+            "stars24h": 1281,
+            "total": 112232,
+            "detail": "fix(wrapped): drop the cringe lines, and a dot marks Wrapped until you open it (#65958)",
+            "reason": "合格，日增低于 1504"
+          }
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "韩国海关通报约 86 万人信息可能外泄，AI 是否参与仍在调查",
+          "description": "北京时间 12 月 25 日 **13:43**，韩联社快讯披露，韩国关税厅估计约 **86 万人** 的个人信息可能在旅客随身物品在线申报系统的一次事件中外泄。韩国关税厅把 AI 辅助攻击列为怀疑方向。路透社与韩国媒体当天的报道显示，当局还在调查经过和实际影响规模，尚无足够证据说明具体用了哪种模型，或哪一步由 AI 完成。需要区分的是 **发现异常** 和 **对外通报** 的时间。关税厅 12 月 22 日发现异常访问后采取阻断措施，24 日召开紧急会议，25 日向可能受影响者发送通知。涉及的记录跨度约五年，可能暴露的字段包括姓名、出生日期、**护照号码前三位**、部分申报内容、同行家属人数和机组人员身份。媒体披露的护照字段只含部分号码，不能据此推断完整证件影像也已泄露。另一方面，单个字段不完整，并不意味着把多项资料放在一起就认不出具体旅客。此次公布的是可能涉及的人数估计，仍需等待调查结果才能确定哪些记录实际被取得，及其中多少人受到进一步影响。",
+          "highlight": "面对声称掌握行程的来电，别把对方能说出姓名和部分证件号当成身份凭据，**通过自己查到的官方渠道核实**比追问对方知道多少信息更可靠。",
+          "link": "https://en.yna.co.kr/view/AEN20261225002551320",
+          "evidence": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+        },
+        {
+          "title": "美国总统表态将签芯片出口管制法案，中方回应涉及 AI 算力供应",
+          "description": "北京时间 12 月 25 日，外交部在例行记者会上回应美国总统特朗普表示将签署芯片出口管制法案一事。**15:17**，澎湃新闻已刊发现场问答，外交部随后于 18:20 发布实录。路透社记者问的是，若法案最终签署，是否会影响双方已经谈妥的经贸安排。发言人郭嘉昆表示，中方反对推动法案落地实施，若实施将坚决反制，并提及 **半导体供应链** 和国际人工智能合作可能受到的影响。把时间线拆开看，美国国会通过 **《2026 年出口管制现代化法案》** 在前，特朗普表态愿意签署在后，这次新增信息是中方对签署意向的公开回应。此前商务部列出的法案内容涉及 **芯片安全**、人工智能监管和多边技术管制协同等多项议题。对正在采购 AI 算力的团队，这里有两个需要分开核对的问题。一是拟采购的具体型号、目的地和交付方式将适用什么要求，二是已签合同的交期是否真的发生变化。这次答问没有公布 **反制清单**，也没有列出新的产品型号或实施日期，无法据此判断某款加速卡已经停供。",
+          "highlight": "采购团队现在就能做的是把**交付期限和替代方案**逐项写进计划，只有出现正式适用条款或供应商明确变更时，再调整相应批次的算力预算。",
+          "link": "https://www.mfa.gov.cn/fyrbt_673021/jzhsl_673025/202612/t20261225_12086538.shtml",
+          "evidence": "https://news.bjd.com.cn/2026/12/25/12081234.shtml"
+        },
+        {
+          "title": "ZCode 首轮开放 1 亿 Token 礼包，第二轮北京时间 27 日零点开始",
+          "description": "北京时间 12 月 25 日 **21:00**，智谱 ZCode 开放首轮 GLM-5.4 节日额度领取。官方账号约 19:02 已预告两轮安排，IT之家和 DigiAlps 也分别核对了活动规则。每份额度为 **1 亿 Token**，第一轮没有领到的用户可以留意 **12 月 27 日 00:00** 的第二轮。这个时间容易看错，英文公告写的是 26 日 16:00 UTC，换算到北京已经是第二天。两轮共用同一份限制，每个账号和每台设备最多领取一次，两批都限量，看到公告不代表还有库存。领取入口在最新版官方应用内，登录后留意自动弹窗。使用时还需确认模型设置选中 **Start Plan**，公告限定了应用与套餐，没有承诺可转成其他平台的 API 余额。另一个容易忽略的细节是 **领取和使用分开计时**。首轮开领两小时后额度才开始可用，两轮都在 12 月 28 日上午 9 点失效。按这个截止点算，第二轮即使一开场就领到，也只剩 **33 小时**。准备在周末跑批量代码检查的人，可以先在小项目里确认额度如何扣减，再排长任务。",
+          "highlight": "限时大额额度适合跑**能分批验收的任务**，比如给已有模块补测试，先看一小批新增用例能否发现真实错误，再决定要不要扩大到整个仓库。",
+          "link": "https://zcode.z.ai/",
+          "evidence": "https://www.ithome.com/1/047/736.htm"
+        },
+        {
+          "title": "Ling-3.3-flash 接入 vLLM 主分支，百万上下文部署有了具体硬件配置",
+          "description": "北京时间 12 月 25 日 **19:22**，vLLM 将支持 Ling-3.3-flash 的 **第 77379 号合并请求** 纳入主分支，涉及压缩稀疏注意力和基于 MLA 的 DSpark 草稿模型。20:16，模型仓库又更新了 SGLang 部署说明。Hugging Face 已在 24 日留下权重上传记录，这一轮变化直接影响的是工程团队怎样把模型跑起来。按照官方模型卡的口径，这款多模态混合专家模型共有约 **5600 亿参数**，每个 token 激活约 **250 亿参数**，支持文字、图像和视频。激活量描述一次计算用到多少专家，剩下的权重依然需要存放，不能照着一台能跑同规模稠密小模型的机器估算显存。官方给出的 **百万 token 上下文** 标准服务示例使用八张 141 GB 级别的 GPU，另列有四张 GB300 的配置。独立技术分析还核对了不同框架的交付方式。代码进入主分支并不意味着当前安装的稳定版已经包含它。部署前应核对实际版本、权重格式和容器标签，尤其别把草稿模型支持合入直接换算成已经测得的加速倍数。",
+          "highlight": "先固定输入长度和并发数，分别测**首个 token 等待时间**与持续输出速度，再逐步拉长上下文，才能看出瓶颈来自加载、缓存还是解码。",
+          "link": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "evidence": "https://www.orcarouter.ai/zh-CN/blog/ling-3-3-flash-price-card-claim-sheet"
+        },
+        {
+          "title": "腾讯云披露 MiniMax 训练沙箱数据，异构镜像每分钟可创建 16 万个",
+          "description": "同一轮训练有两千道题，每题让模型平行尝试 32 种解法，一次就要准备 **6.4 万个执行环境**。腾讯云在 12 月 25 日披露与 MiniMax 的合作进展时，用这个例子解释为何单看一台虚拟机启动有多快还不够。北京时间 15:16，飞象网已刊出相关材料，15:48 IT之家给出了两种镜像的吞吐量对照。模型推理和更新参数主要占用 GPU，运行代码、启动浏览器等交互则需要 CPU 侧的沙箱。假如一批任务得等最后几个环境就绪，前面的加速器就可能空等。腾讯云称，经过 **并行调度**、网络和存储等环节改造，Agent Runtime 可在 **60 毫秒** 启动沙箱。需要不同系统镜像时，每分钟可创建 **16 万个**，相同镜像时为 **60 万个**。这是两种条件下的创建吞吐量，不能当成同时运行的任务数。另一个改动是 **快照分叉**，若从第八十步开始比较方案，可在第七十九步保存状态，复制出多个环境继续尝试。上述数字来自厂商披露，未给出相同负载下完整训练耗时的独立对照，不能直接推算一次训练节省了多少 GPU 费用。",
+          "highlight": "评估训练集群时，把**同轮实验中最后几个沙箱就绪的时间**和 GPU 等待时长放在一起看，常比只测空闲机器上的单次启动更能解释成本变化。",
+          "link": "https://www.ithome.com/1/047/520.htm",
+          "evidence": "https://news.mydrivers.com/1/1176/1176121.htm"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "Pushary 让用户在锁屏上批准智能体操作，没回音就不执行",
+          "description": "用户让智能体起草一批邮件，关掉网页去开会。半小时后草稿已经写完，发送按钮却还在等人确认。北京时间 12 月 25 日 16:01 在 Product Hunt 发布的 **Pushary for Partners**，在太平洋时间 25 日精选日榜排 **第 1**。它让开发者把这次确认送到用户手机上，通知里显示自己的产品名，还能附一条返回原页面的链接。接入方按说明添加 **两个函数**，用户安装一次免费的接收应用。试接时可以从一封发给测试地址的邮件开始，在请求里列清收件人、主题和附件，让用户先点链接核对草稿，再回到通知选择批准或拒绝。错过推送时还可以接到电话。按产品说明，**拒绝或无人回应** 都不会放行该步骤。相比自己开发手机端、维护推送和回传逻辑，团队可以把时间花在决定哪些操作必须停下来等人。官网列出的合作方起步方案 **每月 99 美元**，包含 **2.5 万次审批请求**。上线前最好再测一次，假如用户看完草稿后收件人发生变化，旧批准能否自动失效。",
+          "highlight": "锁屏上最有用的内容是**这次批准会影响谁**，遇到群发、改价等难以撤回的动作，宁可要求回到原页面核对，也别让一个确认键包办全部决定。",
+          "link": "https://pushary.com/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/25"
+        },
+        {
+          "title": "Comilla 用 Mac 摄像头读唇输入，断网也能写英文",
+          "description": "在图书馆里想给编程助手补一句提示，又不方便开口，可以试试 Comilla。它于北京时间 12 月 25 日 16:01 在 Product Hunt 发布，在太平洋时间 25 日精选日榜排 **第 7**。这款工具用 **摄像头读唇**，麦克风始终关闭。下载版需要 **Apple 芯片** 和 **macOS 26.2** 或更新版本，安装时需留出约 3 GB 空间。先只授权摄像头，在应用里对着镜头无声说一句简短英文，看看预览结果。要把字写进邮件或编辑器，再打开辅助功能权限，把光标放进目标文本框，按 Control 加 P 或 Command 加 P，等画面里出现嘴唇后开始，结束时再按一次快捷键。它会把文字直接放在光标处，不占剪贴板，也不替你按回车。开发者称视频在内存里处理后丢弃，初次配置完成后可 **离线使用**。当前下载版只支持 **英语**，网站提供的三个静音演示里也有认错单词的例子，开发者还提醒整句都可能出错。免费版本面向研究和个人学习，第一次使用建议先写草稿，尤其别让识别结果直接触发命令。",
+          "highlight": "试用时把同一句英文分别在正面光和侧光下说几遍，重点检查**否定词、数字和人名**，这些地方错一个词就可能让整句意思发生变化。",
+          "link": "https://comilla.app/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/25"
+        },
+        {
+          "title": "Airgen 把客服规则写进测试，智能体提出改动后由负责人放行",
+          "description": "如果客服把「退款要先审批」改为「只有特定订单可自动退款」，团队通常要同时找出受影响的提示词、工具权限和测试用例。Airgen 把这一组工作围绕一份 **工作范围说明** 组织起来。它于北京时间 12 月 25 日 16:01 在 Product Hunt 发布，在太平洋时间 25 日精选日榜排 **第 9**。企业可以先用自然语言列出可办理的业务、金额边界和转人工条件，再把规则对应到智能体的技能、评估标准与测试集。比如拿三笔虚构订单，分别覆盖符合条件、金额超限和信息缺失，核对系统给出的处理建议和实际动作。平台可根据用户反馈、人工处理记录和运行指标形成 **修改提案**，先执行评测，再把改动交给 **负责人批准**。官网展示了查看差异的界面，便于定位究竟改了哪项规则。运行环境是企业自己的私有云或数据中心，依赖 **Kubernetes 沙箱**，还要配置各自可用的凭据和预算。对缺少运维人员的小团队，先算清隔离环境与 **回归测试** 的维护成本，再判断自动生成改进建议能节约多少时间。",
+          "highlight": "让智能体根据反馈调整流程时，建议另留一批**从未参与修改的订单**做验收，特别检查例外情形，免得改动只解决了最近被投诉的那几单。",
+          "link": "https://airgen.ai/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/25"
+        },
+        {
+          "title": "Hey Mint 把语音助手放进 Mac 刘海区，能定位文件也能起草邮件",
+          "description": "刚才下载的报表在哪个目录，会议里最后敲定的是周四还是周五？Hey Mint 把这些琐事放进 Mac 屏幕顶部的 **语音助手**。它于北京时间 12 月 25 日 16:01 在 Product Hunt 发布，在太平洋时间 25 日精选日榜排 **第 10**。安装需要 **Apple 芯片**、macOS 14.2 或更新版本，并准备自己的 **Gemini API 密钥**。可以先建一个只放两份公开样例的文件夹，唤醒助手让它找出最新的报表，在屏幕上指出目标，再按住听写键补一句说明，让它写成一封邮件。按官网说明，常规模式下邮件停在 **草稿**，需本人发送，另行设置的邮件控制功能可以改变这个行为。跟只能把语音转成文字的输入框相比，它还可以在应用里点击、键入，或在顶部查看日历和临时放置文件。软件以 **GPL-3.0** 开源，官网介绍了免费密钥的用法，实际模型额度仍取决于服务方。初次使用建议逐项开放权限，并核对哪些内容会发给模型，尤其别把在本机录音理解成所有推理都在本机完成。",
+          "highlight": "如果一天里经常在几个窗口间来回找同一份资料，先试**定位后由人确认**这一步，记录找错文件的次数，再决定是否值得交出后续编辑权限。",
+          "link": "https://hey-mint.pages.dev/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/25"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "dsh-Go 登上日榜，手机本地和远程电脑上的编程助手共用一个界面",
+          "description": "北京时间 12 月 26 日 **04:00** 的跟踪快照把 dsh-Go 标为新上榜，项目当时已有 77436 星。这个用 **Dart** 编写的社区客户端支持在手机上使用 DeepSeek Harness，也能通过 **SSH** 连接自己的电脑，切换到 Claude Code 或 Codex 查看任务。准备好相应的模型服务或远程运行环境，就能在移动端补充指令。核心代码采用 **AGPL-3.0**，SDK 和示例另用 MIT。复查日榜时累计 **77596 星**，过去 24 小时新增 **2375 星**。",
+          "highlight": "先选一项不改文件的任务，切换网络后检查**会话能否接续**，再判断它是否适合在路上跟进长任务，手机能显示界面并不保证远程进程始终在线。",
+          "link": "https://github.com/ccch1mneyyy/dsh-Go",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "UI UX Pro Max 修复简写色值匹配，设计规范查色更可靠",
+          "description": "北京时间 12 月 26 日 **06:10**，UI UX Pro Max 合入修复，让 **三位十六进制色值** 也能匹配调色板中的角色。设计师给出 #fff，开发者写成 #ffffff，两者表达的是同一种白色。这个面向编程助手的技能原本就能按产品类型给出布局、配色、字体和交付清单，适合前端团队检查设计规范。检索脚本需要 **Python 3**，仓库采用 **MIT 许可**。本次 GitHub 日榜累计 **171737 星**，过去 24 小时新增 **1962 星**。",
+          "highlight": "在同一套调色板中分别输入长短两种写法，比较它们返回的**颜色角色**是否相同，再单独验收正文和背景的对比度，避免把两项检查混为一谈。",
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Reverse API Engineer 日增超过 1500 星，关注接口客户端的类型校验",
+          "description": "北京时间 12 月 26 日 **04:00**，日榜跟踪记录里这个项目的单日增量已达 1522 星，复查时滚动数值有变化。这个以 **Python** 为主的项目把浏览器交互记录整理成带类型的接口客户端，支持 **TypeScript** 等多种语言。对维护自有应用的团队，生成结果可以用来对照内部接口文档，检查返回字段与预期是否一致。项目采用 **MIT 许可**，要求 Python 3.11 或以上，智能体模式还需模型密钥。本次榜单累计 **11497 星**，过去 24 小时新增 **1504 星**。",
+          "highlight": "一个成功示例无法覆盖可空字段和错误响应，验收生成代码时应以**正式接口契约**为准，并用自有测试环境里的合成数据检查边界情况。",
+          "link": "https://github.com/kalil0321/reverse-api-engineer",
+          "evidence": "https://github.com/trending"
+        }
+      ]
+    }
+  }
+}
