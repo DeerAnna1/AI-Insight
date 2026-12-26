@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-25",
+  "weekday": "星期五",
+  "generatedAt": "2026-12-26 08:16",
+  "backfill": true,
+  "selection": {
+    "cutoff": "2026-12-25 16:00",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "eventAt": "2026-12-25 01:38",
+          "eventSource": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "reports": [
+            "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+            "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+            "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770",
+            "https://www.voachinese.com/a/trump-to-sign-chip-export-controls-bill-putting-u-s--china-trade-truce-in-new-jeopardy-20261224/8239724.html",
+            "https://www.caixin.com/2026-12-25/102518860.html"
+          ]
+        },
+        {
+          "link": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+          "eventAt": "2026-12-24 23:02",
+          "eventSource": "https://www.moneycontrol.com/news/business/information-technology/meity-draft-rejects-blanket-ai-regulation-prioritises-innovation-with-safeguards-14111117.html",
+          "reports": [
+            "https://www.theweek.in/wire-updates/business/2026/12/24/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31.amp.html",
+            "https://www.livemint.com/news/india-proposes-oversight-ai-models-safety-framework-agents-meity-11798127579089.html",
+            "https://theprint.in/tech/under-meitys-proposed-framework-ai-models-may-face-mandatory-safety-tests-before-india-release/3135912/",
+            "https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html",
+            "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/"
+          ]
+        },
+        {
+          "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "eventAt": "2026-12-24 19:15",
+          "eventSource": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "reports": [
+            "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f",
+            "https://wnl.tv/2026/12/24/rechter-verbiedt-verkoop-meta-bril-in-nederland",
+            "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+            "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+            "https://www.nporadio1.nl/fragmenten/nos-radio-1-journaal-nos-ntr/01a2a8c3-893e-702a-bfcf-5d2b755f801a/2026-12-24-rechter-verbiedt-verkoop-meta-brillen-in-nederland"
+          ]
+        },
+        {
+          "link": "https://elonmuskarchive.org/posts/2136222634945790377",
+          "eventAt": "2026-12-25 06:08",
+          "eventSource": "https://x.com/elonmusk/status/2136222634945790377",
+          "reports": [
+            "https://m.ithome.com/html/1047273.htm",
+            "https://tech.ifeng.com/c/8z8OeBgW4xb",
+            "https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/24",
+      "candidates": [
+        {
+          "link": "https://21st.dev/",
+          "rank": 1,
+          "eventAt": "2026-12-24 16:01",
+          "eventSource": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+        },
+        {
+          "link": "https://coppsary.github.io/skylight.website/",
+          "rank": 3,
+          "eventAt": "2026-12-24 16:01",
+          "eventSource": "https://www.producthunt.com/products/skylight-5"
+        },
+        {
+          "link": "https://github.com/n8n-io/werk/releases",
+          "rank": 4,
+          "eventAt": "2026-12-24 16:01",
+          "eventSource": "https://www.producthunt.com/products/n8n-io"
+        },
+        {
+          "link": "https://fastdive.velofy.co/",
+          "rank": 5,
+          "eventAt": "2026-12-24 16:01",
+          "eventSource": "https://www.producthunt.com/products/fastdive"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md",
+      "candidates": [
+        {
+          "link": "https://github.com/stablyai/orca",
+          "stars24h": 3015,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/NVIDIA/NOCA",
+          "stars24h": 1654,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars24h": 1267,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/pingdotgg/t3code",
+          "stars24h": 1050,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/kalil0321/reverse-api-engineer",
+          "stars24h": 851,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/google-gemini/demolab",
+          "stars24h": 550,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/hacksider/Deep-Live-Cam",
+          "stars24h": 447,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/alibaba/open-code-review",
+          "stars24h": 440,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/anthropics/sandbox-runtime",
+          "stars24h": 429,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/earendil-works/pi",
+          "stars24h": 424,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/anthropics/skills",
+          "stars24h": 417,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/fastrepl/anarlog",
+          "stars24h": 378,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/Thysrael/Horizon",
+          "stars24h": 360,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/google/skills",
+          "stars24h": 265,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/f/prompts.chat",
+          "stars24h": 146,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/pydantic/monty",
+          "stars24h": 124,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "link": "https://github.com/BerriAI/litellm",
+          "stars24h": 80,
+          "eventAt": "2026-12-25 02:56",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "time": "历史补录，按美国太平洋时间 24 日榜结束时刻设截点。北京时间 24 日 16:00 后至 25 日 16:00。",
+        "source": "核对法院、政府原件、公司发布、模型提交，反查中英文报道及荷兰、印度当地媒体。参考 Reuters、AP、NBC、IT之家、TechCrunch、The Verge 等；Hacker News 和 Hugging Face 的历史热榜无法完整恢复，未将回查热度移入当日。只计窗口内可回溯的独立报道，无法重建所有媒体当时的版面。",
+        "checked": 20,
+        "eligible": 4,
+        "selected": 4,
+        "shortfall": "新闻少 1 条，未核到其他时间和独立报道均合格的事件。",
+        "excluded": [
+          [
+            "混元24日12:49已报道",
+            "https://www.ithome.com/1/046/799.htm"
+          ],
+          [
+            "EIM调查24日11:04已有报道",
+            "https://m.ithome.com/html/1046702.htm"
+          ],
+          [
+            "影驰24日13:34已报道",
+            "https://m.ithome.com/html/1046807.htm"
+          ],
+          [
+            "MiniMax与EDA企业合作首发22日",
+            "https://www.minimax.cn/blog/eda-chip-design"
+          ],
+          [
+            "文心平台停服16日已有回应",
+            "https://www.bjnews.com.cn/detail/1797410607129753.html"
+          ],
+          [
+            "腾讯回应23日晚",
+            "https://www.thepaper.cn/newsDetail_forward_34771783"
+          ],
+          [
+            "安全论坛23日",
+            "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/"
+          ],
+          [
+            "豆包输入法23日",
+            "https://www.ithome.com/1/046/354.htm"
+          ],
+          [
+            "MultiVerse未核到新发布",
+            "https://github.com/google-deepmind/MultiVerse"
+          ],
+          [
+            "FlashCUA仅核到仓库活动，未落实截止前的独立报道",
+            "https://github.com/Pranjal2041/FlashCUA"
+          ],
+          [
+            "Sage模型权重24日上午已有",
+            "https://www.orcarouter.ai/blog/sage-ncp-preview-9b-instruct-quiet-release"
+          ],
+          [
+            "月狐报告同源宣传材料，未核到独立佐证",
+            "https://news.iresearch.cn/yx/2026/12/578253.shtml"
+          ],
+          [
+            "InferenceCooperative未能核定发布时刻",
+            "https://docs.inference.coop/"
+          ],
+          [
+            "亚马逊谈判未核定首发时间",
+            "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+          ],
+          [
+            "Things在22日即有发布",
+            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+          ],
+          [
+            "Phai-E1 最新可核提交24日15:14，早于窗口",
+            "https://huggingface.co/PhaiModelLab/Phai-E1/commits/main"
+          ]
+        ],
+        "verification": [
+          "美国按NBC电话采访首发12:38 EST，使用原始日期字段；ABC承载的美联社只计一次，财新两域只计一次。",
+          "印度按Moneycontrol首报20:32 IST，PTI只计一次，Indian Express同集团不重复。",
+          "荷兰按路透11:15 UTC，不用法院页面修改时间。WNL所载ANP、AP、The Verge、TechCrunch、NOS采访各计一次，卫报转载AP不另计。",
+          "Grok按原帖及时间归档，凤凰06:55、IT之家09:09、ETtech 13:22，另两篇英文报道晚于截点，未计入。"
+        ]
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/leaderboard/daily/2026/12/24",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "time": "太平洋标准时间 12 月 24 日精选日榜。eventAt 按平台当期发布日和官方 00:01 PST 规则换算，仅指本轮平台发布，不推断官网首发分钟。以次日 00:00 PST 完结榜为准，归档回查，无法还原更早的实时顺序。",
+        "checked": 14,
+        "eligible": 4,
+        "selected": 4,
+        "rows": [
+          {
+            "rank": 1,
+            "name": "21st",
+            "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+            "reason": "入选"
+          },
+          {
+            "rank": 2,
+            "name": "git.gp",
+            "url": "https://www.producthunt.com/products/git-gp",
+            "reason": "赛车游戏，无明确 AI 功能"
+          },
+          {
+            "rank": 3,
+            "name": "Skylight",
+            "url": "https://www.producthunt.com/products/skylight-5",
+            "reason": "入选"
+          },
+          {
+            "rank": 4,
+            "name": "n8n Werk",
+            "url": "https://www.producthunt.com/products/n8n-io",
+            "reason": "入选"
+          },
+          {
+            "rank": 5,
+            "name": "Fastdive",
+            "url": "https://www.producthunt.com/products/fastdive",
+            "reason": "入选"
+          },
+          {
+            "rank": 6,
+            "name": "ChatGPT Dot for Meetings",
+            "url": "https://www.producthunt.com/products/chatgpt",
+            "reason": "22 日已公布 https://www.tutkit.com/en/news/1541-chatgpt-dot-meeting-transcript"
+          },
+          {
+            "rank": 7,
+            "name": "Railway Express",
+            "url": "https://www.producthunt.com/products/railway-2",
+            "reason": "18 日已发布 https://railway.com/changelog/2026-12-18-railway-express"
+          },
+          {
+            "rank": 8,
+            "name": "OpenSurgery",
+            "url": "https://www.producthunt.com/products/opensurgery",
+            "reason": "手术模拟，未核实 AI 能力"
+          },
+          {
+            "rank": 9,
+            "name": "Prismfold",
+            "url": "https://www.producthunt.com/products/prismfold",
+            "reason": "万花筒相机，未核实 AI 功能"
+          },
+          {
+            "rank": 10,
+            "name": "PlainReq",
+            "url": "https://www.producthunt.com/products/plainreq",
+            "reason": "离线 HTTP 客户端，未见 AI 新功能"
+          },
+          {
+            "rank": 11,
+            "name": "Flights by The Weather Channel",
+            "url": "https://www.producthunt.com/products/the-weather-channel",
+            "reason": "航班天气信息，未见独立 AI 发布"
+          },
+          {
+            "rank": 12,
+            "name": "Roblox Build",
+            "url": "https://www.producthunt.com/products/roblox",
+            "reason": "8 日已有发布 https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond"
+          },
+          {
+            "rank": 13,
+            "name": "Stream My Drone",
+            "url": "https://www.producthunt.com/products/dji-live-bridge",
+            "reason": "无人机直播转发，未见 AI 功能"
+          },
+          {
+            "rank": 14,
+            "name": "Clips Collect",
+            "url": "https://www.producthunt.com/products/clips-collect",
+            "reason": "和弦图工具，未核实 AI 功能"
+          }
+        ],
+        "version": "https://github.com/n8n-io/werk/releases/tag/v0.1.102"
+      },
+      "github": {
+        "source": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md",
+        "checked": 18,
+        "eligible": 17,
+        "selected": 3,
+        "time": "GitHub Trending 全语言日榜存档，UTC 24 日 18:56:38 即北京 25 日 02:56。按归档 Stars Today 排序。事件为相邻两次快照所见新增里程碑或进入可见榜，不代表建库时间，不拿累计差额代替日增。NOCA 此前介绍过预览版，本次破 1.2 万星。",
+        "commit": "https://github.com/jastfan/github-trending/commit/cf860714490c190f8c06681659ae690143856f9c",
+        "previous": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-23.md",
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+            "total": 169706,
+            "stars24h": 1267,
+            "change": "上一快照 #13，累计 168,336 星",
+            "reason": "入选"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/google-gemini/demolab",
+            "total": 9237,
+            "stars24h": 550,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/google/skills",
+            "total": 27350,
+            "stars24h": 265,
+            "change": "上一快照 #4，累计 27,096 星",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/NVIDIA/NOCA",
+            "total": 12082,
+            "stars24h": 1654,
+            "change": "上一快照 #1，累计 10,832 星",
+            "reason": "入选"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/earendil-works/pi",
+            "total": 129326,
+            "stars24h": 424,
+            "change": "上一快照 #15，累计 128,899 星",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/stablyai/orca",
+            "total": 210446,
+            "stars24h": 3015,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "入选"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/kalil0321/reverse-api-engineer",
+            "total": 9719,
+            "stars24h": 851,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/f/prompts.chat",
+            "total": 180974,
+            "stars24h": 146,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/hacksider/Deep-Live-Cam",
+            "total": 101789,
+            "stars24h": 447,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/alibaba/open-code-review",
+            "total": 60767,
+            "stars24h": 440,
+            "change": "上一快照 #8，累计 60,300 星",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/BerriAI/litellm",
+            "total": 65741,
+            "stars24h": 80,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 12,
+            "link": "https://github.com/fastrepl/anarlog",
+            "total": 14061,
+            "stars24h": 378,
+            "change": "上一快照 #14，累计 13,725 星",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 13,
+            "link": "https://github.com/anthropics/skills",
+            "total": 211747,
+            "stars24h": 417,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 14,
+            "link": "https://github.com/pingdotgg/t3code",
+            "total": 110733,
+            "stars24h": 1050,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 15,
+            "link": "https://github.com/anthropics/sandbox-runtime",
+            "total": 8287,
+            "stars24h": 429,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 16,
+            "link": "https://github.com/pydantic/monty",
+            "total": 9812,
+            "stars24h": 124,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 17,
+            "link": "https://github.com/Thysrael/Horizon",
+            "total": 16811,
+            "stars24h": 360,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "合格，日增不足 1267"
+          },
+          {
+            "rank": 18,
+            "link": "https://github.com/x119/OpenIHU",
+            "total": 210,
+            "stars24h": 37,
+            "change": "上次可见榜未列，本次在榜",
+            "reason": "沃尔沃车辆控制，未见 AI 核心功能"
+          }
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "特朗普向 NBC 表示将签署芯片出口管制法案，尚未给出签字时间",
+          "description": "北京时间 12 月 25 日 **01:38**，NBC 新闻刊出对美国总统特朗普的电话采访。特朗普表示，虽然认为这项法案可能带来许多问题，他仍计划签署，**不会行使否决权**。此前美国国会两院已通过《出口管制现代化法案》，白宫一度没有明确交代将如何处理。现在能够确认的是总统公开说明了选择，采访没有给出签字的具体日期。特朗普随后在佛罗里达州对记者表示，会先仔细阅读文本。他还区分了希望保护的高端产品和希望继续外销的较标准化芯片。这样的分类表达了总统的偏好，采访没有列出划分两类芯片的技术阈值。法案涉及 **先进 AI 芯片** 及制造设备。路透社报道的两个关键环节，一是通过 **芯片追踪** 降低受限产品被转运的风险，二是让 **国会** 在先进芯片出口上有更大的监督权。对依赖 GPU 供货的企业，这两类变化影响的环节不同，前者关系到货物流向能否被核对，后者可能影响出口审批过程。到本期截止时，所查采访及报道都不足以证明某个具体型号的许可已经撤销，也无法据此给出新的到货日期。",
+          "highlight": "采购计划可以把**签署、实施和订单变更**分三栏记录。只有供应商确认某个型号或批次需要重新审核，才有依据调整对应训练任务的排期。",
+          "link": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "evidence": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+        },
+        {
+          "title": "印度就 AI 监管公开征求意见，智能体代办交易能否随时撤权成为焦点",
+          "description": "用户允许智能体查一张订单，是否也允许它改地址、付差价？印度电子和信息技术部 12 月 24 日公布的咨询文件，把这类具体问题放进了监管讨论。北京时间当晚 **23:02**，Moneycontrol 已报道这份文件。印度政府征求意见的内容包括现有行业规则能覆盖哪些场景、哪里需要有针对性的修订，以及是否需要单独立法。风险评估考虑系统的能力、**自主程度**、影响规模和造成的损害能否挽回。对能够调用工具的智能体，文件列举了几项保障措施，包括核实身份、把授权限定在特定操作、允许用户 **撤回权限**、记录行动，并在某些后果重大的动作前取得 **人工确认**。咨询文件还提到，责任应能追溯到授权或行使权限的个人与机构。例如，把查订单和付款拆成两项权限，即使查单成功，付款时仍有机会请用户核对金额。文件也讨论了拟设的 **印度 AI 安全研究院**、获认可的评测机构和行业监管者怎样分担测试工作。公众意见征集至 **2027 年 1 月 31 日**。这些安排仍在征求意见，不能把讨论中的模型测试方式写成所有产品都要先拿许可证。",
+          "highlight": "验证撤权是否有效，可以让一笔模拟付款先进入待处理队列，再撤回授权。真正值得检查的是**执行前是否重新鉴权**，以及日志能否还原这次拒绝。",
+          "link": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+          "evidence": "https://www.theweek.in/wire-updates/business/2026/12/24/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31.amp.html"
+        },
+        {
+          "title": "荷兰法院叫停 Meta 智能眼镜销售，限制用当地居民影像训练 AI",
+          "description": "戴眼镜的人按下录制键，站在对面的人能不能及时察觉？这个细节成了荷兰法院审理智能眼镜纠纷的关键。北京时间 12 月 24 日 **19:15**，路透社报道了阿姆斯特丹法院的裁定。法院当天公布的说明显示，两起紧急诉讼涉及 Meta 与眼镜制造商 Luxottica 等公司。法官认为，眼镜外观接近普通镜框，录制时闪烁的 **LED 提示灯** 也不足以让旁人可靠识别拍摄。即使佩戴者要为自己的行为负责，产品提供方仍须考虑如何保护旁人。争议也延伸到佩戴者把画面上传至社交平台，或调用眼镜里的语音助手之后。裁定一方面禁止在 **荷兰境内销售** 涉案眼镜，另一方面限制 Meta 处理在荷兰居住者的相关录音录像，包括用于 **训练 AI 模型**。法院认为，不能假定每个入镜者都同意上传，Meta 也未充分解释其他处理依据。若违反禁令，自 **2027 年 1 月 18 日** 起每天可能产生 10 万欧元的强制履行金，上限 **1000 万欧元**。这是紧急程序中的临时裁定，范围限于相关产品和处理活动，不能据此推断全欧洲的智能眼镜都已停售。",
+          "highlight": "测试录制提示时，真正需要观察的是**第一次见到设备的旁人**。让他们在逆光、嘈杂和侧面视角下辨认录制状态，比让熟悉说明书的员工验收更有意义。",
+          "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "evidence": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
+        },
+        {
+          "title": "Grok 4.8 改用 1.8 万亿参数循环模型，马斯克预告圣诞节后推出测试版",
+          "description": "北京时间 12 月 25 日 **06:08**，马斯克在 X 上更新了 Grok 4.8 的发布计划。原先准备采用的 **1.7 万亿参数** 非循环模型，被正在进行强化学习的 **1.8 万亿参数** 循环模型取代。按两组公开数字计算，参数规模只增加了约 5.9%。更值得关注的是计算方式发生了变化。常规做法可以用更多独立层逐步处理输入，**循环结构** 则允许一组已有权重被重复使用，在不为每一遍都增加整套参数的情况下，给模型更多处理步骤。原帖没有说明实际复用哪些层、循环多少次，或是否根据题目调整次数。重复计算仍然要占用时间，仅看参数量，无法判断生成同样长度的答案要等多久。马斯克表示循环版本在内部比较中表现更好，但这条消息没有附上测试集、推理预算或逐项成绩。他预计圣诞节后不久至少推出一个 **测试版**，没有给出正式开放日期、价格和接口。原帖还提到另一个 **3.6 万亿参数** 的循环模型已经开始训练，预计约 20 天完成。这是另一项训练进度预估，不能把它当成 Grok 4.8 的上线倒计时。",
+          "highlight": "等测试版开放后，用同一批需要反复修正的编程题，分别限制总耗时和输出长度，再比较**一次通过率与等待时间**，就能看清多轮计算的代价。",
+          "link": "https://elonmuskarchive.org/posts/2136222634945790377",
+          "evidence": "https://m.ithome.com/html/1047273.htm"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "21st 让编程助手先看设计参考，再把不同版本放上画布",
+          "description": "同样一句「简洁一些」，可能指删掉次要按钮，也可能指给正文留出更多空白。北京时间 12 月 24 日 16:01 在 Product Hunt 发布的 **21st**，在太平洋时间 24 日精选日榜排 **第 1**。它把这类容易误解的偏好变成编程助手可以反复读取的参考。做一个阅读页时，可以先收藏一张文章页和一个工具栏，分别写明想保留前者的行宽、后者的按钮层级，再连接 **Claude Code、Codex 或 Cursor**。助手先读这些说明，把几种设计方向放在 **画布** 上。选中具体位置留言，例如让日期退到标题下一行，下一版就有了明确的修改对象。团队也可以回看版本，确认这次改动有没有破坏先前认可的布局。产品页列出超过 **1.2 万份** 附代码的界面素材，适合寻找可落地的组件。官网免费档允许创建 **两个项目**，每天解锁两次。专业档按年付费时每位编辑每月 10 美元。拿到组件后还要检查它在真实数据下的表现，尤其是中文长标题、缺图和小屏换行。",
+          "highlight": "给每张参考图只写一条**明确要保留的特征**，再用一篇标题很长的真实文章试排。这样更容易分辨助手学到了版式规则，还是只模仿了配色。",
+          "link": "https://21st.dev/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/24"
+        },
+        {
+          "title": "Skylight 把编程助手的提问和额度放到屏幕顶端",
+          "description": "让助手在终端跑测试，切到编辑器修另一个问题，十分钟后才发现它一直在等你选配置。**Skylight** 想缩短这段空等。它于北京时间 12 月 24 日 16:01 在 Product Hunt 发布，在太平洋时间 24 日精选日榜排 **第 3**。装好后，可以把屏幕顶部的小条设为悬浮岛或刘海样式。把指针移过去，就能展开查看 **Claude Code 和 Codex** 的额度、助手提出的问题及构建结果。遇到需要选择的步骤，可以就地回答，再回到正在编辑的文件。和轮流翻查多个终端相比，这种方式适合同时盯着构建和代码生成的人。顶栏还可以显示通话、音乐同步歌词和专注计时器，共有 **十种主题**。应用以 **Rust** 编写，免费开源，官网列出 Windows 11、macOS 13 及以上和 Ubuntu 22.04 及以上。开发者给出的约 **5 MB** 是 Windows 空闲时的内存占用，不能用来估算所有系统同时显示多项状态时的开销。官网下载页还标明程序未签名，受管设备需要先核对安装政策。",
+          "highlight": "把需要你回答的问题和普通构建通知分开观察一周。如果切换窗口少了却经常被无关消息打断，优先保留**会阻塞任务的提醒**，收益更容易看清。",
+          "link": "https://coppsary.github.io/skylight.website/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/24"
+        },
+        {
+          "title": "n8n Werk 开放桌面研究预览，多个编程智能体可并行交付原型",
+          "description": "要同时改一张流程图和一个交互原型，传统做法通常是在两个对话里分头发需求，再截图标出修改位置。北京时间 12 月 24 日 16:01 在 Product Hunt 发布的 **n8n Werk**，在太平洋时间 24 日精选日榜排 **第 4**。它把工作放进一个桌面应用里，允许多个编程智能体并行执行。产品经理可以先把需求拆成两份，分别交给不同会话，再直接在产出的 **图表、原型和文件** 上评论。比如在退款流程的审批节点标出漏掉的超时分支，让负责原型的助手补上相应状态。稳定重复的操作还可以交给机器人，按需接入 Linear、Slack 和 Notion。使用者可复用已有的 Claude 或 ChatGPT 订阅，也能配置 **API 密钥** 或本地模型。它是 n8n Labs 的免费 **研究预览版**，按 Apache 2.0 许可发布，支持 Apple 芯片 Mac 和 Linux。发布记录显示，北京时间 25 日 06:39 已出现 **0.1.102** 版。应用免费，外部模型调用和多任务并行消耗的本地资源仍由使用者承担。",
+          "highlight": "并行拆任务前，先让两边共用一份**状态和字段清单**。否则流程图补好了超时分支，原型却用了另一个状态名，最后还是要人工重新对齐。",
+          "link": "https://github.com/n8n-io/werk/releases",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/24"
+        },
+        {
+          "title": "Fastdive 让 Mac 指针听懂口令，发送和删除前先确认",
+          "description": "远程给同事解释一个复杂的设置页面时，经常要来回确认「你看到的第三个开关是不是我说的那个」。**Fastdive** 把一个带表情的指针放在 Mac 桌面，能按要求查看屏幕、画出位置，也能点击、输入和语音回答。它于北京时间 12 月 24 日 16:01 在 Product Hunt 发布，在太平洋时间 24 日精选日榜排 **第 5**。初次体验可以打开一份虚构的会议记录，让它指出要复制的段落，再把行动项填进空白邮件。开发者称，遇到 **发送、付款或删除** 会先请求确认。这个流程让用户能在动作发生前检查对象与内容，尤其适合不熟悉菜单布局的人。应用免费开源，需要 **Apple 芯片** 和 macOS 26 或更高版本，可接入已有 Claude Code，也可自备 Claude、Google 或 OpenAI 的密钥。官网说明，密钥保存在 **系统钥匙串**，内置语音能在 Mac 上运行。语音合成的位置不能说明屏幕理解也在本机完成，接入外部模型前仍需核对截图和文本的去向。",
+          "highlight": "第一次试用只开虚构数据，故意在确认前更换收件人，看助手能否要求**重新核对操作对象**。这种测试比顺利发出一封邮件更能说明边界。",
+          "link": "https://fastdive.velofy.co/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/24"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "Orca 日增 3015 星，从 Slack 派发修复任务，在桌面接手代码审查",
+          "description": "北京时间 12 月 25 日 **02:56**，GitHub 日榜快照中，Orca 累计 **210446 星**，24 小时新增 **3015 星**，在所查 AI 项目中增量最大。这款以 **TypeScript** 编写的开发工具允许团队把现有的 Claude Code 或 Codex 接入本地或远程机器。工程师可以从 **Slack** 提交缺陷，让机器人复现问题、修改代码并跑测试，再回到桌面检查变更、接手终端。仓库采用 **MIT 许可**，自备模型订阅和运行环境，项目开源并不包含推理额度。",
+          "highlight": "试点时选历史上有稳定复现步骤的缺陷，记录从派单到**首次通过人工审查**的时间，把误修后的返工也算进去，才能衡量并行跑任务是否划算。",
+          "link": "https://github.com/stablyai/orca",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "title": "NVIDIA NOCA 突破 1.2 万星，把桌面操作和智能体运行环境分开",
+          "description": "北京时间 12 月 25 日 **02:56**，NVIDIA NOCA 在日榜累计 **12082 星**，24 小时新增 **1654 星**，前次归档为 10832 星。这套 **Python** 实验工具面向研究电脑操作的团队，智能体在 **OpenShell 沙箱** 中运行，受文件和网络策略约束，实际操作则发生在另一台目标机的用户会话里。准备好模型服务和隔离的测试桌面后，可以固定任务、替换规划与执行模型，再检查操作记录和授权请求。代码采用 **Apache 2.0** 许可。",
+          "highlight": "实验中把目标机恢复到同一快照，再分别替换规划模型和执行模型。这样更容易判断失败来自**计划选错**，还是点错位置、窗口失焦等操作问题。",
+          "link": "https://github.com/NVIDIA/NOCA",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        },
+        {
+          "title": "UI UX Pro Max 从日榜第 13 升至第 1，单日新增 1267 星",
+          "description": "北京时间 12 月 25 日 **02:56**，UI UX Pro Max 在两次日榜快照间由第 13 升至 **第 1**，累计 **169706 星**，24 小时新增 **1267 星**，按增量排在 Orca 和 NOCA 之后。它给编程助手提供可检索的设计规则。前端开发者装好 **Python 3** 并接入技能后，可输入产品类型和风格，生成包含布局、色板、字体与常见误区的设计建议，再按组件补查交互规范。仓库采用 **MIT 许可**。这次变化是榜位上升，设计检索能力此前已有。",
+          "highlight": "先让助手把配色和间距映射到项目已有的设计变量，再抽查表单错误态与键盘焦点。比起单看首页效果，这更能检验**跨页面的一致性**。",
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-24.md"
+        }
+      ]
+    }
+  }
+}
