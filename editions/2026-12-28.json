@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-28",
+  "weekday": "星期一",
+  "generatedAt": "2026-12-28 08:11",
+  "selection": {
+    "cutoff": "2026-12-28 08:11",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://www.ithome.com/1/048/226.htm",
+          "eventAt": "2026-12-27 19:52",
+          "eventSource": "https://www.ithome.com/1/048/226.htm",
+          "reports": [
+            "https://www.nbd.com.cn/articles/2026-12-27/4688456.html",
+            "https://www.autohome.com.cn/news/202612/1319230.html",
+            "https://news.mydrivers.com/1/1176/1176363.htm",
+            "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/",
+            "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/",
+            "https://www.yicai.com/news/103508559.html",
+            "https://www.cls.cn/detail/2573784",
+            "https://www.bjnews.com.cn/detail/1798382078129532.html"
+          ]
+        },
+        {
+          "link": "https://elonmuskarchive.org/posts/2137043760143814680",
+          "eventAt": "2026-12-27 12:31",
+          "eventSource": "https://x.com/elonmusk/status/2137043760143814680",
+          "reports": [
+            "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0852743.shtml",
+            "https://m.cls.cn/detail/2573628",
+            "https://www.ithome.com/1/048/139.htm",
+            "https://www.fxw.com.cn/ai/202612/280724.html"
+          ]
+        },
+        {
+          "link": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+          "eventAt": "2026-12-27 19:42",
+          "eventSource": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+          "reports": [
+            "https://fuitesinfos.fr/article/2026-12-24-mistral-ai",
+            "https://hacked.com/news/mistral-vibe-sandbox-access-notification/",
+            "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227"
+          ]
+        },
+        {
+          "link": "https://www.stcn.com/article/detail/4397428.html",
+          "eventAt": "2026-12-27 18:45",
+          "eventSource": "https://www.stcn.com/article/detail/4397428.html",
+          "reports": [
+            "https://www.ithome.com/1/048/237.htm",
+            "https://news.mydrivers.com/1/1176/1176366.htm"
+          ]
+        },
+        {
+          "link": "https://codex-reset.com.cn/en/announcements/auto-2136995950824673692",
+          "eventAt": "2026-12-27 09:21",
+          "eventSource": "https://x.com/thsottiaux/status/2136995950824673692",
+          "reports": [
+            "https://news.mydrivers.com/1/1176/1176309.htm",
+            "https://sysnote.net/news/openai-s-tibo-announces-a-third-holiday-codex-usage-limit-reset-by-4pm-pst-on-de"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/27",
+      "candidates": [
+        {
+          "rank": 3,
+          "link": "https://bloodbrowser.context.dev/",
+          "eventAt": "2026-12-28 01:25",
+          "eventSource": "https://github.com/context-dot-dev/blood-browser/releases/tag/v0.1.10"
+        },
+        {
+          "rank": 4,
+          "link": "https://towerofhn.taptappers.club/",
+          "eventAt": "2026-12-27 16:01",
+          "eventSource": "https://www.producthunt.com/products/tower-of-hn"
+        },
+        {
+          "rank": 10,
+          "link": "https://lllab.space/",
+          "eventAt": "2026-12-27 16:01",
+          "eventSource": "https://www.producthunt.com/products/learning-loop-lab"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/trending",
+      "candidates": [
+        {
+          "link": "https://github.com/Panniantong/Agent-Reach",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 1913
+        },
+        {
+          "link": "https://github.com/Thysrael/Horizon",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 1579
+        },
+        {
+          "link": "https://github.com/opendatalab/MinerU",
+          "eventAt": "2026-12-27 16:46",
+          "eventSource": "https://github.com/opendatalab/MinerU/commit/61a9969cc6090da503be4c00dd91b761ae31cad3",
+          "stars24h": 963
+        },
+        {
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 770
+        },
+        {
+          "link": "https://github.com/sergebulaev/linkedin-skills",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 675
+        },
+        {
+          "link": "https://github.com/google-gemini/demolab",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 504
+        },
+        {
+          "link": "https://github.com/NVIDIA/warp",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 230
+        },
+        {
+          "link": "https://github.com/yushui2022/Moltskin-Browser",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 227
+        },
+        {
+          "link": "https://github.com/openai/whisper",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 204
+        },
+        {
+          "link": "https://github.com/agegr/pi-web",
+          "eventAt": "2026-12-27 23:44",
+          "eventSource": "https://github.com/agegr/pi-web/commit/5e5d582f24409adcbe4f81cdb22e485f3bc66696",
+          "stars24h": 200
+        },
+        {
+          "link": "https://github.com/lusor-ai/lusor",
+          "eventAt": "2026-12-28 02:07",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+          "stars24h": 58
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "source": "公司公告、原帖与档案、GitHub Release、Hugging Face 模型及空间、Hacker News 首页、路透、法新社、财联社、IT之家、快科技、新京报及中英法韩科技媒体；反查 TechCrunch、The Verge、VentureBeat、The Decoder、机器之心。",
+        "time": "北京时间28日07:57起检索，08:10复核。按实际核实的不同独立媒体计数，排除时间来源、自动聚合与同稿转载。",
+        "checked": 23,
+        "eligible": 5,
+        "selected": 5,
+        "excluded": [
+          [
+            "HBM4E韩联社27日07:34已有报道，早于成稿窗口",
+            "https://www.yna.co.kr/view/AKR20261227012100003?section=industry%2Findustrial-enterprise"
+          ],
+          [
+            "优必选下线26日，非当日事件",
+            "https://www.ithome.com/1/048/097.htm"
+          ],
+          [
+            "华擎套件11月24日",
+            "https://www.asrockind.com/en-gb/article/326"
+          ],
+          [
+            "远程部署原帖27日02:55",
+            "https://www.ithome.com/1/048/042.htm"
+          ],
+          [
+            "短剧数据11月已见",
+            "https://www.caixin.com/2026-11-05/102501316.html"
+          ],
+          [
+            "Harness 27日00:14发布",
+            "https://www.ithome.com/1/047/995.htm"
+          ],
+          [
+            "词元统计新华社26日15:38已报",
+            "https://www3.xinhuanet.com/tech/20261226/ee61662950ab4b7d941f98b65092443d/c.html"
+          ],
+          [
+            "铭凡25日已报",
+            "https://www.ithome.com/1/047/337.htm"
+          ],
+          [
+            "天胜一号26日已报",
+            "https://www.ithome.com/1/047/902.htm"
+          ],
+          [
+            "Beam 2.0在21日",
+            "https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models"
+          ],
+          [
+            "Windows访谈原录制或公开时间未落实",
+            "https://www.ithome.com/1/048/214.htm"
+          ],
+          [
+            "银企直联首报26日；机构回应的其他稿多转引同一采访，未核实新的独立采访及AI归因",
+            "https://www.nbd.com.cn/articles/2026-12-27/4688388.html"
+          ],
+          [
+            "法院案例26日央视已披露",
+            "https://www.ithome.com/1/048/027.htm"
+          ],
+          [
+            "债务保险未取得带完整时标的原文",
+            "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+          ],
+          [
+            "马斯克关于公司年龄的原帖25日",
+            "https://news4u.ai/briefings/ais_ec015d346449109cfc7393c4e16e8743"
+          ],
+          [
+            "英国假期报道原始时间26日14:55 UTC",
+            "https://www.thetimes.com/business/technology/article/hackers-overwhelm-emergency-cyber-squads-6s85nfplk"
+          ],
+          [
+            "模型上传26日13:42",
+            "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+          ],
+          [
+            "Qwen Code 26日15:10发布",
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+          ]
+        ],
+        "verification": [
+          "比亚迪取19:52现场报道，第一财经、财联社均取原稿，不重复计入东方财富和新浪分发。",
+          "Grok以原帖编号与归档04:31 UTC交叉核对，新浪12:38、财联社13:07、IT之家14:47、发现者18:04；图为作者称的前次结果。",
+          "Vibe取12:42 CET首次核到的邮件公开报道，13:04 CET邮件图、16:11 UTC技术报道、19:26 CET法新社公司答复。法新社多地分发只计一次。",
+          "NORA以18:45人民财讯为时标，同稿转载不计，IT之家20:11与快科技21:02。",
+          "X直读受限，两项用编号及嵌文复核。Codex 01:21 UTC，快科技09:49、sysnote 15:40；发现者与快科技叙述雷同从严合并，跟踪页不计媒体。https://codex-reset.com.cn/en/"
+        ]
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/leaderboard/daily/2026/12/27",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "time": "太平洋标准时间 12 月 27 日 Product Hunt 精选日榜。按北京时间28日08:08复查时的进行中榜单；16:01按官方00:01 PST规则换算，仅标记平台上线，不推断官网首发。全榜逐位核对，未以积分替代票数。",
+        "checked": 12,
+        "eligible": 3,
+        "selected": 3,
+        "rows": [
+          {
+            "rank": 1,
+            "name": "Product Hunt Wrapped 2026",
+            "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025",
+            "reason": "平台年度回顾，未见新 AI 能力"
+          },
+          {
+            "rank": 2,
+            "name": "T3 Code v0.1.18",
+            "url": "https://www.producthunt.com/products/t3-code",
+            "reason": "对应稳定版北京时间26日08:39发布，更新的夜间构建并非本次所列版本 https://github.com/pingdotgg/t3code/releases/tag/v0.1.18"
+          },
+          {
+            "rank": 3,
+            "name": "Blood Browser",
+            "url": "https://www.producthunt.com/products/blood-browser",
+            "reason": "入选"
+          },
+          {
+            "rank": 4,
+            "name": "Tower of HN",
+            "url": "https://www.producthunt.com/products/tower-of-hn",
+            "reason": "入选"
+          },
+          {
+            "rank": 5,
+            "name": "Reverse API Engineer",
+            "url": "https://www.producthunt.com/products/reverse-api-engineer",
+            "reason": "26日已刊，未证实此次榜单对应独立新版本"
+          },
+          {
+            "rank": 6,
+            "name": "Hy4.1-flash",
+            "url": "https://www.producthunt.com/products/hunyuan-a13b",
+            "reason": "24日已有模型权重报道 https://www.ithome.com/1/046/799.htm"
+          },
+          {
+            "rank": 7,
+            "name": "ElevenLabs Voice Design v4",
+            "url": "https://www.producthunt.com/products/elevenlabs",
+            "reason": "16日已发布 https://elevenlabs.io/blog/voice-design-v4"
+          },
+          {
+            "rank": 8,
+            "name": "Canva Dream Lab",
+            "url": "https://www.producthunt.com/products/canva",
+            "reason": "15日已有首发 https://www.launchvideo.com/directory/canva-3"
+          },
+          {
+            "rank": 9,
+            "name": "Traversal: Remote Desktop",
+            "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+            "reason": "远程桌面，未核到新 AI 功能"
+          },
+          {
+            "rank": 10,
+            "name": "Learning Loop Lab",
+            "url": "https://www.producthunt.com/products/learning-loop-lab",
+            "reason": "入选"
+          },
+          {
+            "rank": 11,
+            "name": "KineForge Walker",
+            "url": "https://www.producthunt.com/products/kineforge-walker",
+            "reason": "26日22:22已有步行仿真，之后仅核到样式和分享图修改 https://huggingface.co/spaces/KineforgeLab/kineforge-walker/commits/main"
+          },
+          {
+            "rank": 12,
+            "name": "whatthefuck.in",
+            "url": "https://www.producthunt.com/products/whatthefuck-in",
+            "reason": "趣味图表，未核到 AI 功能"
+          }
+        ]
+      },
+      "github": {
+        "source": "https://github.com/trending",
+        "checked": 13,
+        "eligible": 11,
+        "selected": 3,
+        "time": "北京时间28日07:57首查，08:06、08:08、08:09复核。排序取08:09:37完整日榜。同日02:07归档只用于核对当轮里程碑。",
+        "archive": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+        "previous": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+        "method": "按整张全语言日榜 stars today 降序，事件取有时间记录的上榜变化、当轮新增里程碑或实质提交。累计星数只作背景，前后总数之差不当日增。",
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/Thysrael/Horizon",
+            "stars24h": 1579,
+            "total": 21002,
+            "change": "上次 #1 累计 19280，本次归档 #1 累计 20743",
+            "reason": "入选"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/0x0funky/agent-sprite-forge",
+            "stars24h": 770,
+            "total": 8957,
+            "change": "上次 #2 累计 7882，本次归档 #2 累计 8784",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/Panniantong/Agent-Reach",
+            "stars24h": 1913,
+            "total": 126650,
+            "change": "前次可见榜未列，本次归档 #3 累计 126330",
+            "reason": "入选"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/sergebulaev/linkedin-skills",
+            "stars24h": 675,
+            "total": 8037,
+            "change": "上次 #11 累计 7094，本次归档 #4 累计 7849",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/google/or-tools",
+            "stars24h": 649,
+            "total": 15943,
+            "reason": "通用组合优化套件，未确认 AI 专项新进展"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/opendatalab/MinerU",
+            "stars24h": 963,
+            "total": 87155,
+            "change": "按仓库提交记录",
+            "reason": "入选"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/google-gemini/demolab",
+            "stars24h": 504,
+            "total": 11291,
+            "change": "上次 #9 累计 10660，本次归档 #7 累计 11178",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/openai/whisper",
+            "stars24h": 204,
+            "total": 116275,
+            "change": "前次可见榜未列，本次归档 #8 累计 116127",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/yushui2022/Moltskin-Browser",
+            "stars24h": 227,
+            "total": 1141,
+            "change": "前次可见榜未列，本次归档 #9 累计 1017",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/HeyPuter/everything",
+            "stars24h": 1529,
+            "total": 14417,
+            "reason": "HeyPuter/everything 是通用应用重建合集，README 主线为办公与创意软件，未核到专门的 AI 产品进展"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/agegr/pi-web",
+            "stars24h": 200,
+            "total": 9511,
+            "change": "按仓库提交记录",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 12,
+            "link": "https://github.com/lusor-ai/lusor",
+            "stars24h": 58,
+            "total": 1718,
+            "change": "前次可见榜未列，本次归档 #11 累计 1545",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 13,
+            "link": "https://github.com/NVIDIA/warp",
+            "stars24h": 230,
+            "total": 8067,
+            "change": "前次可见榜未列，本次归档 #12 累计 7946",
+            "reason": "合格，日增低于第三名"
+          }
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "比亚迪向超 300 万天神之眼 C 用户开放城市领航，首批开始推送",
+          "description": "比亚迪把此前主要用于高速和快速路的辅助驾驶体验带到了更多城市道路。北京时间 12 月 27 日 **19:52**，IT之家已报道当晚智能化发布会的消息。比亚迪宣布，搭载天神之眼 C 的车辆将分批获得 **城市领航视觉版**，相关软件和功能终身免费。按发布会口径，覆盖用户超过 **300 万**。新京报记者梳理发现，升级涉及王朝、海洋、方程豹和腾势的 **34 款车型**。第一财经梳理的路线图显示，比亚迪今年 5 月调整了方案，跳过需要先记住路线的阶段，转向无图端到端方案。车主收到更新的时间并不相同，首批从 27 日开始，第二批和第三批分别计划在 **2027 年 1 月底、2 月底** 启动。与带激光雷达的 A、B 方案不同，C 采用纯视觉路线，不依赖高精地图。厂商列举的适用场景包括环岛通行、路口礼让和窄路会车。技术对照表把 **100 TOPS** 的算力和 70 亿参数的云端模型列在不同栏里，不能据此认定车端在实时运行完整的云端模型。这次推送的是辅助驾驶功能，发布会上另行谈及的 L3 准入进度不在这次升级范围内。",
+          "highlight": "对已经买车的人，最有用的比较是**自己的配置何时收到哪些功能**。先核对车辆版本和升级说明，再看演示中哪些场景与日常通勤真正重合。",
+          "link": "https://www.ithome.com/1/048/226.htm",
+          "evidence": "https://www.nbd.com.cn/articles/2026-12-27/4688456.html"
+        },
+        {
+          "title": "马斯克晒出 Grok 旧测评，图中 1.8T 版本仍落后 Gemini Neon 2.6 分",
+          "description": "北京时间 12 月 27 日 **12:31**，马斯克回复 Epic Games 首席执行官蒂姆·斯威尼时称，Grok 4.8 已在若干单项测试中超过谷歌的 Neon。他同时加了一个条件，若网上流传的 Neon 2 成绩属实，可能要靠 **3.6 万亿参数** 的版本才能追上。随后他贴出一张 Artificial Analysis **智能指数 5.1.1** 的对比图，并说明这是上一次测量的结果。图中标为 1.8T frontrunner 的版本得到 **56.8 分**，比 Grok 4.7 的 xhigh 档高 **22.4 分**，但仍比 Gemini 4 Neon 的 xhigh 档低 **2.6 分**。单项领先和综合分落后可以同时成立，尤其是这里比较的还可能是不同训练阶段。马斯克称模型此后又有改进，却没有同时公开最新一轮的完整分项数据、测试设置或推理成本。与 25 日公布的选型计划相比，这次新增的是一张可供比较的阶段成绩图。图表本身不能证明新版已全面领先，也没有给出公众可以调用该版本的时间。",
+          "highlight": "把图里的**旧综合成绩**和口头提到的新单项成绩分别记录，等相同版本、相同推理预算下的数据齐全，再决定是否替换已经稳定运行的模型。",
+          "link": "https://elonmuskarchive.org/posts/2137043760143814680",
+          "evidence": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0852743.shtml"
+        },
+        {
+          "title": "Mistral 确认 Vibe 部分临时工作区曾被访问，尚无法确定复制了哪些内容",
+          "description": "北京时间 12 月 27 日 **19:42**，法国媒体 Cyberattaque 公开了 Mistral 发给部分用户的通知内容。22 分钟后，Fuites Infos 刊出隐去个人信息的邮件截图。邮件日期是 **12 月 24 日**，涉及的工作区则创建于 **11 月 3 日和 4 日**。到北京时间 28 日凌晨，法新社又取得公司回应，Mistral 称已在几小时内控制住未经许可的访问，并直接通知受影响的客户。这份公开回应补上了处置进度，仍没有披露全部受影响任务的清单。**Vibe Code 和 Vibe Work** 会为部分云端任务建立临时运行环境。按照通知，只有在上述两天创建、事发时仍处于活跃状态的部分 **沙盒** 才可能受影响。具体取决于任务，里面可能有用户上传的文件、从代码仓库读取的源码或对话历史。公司无法确定对方复制了哪些材料，公开资料也没有给出受影响账户总数。一次性环境会随任务结束而消失，但当时放进环境里的长期凭据可能在任务结束后继续有效，这也是开发团队需要回看当时任务记录的原因。",
+          "highlight": "排查时先从**收到通知的工作区和任务时间**入手，核对当时挂载过的仓库与凭据，优先处理仍然有效的授权，避免把所有历史会话一概判为泄露。",
+          "link": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+          "evidence": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai"
+        },
+        {
+          "title": "智元预告 12 月 29 日首秀 NORA，机器人从群舞走向单独登台",
+          "description": "北京时间 12 月 27 日 **18:45**，人民财讯报道智元新发布的机器人预告。按随后公布的时间，名为 **NORA** 的超拟人机器人将于 **12 月 29 日 14:30** 首次亮相。智元这次用“具身偶像”介绍产品，预告强调外在形态、动作和互动体验，没有列出关节数量、连续工作时间和售价。“全球首个”是公司的宣传用语，目前没有可用于横向比较的统一标准。智元此前已经把机器人带上舞台。快科技回顾，今年 **2 月 8 日** 的机器人晚会有 200 多台机器人参与，开场舞就用了 **24 台灵犀 X2**，靠群控完成配合。那次晚会推出了 12 个节目，开场的主要难点之一是让不同位置的机器在同一拍开始和收住动作。群体演出可以事先排好走位、节拍和动作，单个角色面对观众时还会遇到另一些问题。比如突然有人插话，它能否判断说话人的位置，停下当前动作，并在回答后自然接回原来的表演？这些都需要看现场连续演示。预告本身没有说明哪些动作由工作人员控制、哪些由系统自主生成，也没有宣布对外出售或可供商演租用的日期。",
+          "highlight": "看首秀时可以留意一次**临场打断后的恢复**。从听见问题到转身、作答再回到原有节奏的完整过程，比几个剪在一起的高难度动作更能说明互动水平。",
+          "link": "https://www.stcn.com/article/detail/4397428.html",
+          "evidence": "https://www.ithome.com/1/048/237.htm"
+        },
+        {
+          "title": "Codex 第三轮假期额度重置预告时间已到，覆盖套餐仍待确认",
+          "description": "北京时间 12 月 27 日 **09:21**，OpenAI 的 Thibault Sottiaux 在 X 上确认，部分 Plus 用户等待的上一轮额度重置已经处理完毕，并预告还会再安排一轮。原帖使用的是美国太平洋标准时间，写明最晚在当地 27 日下午 4 点完成，换算到北京就是 **12 月 28 日上午 8 点**。这里有两个容易混淆的状态。已经确认完成的是此前卡住的 **Plus 重置**，而这个截止时间对应的是接下来的 **第三轮安排**。本期截稿时已经过了预告时间，查阅的跟踪页面仍标注等待确认，尚不能据此断言所有符合条件的账号都收到了新额度。公告没有逐项列出覆盖的订阅套餐，也没有说明各类限额是否一起恢复。对已经启用 **共享用量** 的用户，在聊天中处理复杂任务和使用 Codex 编程都可能影响可用余额。要排一轮长时间代码评审，可以先打开设置中的 **使用情况**，核对剩余额度和下次重置时间。节日额外重置不代表日常套餐的长期额度提高，第三方倒计时走完也不等于账号状态已更新。",
+          "highlight": "准备启动耗时任务时，先看**自己账号里的可用余额**，再把评审拆成可以单独交付的模块。即便额度分批恢复，已经做完的检查也能先验收。",
+          "link": "https://codex-reset.com.cn/en/announcements/auto-2136995950824673692",
+          "evidence": "https://news.mydrivers.com/1/1176/1176309.htm"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "Blood Browser 把无头浏览器装进 26 MB 文件，智能体可直接读取网页正文",
+          "description": "假设团队每天都要把公开的产品更新页整理成一份差异清单，直接下载 HTML 有时只有空壳，为每个任务启动完整浏览器又要付出额外成本。太平洋时间 12 月 27 日 Product Hunt 精选日榜 **第 3** 的 Blood Browser，把 JavaScript 执行和页面输出放进一个约 **26 MB** 的可执行文件里，不依赖 Chromium。先选一个允许自动读取的公开页面，从命令行导出 **Markdown**，再用截图核对表格、脚注和展开项有没有丢失。需要交给智能体时，可以通过 **MCP** 接入，也可沿用 Playwright、Puppeteer 或 Selenium。北京时间 28 日 **01:25** 发布的 0.1.10 版，改进了脚本运行过久后页面继续工作的处理。项目以 MIT 许可免费开源。官网一项对比使用 **240 个页面** 的离线回放，网络延迟和实际站点变化不在测试内。作者还提醒，部分布局与 Chrome 有差异，传输安全实现尚未审计，试用时应限于公开、无敏感信息的内容。",
+          "highlight": "先拿一批有标准答案的页面，统计**标题、发布日期和正文都提取正确**的比例，再比较每分钟能处理几页。漏掉更新日期会直接破坏后面的排序。",
+          "link": "https://bloodbrowser.context.dev/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/27"
+        },
+        {
+          "title": "Tower of HN 用 Kokoro 给评论配音，30 条热门讨论可以逐层收听",
+          "description": "一场技术争论往往分散在一长串折叠回复里，读到后面，很容易忘记这句反驳针对的是谁。北京时间 12 月 27 日 16:01 在 Product Hunt 发布的 **Tower of HN**，在太平洋时间 27 日精选日榜排 **第 4**。它把 Hacker News 首页变成一栋 **30 层** 的楼，每层对应一篇帖子，桌子代表不同的讨论分支。挑一层按下 Listen in，坐到感兴趣的桌旁，评论就会按原文朗读。作者使用开放语音模型 **Kokoro**，给同一名评论者保留相同的声音，人物还会转向自己正在回复的对象。没听清上下文，可以拖动底部的 **时间线** 从第一条评论重听。想随意浏览，就让 Lean back 自动带你换桌。它在手机和电脑浏览器里都可免费使用，无需注册。作者说这个模型可以在普通 CPU 上运行，访问者不需要自己安装语音服务。合成音色主要用于区分说话人，并不代表发帖人的真实声音。碰到代码、反讽或引用其他人的段落，最好回到原帖确认标点、缩进和引用边界，再判断对方的意思。",
+          "highlight": "选一条观点分歧明显的讨论，先听两分钟，再对照原文画出**谁在回应谁**。如果人物转向能帮你找回分支，这个界面就比单纯朗读更有用。",
+          "link": "https://towerofhn.taptappers.club/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/27"
+        },
+        {
+          "title": "Learning Loop Lab 用动画拆解智能体与模型，12 门课程可逐步回放",
+          "description": "一个请求从提示词走到工具调用，中间到底是谁做了决定？**Learning Loop Lab** 把抽象的软件流程画成可以逐步推进的等距视图。它于北京时间 12 月 27 日 16:01 在 Product Hunt 发布，在太平洋时间 27 日精选日榜排 **第 10**。作者公布的内容包括 **12 门免费课程**、共 **276 节课**。其中三门聚焦 AI，分别讲怎样使用 Claude 构建智能体、怎样用 **Google ADK** 组织智能体，以及模型怎样工作。其余课程覆盖前后端、数据库、系统设计、算法和移动开发等基础。学习时可以先选一个熟悉的过程，例如负载均衡器分发请求。每推进一步前，先猜下一条数据会到哪里，再看动画里的连线和节点变化，最后读实现同一过程的代码。换到智能体课程时，沿用这个办法追踪输入和返回值，能更容易发现自己漏掉的中间步骤。网页支持英语和越南语，无需登录或 API 密钥，学习进度保存在浏览器里。图中的多数数值用于示意。动画使用预设示例，真要把流程接到自己的项目里，还得另外验证超时、错误返回和权限不足时会发生什么。",
+          "highlight": "把动画停在工具返回结果的那一刻，试着写出**下一步需要的最少状态**。能解释哪些信息必须保留、哪些可以丢弃，才算能把示例迁到自己的代码里。",
+          "link": "https://lllab.space/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/27"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "Agent Reach 日增 1913 星，让编程助手对照视频字幕和项目讨论",
+          "description": "北京时间 12 月 28 日 **02:07** 的日榜快照中，Agent Reach 已从上次可见榜外进入第 3。复查时它累计 **126650 星**，24 小时新增 **1913 星**，按增量位居本轮首位。这套 **Python** 工具可以给编程助手接入公开网页、视频字幕和 GitHub 讨论。比如读完一个库的教程，再查对应版本的议题，找出已失效的步骤。项目采用 **MIT 许可**，可用 uv 从官方发布包安装。部分字幕需要登录，无字幕视频的语音转写还要自备模型服务密钥。",
+          "highlight": "最有价值的是让助手分别贴出**视频时间点和对应版本的讨论链接**，这样即使演示早已过时，你也能判断究竟是哪一步发生了变化。",
+          "link": "https://github.com/Panniantong/Agent-Reach",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Horizon 日增 1579 星，把不同主题的新闻分开打分",
+          "description": "北京时间 12 月 28 日 **02:07**，Horizon 连续两次出现在日榜榜首，累计星数从 19280 增至 20743。复查时累计 **21002 星**，榜单显示过去 24 小时新增 **1579 星**。它能收集 RSS、Hacker News 和 GitHub 动态，按主题设定不同的 **十分制评分规则**，归并重复报道后再用模型生成双语简报。研究者可以让论文摘要侧重实验设置，工具更新只列迁移影响。项目采用 **MIT 许可**，本地运行需要 **Python 3.11.5** 或更高版本，并配置来源和模型服务。",
+          "highlight": "先用一周旧闻做盲测，看自己真正读过的文章有多少被过滤掉。一个能让你看见**被错删文章**的评分流程，比一份永远填满的榜单更容易调准。",
+          "link": "https://github.com/Thysrael/Horizon",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "MinerU 日增 963 星，复杂 PDF 可转为 Markdown 和结构化数据",
+          "description": "北京时间 12 月 27 日 **16:46**，MinerU 主分支合入文档库路径和双语 SDK 指南相关变更。复查 GitHub 日榜时累计 **87155 星**，24 小时新增 **963 星**。这套 **Python** 工具面向论文整理和知识库建设，可将扫描件、双栏 PDF 里的表格、公式和插图提取为 **Markdown 或 JSON**。本地安装要求 Python 3.11 至 3.14，首次使用还要下载模型。仓库采用 **MinerU 开源许可**，在 Apache 2.0 基础上附加条件，集成前应核对适用范围。",
+          "highlight": "选一页含跨栏表格和公式编号的论文，把转换结果与原页逐行对照，尤其检查**表头与数值的归属**，这类错位最容易在后续问答中被当成事实。",
+          "link": "https://github.com/opendatalab/MinerU",
+          "evidence": "https://github.com/trending"
+        }
+      ]
+    }
+  }
+}
