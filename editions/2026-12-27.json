@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-27",
+  "weekday": "星期日",
+  "generatedAt": "2026-12-28 08:15",
+  "backfill": true,
+  "selection": {
+    "cutoff": "2026-12-27 16:00",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "eventAt": "2026-12-27 07:30",
+          "eventSource": "https://news.skhynix.com/en/wp-json/wp/v2/posts/14378",
+          "reports": [
+            "https://www.yna.co.kr/view/AKR20261227012100003",
+            "https://www.chosun.com/economy/tech_it/2026/12/27/TJMUV56KDVAGXKGUDPE32K5ERU/",
+            "https://www.fnnews.com/news/202612270847156633",
+            "https://www.news1.kr/industry/general-industry/6399247",
+            "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+            "https://www.khan.co.kr/article/202612271008001",
+            "https://www.mk.co.kr/news/business/12243465",
+            "https://www.hankyung.com/article/202612273664i",
+            "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+            "https://news.mydrivers.com/1/1176/1176302.htm",
+            "https://www.ithome.com/1/048/009.htm",
+            "https://www.cls.cn/detail/2573652"
+          ]
+        },
+        {
+          "link": "https://www.stcn.com/article/detail/4397156.html",
+          "eventAt": "2026-12-26 20:09",
+          "eventSource": "https://www.stcn.com/article/detail/4397156.html",
+          "reports": [
+            "https://finance.eastmoney.com/a/202612273965177420.html",
+            "https://www.ithome.com/1/048/097.htm",
+            "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfqcif5237625.shtml"
+          ]
+        },
+        {
+          "link": "https://antigravity.google/docs/apps/",
+          "eventAt": "2026-12-27 02:55",
+          "eventSource": "https://www.teapawt.org/_mohansolo/status/2136898716070227969",
+          "reports": [
+            "https://www.ithome.com/1/048/042.htm",
+            "https://geroundtable.com/google-antigravity-apps-live-cloud-run-deploy/"
+          ]
+        },
+        {
+          "link": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+          "eventAt": "2026-12-27 00:14",
+          "eventSource": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+          "reports": [
+            "https://www.ithome.com/1/047/995.htm",
+            "https://news.mydrivers.com/1/1176/1176334.htm"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/26",
+      "candidates": [
+        {
+          "rank": 6,
+          "link": "https://solidcraft.io/",
+          "eventAt": "2026-12-27 06:31",
+          "eventSource": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.74.0"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+      "candidates": [
+        {
+          "link": "https://github.com/kalil0321/reverse-api-engineer",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 1377
+        },
+        {
+          "link": "https://github.com/Thysrael/Horizon",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 1295
+        },
+        {
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 1280
+        },
+        {
+          "link": "https://github.com/thesysdev/openui",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 910
+        },
+        {
+          "link": "https://github.com/google-gemini/demolab",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 736
+        },
+        {
+          "link": "https://github.com/future-agi/future-agi",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 698
+        },
+        {
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 519
+        },
+        {
+          "link": "https://github.com/alibaba/open-code-review",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 437
+        },
+        {
+          "link": "https://github.com/anthropics/claude-code-action",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 251
+        },
+        {
+          "link": "https://github.com/meta/astryx",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 230
+        },
+        {
+          "link": "https://github.com/sergebulaev/linkedin-skills",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 214
+        },
+        {
+          "link": "https://github.com/agegr/pi-web",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 126
+        },
+        {
+          "link": "https://github.com/opendatalab/MinerU",
+          "eventAt": "2026-12-27 01:44",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+          "stars24h": 51
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "time": "历史补录，以太平洋标准时间26日精选榜收榜时刻为截点。北京时间26日16:00后至27日16:00。",
+        "source": "回查 SK 海力士、谷歌产品文档、GitHub Releases、Hugging Face、原帖镜像及新华社、路透、韩联社、韩国经济媒体、证券时报、上海证券报、IT之家、快科技。无法还原当时完整的 Hacker News、Hugging Face 热榜和所有媒体版面。",
+        "checked": 22,
+        "eligible": 4,
+        "selected": 4,
+        "excluded": [
+          [
+            "新华社26日15:38已报，早于窗口",
+            "https://www3.xinhuanet.com/tech/20261226/ee61662950ab4b7d941f98b65092443d/c.html"
+          ],
+          [
+            "发布在26日15:59，距窗口差一分钟",
+            "https://www.ithome.com/1/047/902.htm"
+          ],
+          [
+            "25日已有预告",
+            "https://www.ithome.com/1/047/337.htm"
+          ],
+          [
+            "自我改进评测报道26日15:04",
+            "https://www.ithome.com/1/047/888.htm"
+          ],
+          [
+            "3D场景项目26日07:45已报",
+            "https://www.ithome.com/1/047/775.htm"
+          ],
+          [
+            "模型权重上传26日13:42",
+            "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+          ],
+          [
+            "版本发布26日15:10",
+            "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+          ],
+          [
+            "11月已公布开发套件",
+            "https://www.asrockind.com/en-gb/article/326"
+          ],
+          [
+            "短剧数据11月已报",
+            "https://www.caixin.com/2026-11-05/102501316.html"
+          ],
+          [
+            "银企直连其他可见报道均引述财新，缺独立核实",
+            "https://finance.caixin.com/2026-12-26/102519369.html"
+          ],
+          [
+            "二维码语音25日已知",
+            "https://www.ithome.com/1/047/808.htm"
+          ],
+          [
+            "演示文稿视频26日09:45已报",
+            "https://www.ithome.com/1/047/798.htm"
+          ],
+          [
+            "抵制Claude在26日14:22已报道",
+            "https://news.ifeng.com/c/8zAbQxemolG"
+          ],
+          [
+            "讨论成立时间的原帖25日",
+            "https://news4u.ai/briefings/ais_ec015d346449109cfc7393c4e16e8743"
+          ],
+          [
+            "造谣案报道同源于央视，未核得法院首次发布时间",
+            "https://www.ithome.com/1/048/027.htm"
+          ],
+          [
+            "已刊于28日，不跨期重复",
+            "https://elonmuskarchive.org/posts/2137043760143814680"
+          ],
+          [
+            "28日已刊同一轮预告，去重",
+            "https://codex-reset.com.cn/en/announcements/auto-2136995950824673692"
+          ],
+          [
+            "英国假期网络攻击缺截止前独立佐证",
+            "https://www.thetimes.com/business/technology/article/hackers-overwhelm-emergency-cyber-squads-6s85nfplk"
+          ]
+        ],
+        "verification": [
+          "按厂商公开稿件 date_gmt 26日23:30:44 确定发布时间，KST减一小时；韩联社双语稿只计一次，韩联社与旗下媒体不重复，韩国经济两站合一。路透由香港分发页核时，分发不另计 https://hk.marketscreener.com/news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-ce7959dbdc89f224",
+          "优必选按人民财讯当天20:09报道，次日上午上海证券报、IT之家与快科技分别计一次。新浪科技发稿时间和正文所称上午不一致，未计；上海证券报同日第二篇也未重复。",
+          "Antigravity只计负责人最新部署入口说明，非免费政策首发。原帖编号2136898716070227969与18:55 UTC嵌文吻合，X直读受限。GEroundtable 05:10 UTC，Views & Prompts 已晚于截点。",
+          "Harness按GitHub候选版发布时间，IT之家07:00、快科技14:46；18:22评论已过截点。"
+        ]
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/leaderboard/daily/2026/12/26",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "time": "太平洋标准时间 12 月 26 日 Product Hunt 精选日榜。按北京时间27日16时收榜后的完整归档，非更早的实时快照。全榜逐位核对，未以积分替代票数。",
+        "checked": 9,
+        "eligible": 1,
+        "selected": 1,
+        "rows": [
+          {
+            "rank": 1,
+            "name": "Google Flow Agent",
+            "url": "https://www.producthunt.com/products/google-flow",
+            "reason": "15日已公布 https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/?type=AI"
+          },
+          {
+            "rank": 2,
+            "name": "Second Brain for AI 4.2",
+            "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+            "reason": "4.2 安装包在窗口前已有，未核到窗口内对应功能首发 https://github.com/rahilp/second-brain-cloudflare/releases/tag/installer-v4.2.6"
+          },
+          {
+            "rank": 3,
+            "name": "GPT-6.2 Cyber",
+            "url": "https://www.producthunt.com/products/openai",
+            "reason": "21日已发布 https://openai.com/index/introducing-gpt-6-2-cyber/"
+          },
+          {
+            "rank": 4,
+            "name": "Loglane",
+            "url": "https://www.producthunt.com/products/polylane",
+            "reason": "23 日已有更新日志 https://polylane.com/changelog/"
+          },
+          {
+            "rank": 5,
+            "name": "Figma for ChatGPT",
+            "url": "https://www.producthunt.com/products/figma",
+            "reason": "15日已公布 https://www.figma.com/blog/figma-plugin-in-chatgpt/"
+          },
+          {
+            "rank": 6,
+            "name": "SolidCraft",
+            "url": "https://www.producthunt.com/products/solidcraft",
+            "reason": "入选"
+          },
+          {
+            "rank": 7,
+            "name": "ThinkRail",
+            "url": "https://www.producthunt.com/products/thinkrail",
+            "reason": "已有旧版，未核到当日实质更新 https://github.com/JetBrains/thinkrail/releases"
+          },
+          {
+            "rank": 8,
+            "name": "Google Stitch Skills",
+            "url": "https://www.producthunt.com/products/stitch-by-google",
+            "reason": "技能仓库已有，截止前最新可核提交21日 https://github.com/google-labs-code/stitch-skills/commits/main/"
+          },
+          {
+            "rank": 9,
+            "name": "Vercel Racing Club",
+            "url": "https://www.producthunt.com/products/vercel",
+            "reason": "23日已公布 https://vercel.com/blog/how-we-built-vercel-racing-club"
+          }
+        ]
+      },
+      "github": {
+        "source": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+        "checked": 15,
+        "eligible": 13,
+        "selected": 3,
+        "time": "UTC 26 日 17:44:39，对应北京 27 日 01:44:39，按当时完整归档。",
+        "archive": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md",
+        "previous": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-25.md",
+        "method": "按整张全语言日榜 stars today 降序，事件取有时间记录的上榜变化、当轮新增里程碑或实质提交。累计星数只作背景，前后总数之差不当日增。",
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/Thysrael/Horizon",
+            "stars24h": 1295,
+            "total": 19280,
+            "change": "前次可见榜未列，本次归档 #1 累计 19280",
+            "reason": "入选"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/0x0funky/agent-sprite-forge",
+            "stars24h": 519,
+            "total": 7882,
+            "change": "上次 #13 累计 7323，本次归档 #2 累计 7882",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+            "stars24h": 1280,
+            "total": 172691,
+            "change": "上次 #5 累计 171481，本次归档 #3 累计 172691",
+            "reason": "入选"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/google/or-tools",
+            "stars24h": 247,
+            "total": 15138,
+            "reason": "通用运筹优化套件，未见独立 AI 进展"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/kalil0321/reverse-api-engineer",
+            "stars24h": 1377,
+            "total": 12520,
+            "change": "上次 #6 累计 11232，本次归档 #5 累计 12520",
+            "reason": "入选"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/anthropics/claude-code-action",
+            "stars24h": 251,
+            "total": 10935,
+            "change": "前次可见榜未列，本次归档 #6 累计 10935",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/thesysdev/openui",
+            "stars24h": 910,
+            "total": 26599,
+            "change": "上次 #11 累计 25799，本次归档 #7 累计 26599",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/alibaba/open-code-review",
+            "stars24h": 437,
+            "total": 61741,
+            "change": "上次 #3 累计 61195，本次归档 #8 累计 61741",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/google-gemini/demolab",
+            "stars24h": 736,
+            "total": 10660,
+            "change": "上次 #2 累计 10047，本次归档 #9 累计 10660",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/future-agi/future-agi",
+            "stars24h": 698,
+            "total": 6327,
+            "change": "前次可见榜未列，本次归档 #10 累计 6327",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/sergebulaev/linkedin-skills",
+            "stars24h": 214,
+            "total": 7094,
+            "change": "前次可见榜未列，本次归档 #11 累计 7094",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 12,
+            "link": "https://github.com/meta/astryx",
+            "stars24h": 230,
+            "total": 37730,
+            "change": "前次可见榜未列，本次归档 #12 累计 37730",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 13,
+            "link": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+            "stars24h": 1526,
+            "total": 6257,
+            "reason": "失传视频收藏库，无 AI 核心能力"
+          },
+          {
+            "rank": 14,
+            "link": "https://github.com/opendatalab/MinerU",
+            "stars24h": 51,
+            "total": 86074,
+            "change": "前次可见榜未列，本次归档 #14 累计 86074",
+            "reason": "合格，日增低于第三名"
+          },
+          {
+            "rank": 15,
+            "link": "https://github.com/agegr/pi-web",
+            "stars24h": 126,
+            "total": 9267,
+            "change": "前次可见榜未列，本次归档 #15 累计 9267",
+            "reason": "合格，日增低于第三名"
+          }
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "SK 海力士提前量产 8 层 HBM4E，单组容量 32 GB，能效提升逾两成",
+          "description": "北京时间 12 月 27 日 **07:30**，SK 海力士在官网宣布完成第七代高带宽内存 HBM4E 的开发并启动量产。四分钟后，韩联社发布快讯。最先量产的规格是 **8 层、32 GB**。今年 6 月公司就已经把 12 层、48 GB 的样品交给客户，这次层数更少，为什么反而先上生产线？厂商解释，随着 AI 加速器系统设计变化，客户对不同堆叠规格的需求也在调整，因此两种产品一直在并行准备。新产品把八颗 **32 Gb** 的 DRAM 芯片垂直堆叠，合计 256 Gb，换算成字节就是 32 GB。每层的标称容量用比特计，成品用字节计，换算时还要除以八。存储芯片使用第六代十纳米级 **1c 工艺**，底部逻辑芯片采用 12 纳米工艺，再通过先进 MR-MUF 封装整合。公司给出的单引脚传输速率超过 **16 Gbps**，称能效比上一代 HBM4 提升 **20% 以上**。这两个指标都针对内存，整机推理速度还取决于算力和数据访问模式。启动量产后，公司会向多家客户提供量产规格的产品做验证，最终装在哪些加速器上、何时批量交付仍有待客户确认。",
+          "highlight": "看下一代加速器的规格时，可以把**每卡容量和单位功耗能送出的数据量**分开比较。前者限制能放多大的模型，后者更影响持续读取权重的成本。",
+          "link": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "evidence": "https://www.yna.co.kr/view/AKR20261227012100003"
+        },
+        {
+          "title": "优必选工业人形机器人累计下线 5000 台，距离第 1000 台刚好一年",
+          "description": "北京时间 12 月 26 日 **20:09**，人民财讯发出优必选工业人形机器人累计下线突破 **5000 台** 的消息。柳州工厂现场，数十台 Walker S3 同步自主出箱，第 5000 台机器人跑步登场并接过工牌。去年同一天，第 **1000 台** 工业人形机器人 Walker S2 也在柳州下线。按两次披露的整数节点计算，两个节点之间相差 4000 台。这个数字覆盖 **Walker S 系列、Cruzr S2 和 Cruzr Y1** 等多种产品，不能全部算在刚亮相不久的 S3 名下。把生产节奏放在更长时间里看，首台 Walker S 在 2023 年 12 月亮相，到今年 **9 月**，面向多机型并行量产的万台级超级智慧工厂投产。这也意味着，不同批次的工艺、装配和测试要求需要在一座工厂内衔接。工厂设计产能描述的是生产条件，累计下线量记录的是完成生产的机器，两者都无法直接回答客户实际用了多少台。汽车制造、物流和半导体工厂的工位节拍不同，是否需要频繁人工接手、换到新工位后需要多久重新调试，都会改变一台机器实际能承担的工作量。",
+          "highlight": "下一步最值得追的是同一批机器**交付三个月后的有效作业时长**。把调试、等待和故障停机分别列出来，才能看清量产优势能否延伸到工厂现场。",
+          "link": "https://www.stcn.com/article/detail/4397156.html",
+          "evidence": "https://finance.eastmoney.com/a/202612273965177420.html"
+        },
+        {
+          "title": "谷歌明确 Antigravity 远程智能体可直接部署，免费托管有账号条件",
+          "description": "北京时间 12 月 27 日 **02:55**，谷歌 Antigravity 负责人 Varun Mohan 公开说明，用户可以直接从托管在 Google Cloud 的 **远程智能体** 发布应用。这里最容易误解的是“可以发起部署”和“能免费托管多少个应用”。负责人谈的是所有用户的部署入口，官方文档把无需信用卡、最多保留 **10 个在线应用** 的待遇限定在符合条件的 Google AI Pro 或 Ultra 个人账号上。要做一个可分享的读书清单，可以先切到远程会话，让助手建立新增、搜索和标记已读的页面，再按提示连接同一个 Google 账号。服务端由 **Cloud Run** 托管，持久化记录可以放进 **Cloud Firestore**，登录交给 Firebase Authentication。发布后拿到 HTTPS 地址，换个浏览器就能验证数据有没有保留。以前需要分别配置的几项云服务可以在对话中处理，谁可以看到哪条记录仍要自己设计和检查。这里的十个应用是符合资格时可同时在线的数量，不能推导出数据库、计算资源和流量可以无限使用。",
+          "highlight": "用两个测试账号各存一条记录，再分别刷新、退出和重新登录，验证**跨账号的数据隔离**。拿到一个能打开的网址，只能说明部署流程已经跑通。",
+          "link": "https://antigravity.google/docs/apps/",
+          "evidence": "https://www.ithome.com/1/048/042.htm"
+        },
+        {
+          "title": "DeepSeek Harness 0.4.0 首个候选版上线，聊天正文和工具调用都能搜索",
+          "description": "北京时间 12 月 27 日 **00:14**，DeepSeek 在 GitHub 发布 Harness **0.4.0-rc.1**。对积累了几十轮调试记录的开发者，最先能用上的改动可能是侧栏里的 **会话全文搜索**。例如只记得上周遇到过一个报错，却记不清项目讨论的标题，现在可以输入报错片段，同时匹配标题、正文、思考内容和工具调用记录。模型侧也接入了搜索工具。另一个变化是可以给辅助工作单独选模型，**生成标题、翻译、整理时间线和自动审查** 都在可配置范围内。团队可以先让较轻的模型承担标题生成，把影响代码判断的审查继续交给原模型，再比较质量和费用。工作区还支持关联 **多个本地目录**，方便在一个任务中对照前端和服务端的实现。例如前端报错时，可以在同一工作区核对后端接口实际返回的字段。官方同时列出对长会话滚动、切换和排队消息恢复的改进。发行说明汇总的是自 0.3.0-rc.5 以来的变化，部分功能此前已在预览构建出现。这次的发布节点是首个候选版，尚不能当作稳定版发布或新基础模型上线。",
+          "highlight": "挑十条过去最难找回的报错，记录找到**真正解决问题的那次调用**要多久。搜索命中很多旧日志并不难，难的是快速定位修复前后的关键差别。",
+          "link": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+          "evidence": "https://www.ithome.com/1/047/995.htm"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "SolidCraft 0.74 让剖面跟着零件移动，桌面端可与编程助手接力建模",
+          "description": "在一个支架上改螺孔位置，剖面却留在原地，设计师很容易把没切到的孔误判成建模失败。北京时间 12 月 27 日 **06:31** 发布的 SolidCraft 0.74.0，允许剖切位置跟随选定的面、轴或平面。这个项目在太平洋时间 26 日的 Product Hunt 精选日榜排 **第 6**。它是用 **Rust** 开发的免费开源参数化三维设计工具，可以从受约束的草图出发，拉伸出实体，并保存可重新编辑的特征历史。在桌面版里，先通过 **MCP** 让 Claude Code 或 Codex 生成一块带孔的固定板，自己选中孔位修改尺寸，再请助手按新位置调整周围结构。检查时，把 **剖面分析** 绑定到孔轴，观察修改前后是否仍然切过孔心。相比来回描述坐标，直接点选具体几何对象更容易说明想改哪里。软件支持 Windows、macOS、Linux 和浏览器，智能体协作要按桌面端文档配置。导出 **STEP** 前仍应核对单位、孔径和边距，剖面跟随不代表零件一定可加工。",
+          "highlight": "把同一个孔移动三次，每次都检查依赖它的倒角和剖面是否跟着更新。比起让助手一次画出漂亮模型，**改完尺寸仍能稳定重建**更接近实际需求。",
+          "link": "https://solidcraft.io/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/26"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "Reverse API Engineer 累计突破 1.2 万星，日增 1377 星",
+          "description": "北京时间 12 月 27 日 **01:44** 的 GitHub 日榜上，Reverse API Engineer 从上一快照的第 6 升至第 5，累计 **12520 星**，24 小时新增 **1377 星**，在本轮 AI 项目中增量最大。这个以 **Python** 编写的工具能把自有应用的操作记录整理成带类型的客户端。维护前后端接口的团队可用它比对测试环境里的真实返回值与既有文档。项目采用 **MIT 许可**，要求 Python 3.11 及以上，智能体模式需要模型密钥。新变化是累计星数越过一万二千。",
+          "highlight": "一次成功的操作很难包含空值和失败分支，验收时要给生成的类型补上**空结果与错误响应**，才能判断它是否真的适合作为团队接口约定。",
+          "link": "https://github.com/kalil0321/reverse-api-engineer",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md"
+        },
+        {
+          "title": "Horizon 进入日榜首位，让个人简报按主题筛选和合并报道",
+          "description": "北京时间 12 月 27 日 **01:44** 的 GitHub 日榜快照中，Horizon 从前次归档的可见榜外升至 **第 1**，累计 **19280 星**，24 小时新增 **1295 星**。它把 RSS、Reddit、Hacker News 等渠道放进同一个阅读流程。开发者可以单独设置开源软件的筛选标准，让模型保留升级影响和使用条件，再把同一主题下的重复消息合并。这个采用 **MIT 许可** 的项目提供命令行入口，本地使用需要 **Python 3.11.5** 及以上版本，准备好模型服务后可通过向导选择兴趣方向。",
+          "highlight": "先挑三篇源自同一公告的转载，再混入一篇有独立测试的文章。检查简报能不能压缩前三篇，同时**保留独立测试的新信息**，比统计摘要数量更有用。",
+          "link": "https://github.com/Thysrael/Horizon",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md"
+        },
+        {
+          "title": "UI UX Pro Max 升至日榜第三，累计超过 17.2 万星",
+          "description": "北京时间 12 月 27 日 **01:44**，UI UX Pro Max 从前一次归档的第 5 升至 **第 3**，累计 **172691 星**，24 小时新增 **1280 星**。这个技能把设计规则整理成编程助手可以检索的资料。做一个仪表盘时，可以先让助手根据业务类型给出布局和色板，再查询图表与表单的交互规则，最后把建议映射到现有组件库。检索脚本使用 **Python 3**，项目采用 **MIT 许可**。本轮记录的是榜位和累计星数变化，已有的设计检索功能可以直接使用。",
+          "highlight": "让助手先给出**为什么选择这种图表**，再看它写出的页面。如果读者仍然看不清两组数据的差距，即便配色统一，也说明设计建议还需要修订。",
+          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-26.md"
+        }
+      ]
+    }
+  }
+}
