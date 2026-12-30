@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-30",
+  "weekday": "星期三",
+  "generatedAt": "2026-12-30 08:16",
+  "selection": {
+    "cutoff": "2026-12-30 08:16",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "eventAt": "2026-12-29 22:00",
+          "eventSource": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "reports": [
+            "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+            "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+            "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+            "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+            "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+            "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
+            "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+          ]
+        },
+        {
+          "link": "https://m.jiemian.com/article/15500397.html",
+          "eventAt": "2026-12-29 14:47",
+          "eventSource": "https://m.jiemian.com/article/15500397.html",
+          "reports": [
+            "https://www.ithome.com/1/049/102.htm",
+            "https://tech.ifeng.com/c/8zFiXwkehaQ",
+            "https://www.gasgoo.com/apps/e060bad9eca91db7f01403fc7120041f/robot/news/70482390-%E6%99%BA%E5%85%83%E5%8F%91%E5%B8%83%E8%B6%85%E6%8B%9F%E4%BA%BA%E6%9C%BA%E5%99%A8%E4%BA%BAnora/",
+            "https://finance.eastmoney.com/a/202612293966894220.html",
+            "https://egs.stcn.com/news/detail/2378848.html"
+          ]
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1176/1176693.htm",
+          "eventAt": "2026-12-29 10:32",
+          "eventSource": "https://news.mydrivers.com/1/1176/1176693.htm",
+          "reports": [
+            "https://www.ithome.com/1/048/908.htm",
+            "https://www.caixin.com/2026-12-29/102520082.html",
+            "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvack1805792.shtml",
+            "https://xinwen.bjd.com.cn/content/s6b33b878e4b0e42f8f04c491.html",
+            "https://egs.stcn.com/news/detail/2378843.html"
+          ]
+        },
+        {
+          "link": "https://egs.stcn.com/news/detail/2378884.html",
+          "eventAt": "2026-12-29 12:03",
+          "eventSource": "https://feng.ifeng.com/c/8zFSde7RBUX",
+          "reports": [
+            "https://egs.stcn.com/news/detail/2378884.html",
+            "https://finance.eastmoney.com/a/202612293967057439.html",
+            "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhmh1805894.shtml",
+            "https://www.ithome.com/1/049/430.htm"
+          ]
+        },
+        {
+          "link": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83",
+          "eventAt": "2026-12-29 22:53",
+          "eventSource": "https://www.ithome.com/1/049/429.htm",
+          "reports": [
+            "https://m.jiemian.com/article/15502544.html",
+            "https://tech.ifeng.com/c/8zGcqIT1im2"
+          ]
+        },
+        {
+          "link": "https://www.stcn.com/article/detail/4399716.html",
+          "eventAt": "2026-12-29 11:57",
+          "eventSource": "https://www.stcn.com/article/detail/4399716.html",
+          "reports": [
+            "https://www.ithome.com/1/049/001.htm",
+            "https://finance.eastmoney.com/a/202612293966862638.html"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/29",
+      "candidates": [
+        {
+          "rank": 2,
+          "link": "https://mitohealth.com/upload",
+          "eventAt": "2026-12-29 16:01",
+          "eventSource": "https://www.producthunt.com/products/mito-health"
+        },
+        {
+          "rank": 9,
+          "link": "https://www.invofox.com/en/blog/splitter-classifier-field-provenance-self-serve/",
+          "eventAt": "2026-12-29 16:01",
+          "eventSource": "https://www.producthunt.com/products/invofox"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/trending",
+      "candidates": [
+        {
+          "link": "https://github.com/BitterSecurity/Decepticon",
+          "stars24h": 2508,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "stars24h": 2086,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/thisnick/agent-wechat",
+          "stars24h": 1877,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/Panniantong/Agent-Reach",
+          "stars24h": 1676,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/Thysrael/Horizon",
+          "stars24h": 1197,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/mattpocock/skills",
+          "stars24h": 1134,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/pbakaus/impeccable",
+          "stars24h": 561,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/NousResearch/hermes-agent",
+          "stars24h": 390,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/shinyobjectz/raea",
+          "stars24h": 295,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        },
+        {
+          "link": "https://github.com/infiniflow/ragflow",
+          "stars24h": 280,
+          "eventAt": "2026-12-30 04:09",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md"
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "source": "中英文交叉检索公司公告、官方更新日志、IT之家、快科技、证券时报、路透社、The Verge、TechCrunch、VentureBeat、The Decoder、机器之心及韩媒等，另查 Hacker News、Hugging Face 与平台榜单。检索未命中或无独立原文不计报道。",
+        "time": "北京时间 12 月 30 日 08:05 起查，08:13 起二次打开原文，按成稿前 24 小时筛选。",
+        "method": "检查数按去重后逐项复核的事件计。eventAt 为本轮能核到的公告或首批原始报道时间，非推测的演示时间。reports 不计时间来源、同集团、同源改写或无独立采写的通稿；按可核媒体数降序，同数取时间较晚者。仅代表本次覆盖。",
+        "checked": 18,
+        "eligible": 6,
+        "selected": 5,
+        "audit": {
+          "google": "公告 datePublished 14:00 UTC，非入侵日期。路透 UTC 14:21、卫报 10:15 EST、9to5Google 07:57 PST、BI 16:05 UTC、Engadget 11:10 EST、CyberScoop 17:37 UTC、SecurityWeek 12:58 ET；另查 SEC 文件和 BleepingComputer，后者页内时区未明确未计。",
+          "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "mo": "只取现场新规格。28 日预告不计。IT之家 10:51、财新 15:10、环球网 18:31、北京日报 21:41、证券时报 22:35，集团内报道不重复累加。",
+          "nora": "界面新闻原文时间戳 1798526854，28 日预告不算。IT之家 15:01、凤凰 16:23、盖世 16:40、南都 18:00、证券时报 23:47。",
+          "yu": "现场图文 12:03，媒体另核证券时报次日 00:17、科创板日报 21:14、新浪科技 21:45、IT之家 22:56。",
+          "seed": "官方只标日期，时间取 IT 之家，界面新闻时间戳 1798557838、凤凰科技次日 06:30，照录官文及转载不计。",
+          "lambda": "独立产品，计 IT 之家 12:13、北京商报 17:34，与 SeedWorld 同分按时间落选。"
+        },
+        "excluded": [
+          {
+            "name": "三星 SPICA",
+            "link": "https://www.mk.co.kr/news/business/12245132",
+            "reason": "多家韩媒核到 12 月 1 日已经分发，29 日集中报道不等于上新。"
+          },
+          {
+            "name": "英国 FCA 提示",
+            "link": "https://www.cityam.com/financial-conduct-authority-warns-consumers-not-to-hand-over-control-to-ai-agents/",
+            "reason": "29 日 08:01 已公开，超窗。"
+          },
+          {
+            "name": "人工智能法草案",
+            "link": "https://www.jswx.gov.cn/chuanbo/wangluo/202612/t20261228_1382097.shtml",
+            "reason": "28 日下午已经公开初审。"
+          },
+          {
+            "name": "Grok 4.8 指数预测",
+            "link": "https://www.ithome.com/1/048/890.htm",
+            "reason": "预测未核到新增正式测评。"
+          },
+          {
+            "name": "Gemini 离线对话",
+            "link": "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/",
+            "reason": "拆包发现，后续报道沿用同一发现，未核到独立确认或正式上线。"
+          },
+          {
+            "name": "Copilot Cowork",
+            "link": "https://www.ithome.com/1/048/844.htm",
+            "reason": "25 日已有变更。"
+          },
+          {
+            "name": "TinyASR",
+            "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+            "reason": "模型库 17 日已有历史记录，近期模型卡变动与榜位不足以认定首发。"
+          },
+          {
+            "name": "Codex Cloud 手机预览",
+            "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+            "reason": "29 日凌晨已报道，超窗。"
+          },
+          {
+            "name": "Deepin 27 前瞻",
+            "link": "https://www.ithome.com/1/049/223.htm",
+            "reason": "28 日已公开。"
+          },
+          {
+            "name": "英特尔 Xe5",
+            "link": "https://www.ithome.com/1/049/107.htm",
+            "reason": "匿名爆料，缺一手确认。"
+          },
+          {
+            "name": "Oh My Pi 评审",
+            "link": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+            "reason": "回顾 1 日事件，未核实窗口内新的独立佐证。"
+          },
+          {
+            "name": "腾讯 Hypa",
+            "link": "https://www.ithome.com/1/048/787.htm",
+            "reason": "28 日晚已发布。"
+          }
+        ],
+        "remaining": [
+          {
+            "link": "https://www.stcn.com/article/detail/4399716.html",
+            "reports": 2,
+            "reason": "按报道数和时间排序未进前五"
+          }
+        ]
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/leaderboard/daily/2026/12/29",
+        "checked": 10,
+        "eligible": 2,
+        "selected": 2,
+        "time": "北京时间 12 月 30 日 08:05 初查，08:11 复核，日榜未结算。08:16 再取十项顺序一致。",
+        "method": "美西 PST（UTC−8）12 月29 日官方日榜可见全表。按平台规则以当日 00:01 的平台发布为事件，不推定全网首发。逐名对照产品页、官网或更新日志，旧功能重新上榜不收。只取原榜名次，不把活动分当作票数。",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "Claude Saved Logins",
+            "link": "https://www.producthunt.com/products/claude",
+            "reason": "Claude 更新日志列 12 月 18 日，保存登录已开放测试。",
+            "verify": "https://claude.com/changelog?li_fat_id=0d7836fe-0ca0-4994-8ff2-ed0ad6a2b76b"
+          },
+          {
+            "rank": 2,
+            "name": "Mito Upload Your Existing Labs",
+            "link": "https://www.producthunt.com/products/mito-health",
+            "reason": "入选，既往报告上传与逐项复查计划。",
+            "verify": "https://mitohealth.com/upload"
+          },
+          {
+            "rank": 3,
+            "name": "Cloudy",
+            "link": "https://www.producthunt.com/products/cloudy-7",
+            "reason": "查看 Workers 用量的菜单栏软件，非 AI。",
+            "verify": "https://github.com/rezaularif/Cloudy"
+          },
+          {
+            "rank": 4,
+            "name": "NVIDIA Open Computer Agent (NOCA)",
+            "link": "https://www.producthunt.com/products/nvidia",
+            "reason": "NOCA 在 23、25 日已报道，未见本次上榜新增版本。"
+          },
+          {
+            "rank": 5,
+            "name": "Perplexity Guardian 1 Decider",
+            "link": "https://www.producthunt.com/products/perplexity-ai",
+            "reason": "官方 12 月 16 日已公布 Decider。",
+            "verify": "https://community.perplexity.ai/t/today-were-releasing-guardian-1-decider-a-decision-model-for-security-detection/7072"
+          },
+          {
+            "rank": 6,
+            "name": "Wee Woo",
+            "link": "https://www.producthunt.com/products/wee-woo",
+            "reason": "锁机监控和通知，未证实新 AI 功能。"
+          },
+          {
+            "rank": 7,
+            "name": "Vessel",
+            "link": "https://www.producthunt.com/products/vessel-10",
+            "reason": "原生服务器与 React 框架，非 AI 发布。"
+          },
+          {
+            "rank": 8,
+            "name": "Dinghy Chat",
+            "link": "https://www.producthunt.com/products/dinghy-2",
+            "reason": "MCP 接入 11 月 10 日已有，29 日更新为会话计数。",
+            "verify": "https://dinghy.chat/changelog/"
+          },
+          {
+            "rank": 9,
+            "name": "Invofox Field Provenance",
+            "link": "https://www.producthunt.com/products/invofox",
+            "reason": "入选，字段溯源同日获官方发布说明确认。",
+            "verify": "https://www.invofox.com/en/blog/splitter-classifier-field-provenance-self-serve/"
+          },
+          {
+            "rank": 10,
+            "name": "Trinkets",
+            "link": "https://www.producthunt.com/products/trinkets",
+            "reason": "画廊与提示词工具 23 日已有提交，最近提交为 26 日。",
+            "verify": "https://github.com/j4yke/trinkets/commits/HEAD/"
+          }
+        ]
+      },
+      "github": {
+        "source": "https://github.com/trending",
+        "time": "北京时间 12 月 30 日 08:16 读取 GitHub Trending Today，不含周/月榜和分语言榜。",
+        "checked": 11,
+        "eligible": 10,
+        "selected": 3,
+        "method": "查可见总榜、项目 README 和提交记录。事件是归档时间所证实的新一轮日增长或上榜变化，不代表首次出现、发布、跨线的精确秒数。只按本栏 board 单一快照 Stars Today 排名，不以两次累计相减代替日增。",
+        "reference": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-29.md",
+        "previous": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md",
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/0x0funky/agent-sprite-forge",
+            "stars24h": 2086,
+            "total": 12982,
+            "change": "上份总榜 #1、累计 10634 → 本次定时归档 #1、累计 12778、日增 2028",
+            "reason": "入选，日增重排第 2"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/BitterSecurity/Decepticon",
+            "stars24h": 2508,
+            "total": 30363,
+            "change": "上份总榜 #4、累计 28047 → 本次定时归档 #2、累计 30049、日增 2514",
+            "reason": "入选，日增重排第 1"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/Thysrael/Horizon",
+            "stars24h": 1197,
+            "total": 23755,
+            "change": "上份总榜 #2、累计 22586 → 本次定时归档 #3、累计 23630、日增 1223",
+            "reason": "合格，日增重排第 5，低于前三。"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/thisnick/agent-wechat",
+            "stars24h": 1877,
+            "total": 5113,
+            "change": "上份总榜 #3、累计 3432 → 本次定时归档 #4、累计 5054、日增 1875",
+            "reason": "入选，日增重排第 3"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/shinyobjectz/raea",
+            "stars24h": 295,
+            "total": 7757,
+            "change": "上份可见总榜未列 → 本次定时归档 #5、累计 7549、日增 222",
+            "reason": "合格，日增重排第 9，低于前三。"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/infiniflow/ragflow",
+            "stars24h": 280,
+            "total": 96659,
+            "change": "上份可见总榜未列 → 本次定时归档 #6、累计 96581、日增 273",
+            "reason": "合格，日增重排第 10，低于前三。"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/Panniantong/Agent-Reach",
+            "stars24h": 1676,
+            "total": 130226,
+            "change": "上份总榜 #9、累计 128552 → 本次定时归档 #7、累计 130071、日增 1682",
+            "reason": "合格，日增重排第 4，低于前三。"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/mattpocock/skills",
+            "stars24h": 1134,
+            "total": 360768,
+            "change": "上份可见总榜未列 → 本次定时归档 #8、累计 360585、日增 1073",
+            "reason": "合格，日增重排第 6，低于前三。"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/pbakaus/impeccable",
+            "stars24h": 561,
+            "total": 132995,
+            "change": "上份可见总榜未列 → 本次定时归档 #9、累计 132850、日增 528",
+            "reason": "合格，日增重排第 7，低于前三。"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/HeyPuter/everything",
+            "stars24h": 692,
+            "total": 17454,
+            "change": "上份可见总榜未列 → 本次定时归档 #10、累计 17170、日增 865",
+            "reason": "通用软件重建合集，未确认本轮 AI 核心交付。"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/NousResearch/hermes-agent",
+            "stars24h": 390,
+            "total": 277501,
+            "change": "上份可见总榜未列 → 本次定时归档 #11、累计 277397、日增 365",
+            "reason": "合格，日增重排第 8，低于前三。"
+          }
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "Google 披露两款 Gemini 4 模型代码被复制，受影响的是独立测试环境",
+          "description": "北京时间 12 月 29 日 **22:00**，Google 在安全公告中披露，一名入侵者从运行 Gemini 模型的独立云测试环境取得了两个已公开版本的代码副本。涉及的型号是 **Gemini 4 Hydrogen** 和 **Gemini 4 Carbon**。入侵发生于 12 月 24 日和 25 日，本轮新信息来自公司首次公开说明及母公司 Alphabet 随后向美国证交会递交的 **8-K 文件**。按公司调查，事件涉及一处与员工凭据有关的漏洞，安全团队已阻断对该环境的访问，并与执法机构合作查明责任人。公告将范围限定在**模型代码**，没有列出被复制文件的清单，也没有说明凭这些材料能否独立运行模型。把这次披露解读成完整权重已在外流传，证据还差了一步。Google 表示，目前未见模型被篡改、内部人员参与，或客户、用户和训练数据遭未授权访问的迹象，也未发现其他模型受影响，产品和运营仍正常。企业用户排查影响时，可以分别跟踪供应商对模型完整性与数据访问记录的后续说明。本轮核到 **7 家独立媒体**报道，路透社等跟进了事件范围与调查进度。",
+          "highlight": "企业值得借此核查**测试环境能接触哪些资产**，把代码、权重和用户数据的访问记录分开留存，出现异常访问后才能逐项说明影响范围。",
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "evidence": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+        },
+        {
+          "title": "智元 NORA 概念机首秀，103 个自由度里有 29 个用在头部",
+          "description": "智元此前公布了首秀安排，12 月 29 日现场终于能看到 **NORA 概念版** 怎样把表情和舞步连在一起。北京时间 **14:47** 已有界面新闻发布首秀消息，本轮另核到 **5 家媒体**独立报道。智元给出的机身数据是身高 174 厘米、体重 49 公斤，全身共有 **103 个自由度**，其中头部占 29 个。按盖世汽车记录的演示说明，面部有四十余组拟人肌群，能组合出三十多种微表情，厂商标称表情响应时间低于 200 毫秒。对一台准备在商场与人对话的机器人，转眼看向提问者、停顿后接话和笑起来要配合，单看手脚能做几套动作很难判断交流是否自然。躯干采用 **五自由度并联腰部**，配合肌腱动力系统完成下腰等动作；灵巧手则有 21 个自由度。此次展示侧重文娱表演和面对面互动，舞台上的连贯动作还无法说明它能在拥挤门店中自主接待多久。商用版预计 **2027 年**推出，尚无确定售价。如果店员在现场仍需全程控制动作，就很难估算机器能独立承担的工作量。采购方还缺少长时运行、现场维护以及多人轮流发问时的实测记录。",
+          "highlight": "真正考验**交互节奏**的是观众中途换人或突然打断时，眼神、口型和回答能否一起转向新对象，这比重复演完一段舞更接近真实的门店接待需求。",
+          "link": "https://m.jiemian.com/article/15500397.html",
+          "evidence": "https://www.ithome.com/1/049/102.htm"
+        },
+        {
+          "title": "摩尔线程发布 MTT S6000，称算力达上代 3 倍，显存带宽达 2.7 倍",
+          "description": "北京时间 12 月 29 日上午，摩尔线程在北京举行的 MUSA 开发者大会上公布了 **MTT S6000** 的性能数据。前一晚的公告列出拟发布产品，本次可核到的规格报道见于 **10:32** 的快科技。以同系列 S5000 为基准，公司称新芯片的 AI 算力达到上代的 **3 倍**，显存带宽为 **2.7 倍**，容量为 1.8 倍，互联带宽为 1.7 倍，能效比为 1.5 倍。这几项数字回答了不同问题。单卡能放下更多参数，部分模型便可减少切分；生成长回答时，反复读写缓存还要看带宽；跨卡协作的负载则受数据交换速度影响。芯片原生支持 **FP4 至 FP64**，低精度推理能否保持业务所需的答案质量，仍要按模型验证。会上展示的 **C256 超节点** 把 256 颗 S6000 连接起来，给出了从单卡到多卡的部署方案。上述倍率来自厂商，不能直接换算成同一线上服务每秒多输出几倍文字。对准备迁移的团队，在实验中更有参考价值的是固定模型、精度和并发数后测得的首字延迟与持续吞吐。本轮另核到 **5 家媒体**的独立报道。",
+          "highlight": "压测时把**短请求和长上下文分开**，再记录每轮需要多少张卡和多少电，才能看出更大的显存是否真的减少了跨卡等待与服务成本。",
+          "link": "https://news.mydrivers.com/1/1176/1176693.htm",
+          "evidence": "https://www.ithome.com/1/048/908.htm"
+        },
+        {
+          "title": "第 5000 台元点 M1 在苏州交付，机器人本体、小车和基站分线测试",
+          "description": "12 月 29 日，乐享科技在苏州举行元点 M1 下线交付仪式。当天 **12:03** 已有现场图文发布，证券时报等 **4 家媒体**另有报道。最引人注目的画面是 150 台机器人一起登车，真正能说明量产难度的细节却在工厂里。M1 今年 10 月开始批量交付，本次交给个人用户的是累计**第 5000 台**。这个数字不能当成当天销量，也无法推出目前有多少家庭在持续使用。与只靠双足移动的小型机器人相比，M1 给每台本体搭配了一辆专用小车，短距离可以走动，需要穿过房间时能自主登车，低电量时也能借车返回充电站。这样的设计让工厂多了一道难题。单独测试合格的两件产品，配在一起还得准确对位。按企业披露，约 **2000 平方米**的工厂将本体、小车和充电基站分为**三条并行生产流程**，各自检测后再协同标定，现阶段日产能超过 100 台。厂方提到的耐久验证包含 **30 万次**前进行走与后退测试，以及万次级上下车测试。实验室重复次数能反映测试强度，真实家庭里的地毯、门槛与家具变化还要靠售后数据来回答。",
+          "highlight": "对家用机器人的买家，最直观的检验是**连续一周无人帮忙回充的成功率**，它把定位、登车、对位和故障恢复放在同一项日常任务里考察。",
+          "link": "https://egs.stcn.com/news/detail/2378884.html",
+          "evidence": "https://egs.stcn.com/news/detail/2378884.html"
+        },
+        {
+          "title": "字节跳动推出 SeedWorld 预览版，画面暂停后镜头仍能绕着场景移动",
+          "description": "北京时间 12 月 29 日晚，字节跳动 Seed 团队公布 **SeedWorld 1.0 Preview**，可核到的首批报道出现在 **22:53**，另有界面新闻和凤凰网科技两家媒体报道。团队演示了一种检验世界模型的直观办法。给定一段视频，让画面停在某一刻，再指定一条新的相机路线，镜头沿路线移动时，原先藏在物体背后的部分也要合理地呈现出来。要做出这种**子弹时间**效果，系统得把场景中正在发生的事与相机本身的运动分开。相比只靠一段文字反复抽取结果，用户可以先放好场景元素，安排事件顺序，再用鼠标拖出**物体轨迹**，或通过键盘与语言连续控制角色。团队还把这套模拟能力用到了机器人训练。视觉语言动作模型选出动作后，由世界模型预测下一步画面，策略再根据新画面继续选择，积累多步轨迹后做**强化学习**。团队报告真机任务成功率比初始策略高，公开演示仍不足以说明换一种机械臂或工作环境也能取得相同收益。目前只向**获邀企业合作伙伴**开放，项目主页提供候补入口，普通开发者还不能据此规划大规模上线。",
+          "highlight": "最能看出**场景是否自洽**的测试是让镜头绕行一周回到原点，逐个检查被遮挡过的物体有没有换位置，再改变运动路线重新观察这些细节。",
+          "link": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83",
+          "evidence": "https://m.jiemian.com/article/15502544.html"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "Mito Upload 上线，上传旧化验单就能逐项看复查理由与报价",
+          "description": "拿到一张标红好几行的化验单，最费事的往往是把上次的项目和下一次的报价对上。北京时间 12 月 29 日 16:01，Mito 在 Product Hunt 美西 29 日日榜推出 **Upload Your Existing Labs**，本次观察列 **第 2 名**。它给美国用户提供了一条从旧结果出发的路径。先在上传页确认健康数据使用说明，准备好含检测结果的报告，单纯的开单申请不够。支持 **PDF 或照片**，文件上限 **10 MB**，加密文档需先在本地处理。再选实际检测所在州，系统据此匹配可选项目和价格。团队称约半分钟能读出结果，标出原报告已提示异常的数值，并给每条建议附上复查理由和报价，还会列出可以暂缓的项目。这个时间来自产品演示，扫描质量差时页面也提供重新上传或改答问卷的入口。查看计划无需先购买会员，会员价对应的订阅从 **每月 9 美元** 起，检测项目和采血另计。与直接购买整套检查相比，用户能先把重复项目、计量单位和上次检查日期一一核准，再拿着清单与医生讨论。**原报告标记**、软件建议和临床判断要分开看。",
+          "highlight": "最值得保留的是**逐项比价和追问理由**的机会，遇到名称相近但单位或检测方法不同的项目，先请专业人员确认可比性，再决定是否下单。",
+          "link": "https://mitohealth.com/upload",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/29"
+        },
+        {
+          "title": "Invofox 给抽取结果加上原文坐标，一笔发票金额能追到哪一行",
+          "description": "财务人员审一张多页发票时，即便系统填对了总额，也很难立刻看出某行数量究竟抄自哪一格。北京时间 12 月 29 日 16:01，**Invofox Field Provenance** 在 Product Hunt 美西 29 日日榜发布，观察时排 **第 9 名**。团队同日说明，字段溯源是新功能，过去向企业客户提供的拆分和分类也向自助账户开放。可以拿一份混有发票、送货单和采购单的扫描件做试验。上传时开启 **Splitter**，让系统先判断每张单据从哪一页开始，再用分类器选取要处理的文件。拿到抽取结果后，应用按文档编号查询 **provenance**，从数量或单价字段取得页、区域、行和词的索引，再对照 **OCR 边界框**，在查看器里框出对应文字。原来审核员得拿着数值逐页搜索，遇到同一个金额多次出现，还得判断它属于哪一行。现在可以直接检查定位，框错时也能回写更正。对于计算得出或纸面上找不到的值，接口会返回空坐标。自助方案按上传原件 **每页 1 个额度** 计算，拆出的单据多寡不影响页费；已有账户无需另外启用功能。",
+          "highlight": "给审核界面加一个**无坐标待复核**状态很有用，尤其是系统算出的税额和折扣，应该让人看见计算依据，避免把没有坐标的字段误读成核对通过。",
+          "link": "https://www.invofox.com/en/blog/splitter-classifier-field-provenance-self-serve/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/29"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "Decepticon 日增 2508 星，开源稳定版与开发版用的是两套运行环境",
+          "description": "北京时间 12 月 30 日 **04:09** 的日榜归档中，Decepticon 累计星数已越过 3 万，截稿前 GitHub 日榜显示 **30363 星**，24 小时新增 **2508 星**。这是一次关注度变化。项目用 **Python** 开发，按 Apache-2.0 许可开放，面向有明确授权的安全评估团队，把模型参与的评估过程组织成可跟踪的任务。稳定版 **v2.2.2** 提供终端界面，运行依赖 Docker Compose v2。主线已在迁移底层运行环境，桌面版仍未正式发布，团队做合规审查时应按实际交付版本确认依赖和数据边界。",
+          "highlight": "评审这类项目时应当先看**操作记录能否独立复核**，以及负责人能否随时停止任务，演示里的自动化程度无法替代这两项治理能力。",
+          "link": "https://github.com/BitterSecurity/Decepticon",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Agent Sprite Forge 日增 2086 星，把角色设定拆成可以检查的动作帧",
+          "description": "截至截稿，GitHub 日榜显示 **Agent Sprite Forge** 累计 **12982 星**，24 小时新增 **2086 星**。北京时间 30 日 04:09 的归档里，它已从前一份快照的 10634 星升到 12778 星。这个采用 **MIT 许可**的 Python 项目面向独立游戏作者，能把一张角色定稿和动作说明拆成起手、中段与收势，先挑选关键姿态，再逐帧绘制。使用者需要准备 **Python 图像处理依赖**和具备绘图能力的助手。只用 Claude Code 编排时还得配合绘图工具；演示游戏本身的美术和代码不在仓库许可范围内。",
+          "highlight": "先试做一组**能循环播放的短动作**，检查落脚点、轮廓和服饰有没有逐帧漂移，比从一张漂亮的展示图推断整套素材质量更可靠。",
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Agent WeChat 日增 1877 星，桌面和智能体共用一个微信客户端后端",
+          "description": "北京时间 30 日 **04:09** 的日榜归档显示，Agent WeChat 累计星数从上一份快照的 3432 增至 5054。截稿前 GitHub 日榜累计 **5113 星**，24 小时新增 **1877 星**。这是采用 MIT 许可的第三方 **Rust** 客户端，桌面界面、命令行、HTTP 接口和 OpenClaw 插件共用后端，适合希望在自有环境整理消息的开发者。桌面端支持连接本机或远端服务，添加账号仍需**手机确认登录**。项目提供范围受限的访问令牌，但第三方客户端兼容性、账号使用规则和聊天参与者的隐私仍需单独评估。",
+          "highlight": "把**读取消息和代为发送分开授权**，先用测试账号检查应用实际能看到哪些会话，再考虑是否让它处理含有其他人信息的消息。",
+          "link": "https://github.com/thisnick/agent-wechat",
+          "evidence": "https://github.com/trending"
+        }
+      ]
+    }
+  }
+}
