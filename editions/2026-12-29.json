@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-29",
+  "weekday": "星期二",
+  "generatedAt": "2026-12-30 08:22",
+  "backfill": true,
+  "selection": {
+    "cutoff": "2026-12-29 16:00",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+          "eventAt": "2026-12-29 02:38",
+          "eventSource": "https://www.teapawt.org/OpenAIDevs/status/2137619257206976604",
+          "reports": [
+            "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+            "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+            "https://tech.ifeng.com/c/8zEzs77L7BX",
+            "https://www.ithome.com/1/048/818.htm",
+            "https://eu.36kr.com/zh/p/4132550406366983"
+          ]
+        },
+        {
+          "link": "https://www.stcn.com/article/detail/4398879.html",
+          "eventAt": "2026-12-28 18:45",
+          "eventSource": "https://www.stcn.com/article/detail/4398879.html",
+          "reports": [
+            "https://www.ithome.com/1/048/766.htm",
+            "https://tech.ifeng.com/c/8zENDvcSwtt"
+          ]
+        },
+        {
+          "link": "https://www.stcn.com/article/detail/4399716.html",
+          "eventAt": "2026-12-29 11:57",
+          "eventSource": "https://www.stcn.com/article/detail/4399716.html",
+          "reports": [
+            "https://www.ithome.com/1/049/001.htm"
+          ]
+        },
+        {
+          "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+          "eventAt": "2026-12-29 08:01",
+          "eventSource": "https://www.cityam.com/financial-conduct-authority-warns-consumers-not-to-hand-over-control-to-ai-agents/",
+          "reports": [
+            "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/"
+          ]
+        },
+        {
+          "link": "https://hy.tencent.com/research/hypa",
+          "eventAt": "2026-12-28 22:47",
+          "eventSource": "https://www.ithome.com/1/048/787.htm",
+          "reports": [
+            "https://cn.technode.com/post/2026-12-29/tencent-hypa-robot-control/"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/28",
+      "candidates": [
+        {
+          "rank": 2,
+          "link": "https://conjuro.app/",
+          "eventAt": "2026-12-28 16:01",
+          "eventSource": "https://www.producthunt.com/products/conjuro"
+        },
+        {
+          "rank": 9,
+          "link": "https://notclass.com/",
+          "eventAt": "2026-12-28 16:01",
+          "eventSource": "https://www.producthunt.com/products/notclass"
+        },
+        {
+          "rank": 10,
+          "link": "https://github.com/udayj/visiongrep",
+          "eventAt": "2026-12-29 12:23",
+          "eventSource": "https://github.com/udayj/visiongrep/commit/7d4d4282eb7955b58872ffa35f6bef180f7175cb"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md",
+      "candidates": [
+        {
+          "link": "https://github.com/Panniantong/Agent-Reach",
+          "stars24h": 2228,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/Thysrael/Horizon",
+          "stars24h": 1851,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/BitterSecurity/Decepticon",
+          "stars24h": 1547,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "stars24h": 1490,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/opendatalab/MinerU",
+          "stars24h": 1076,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/lusor-ai/lusor",
+          "stars24h": 922,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/sergebulaev/linkedin-skills",
+          "stars24h": 911,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/thisnick/agent-wechat",
+          "stars24h": 873,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/NVIDIA/warp",
+          "stars24h": 680,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "link": "https://github.com/yushui2022/Moltskin-Browser",
+          "stars24h": 532,
+          "eventAt": "2026-12-29 06:42",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "source": "中英文交叉检索公司公告、官方更新日志、IT之家、快科技、证券时报、路透社、The Verge、TechCrunch、VentureBeat、The Decoder、机器之心及韩媒等，另查 Hacker News、Hugging Face 与平台榜单。检索未命中或无独立原文不计报道。",
+        "time": "12 月 30 日回查。按 Product Hunt 美西 28 日日榜结束边界冻结，时间均为北京时间，12 月 28 日 16:00 后至 29 日 16:00；重叠时段跳过已入 30 日的选题。",
+        "method": "检查数按去重后逐项复核的事件计。eventAt 为本轮能核到的公告或首批原始报道时间，非推测的演示时间。reports 不计时间来源、同集团、同源改写或无独立采写的通稿；按可核媒体数降序，同数取时间较晚者。仅代表本次覆盖。",
+        "checked": 19,
+        "eligible": 5,
+        "selected": 5,
+        "audit": {
+          "cod": "开发者公告公开镜像 28 日 18:38 UTC，原帖及官方帮助页交叉核实。9to5Mac 02:52、TestingCatalog 05:18、凤凰科技 06:12、IT之家 07:07、新智元 08:28。",
+          "post": "https://x.com/OpenAIDevs/status/2137619257206976604",
+          "qu": "证券时报 28 日 18:45，IT之家 20:47、凤凰科技 21:30。第一财经同文不重复。",
+          "mt": "只计 12:13 的 IT 之家现场报道。北京商报 17:34 晚于截止。",
+          "fca": "City AM 英国时间 00:01；路透稿 GMT 00:02 已有公开分发记录，转载不重复计。",
+          "syndication": "https://uk.marketscreener.com/news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-ce7959d8d988f32c",
+          "hyp": "腾讯研究页及 IT之家 28 日晚 22:47，动点科技 29 日 13:57。DoNews 与 IT之家大段同文合并。"
+        },
+        "excluded": [
+          {
+            "name": "衍进开放 MaaS",
+            "link": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfsnqc4629543.shtml",
+            "reason": "反查极客公园已于 28 日 15:54 发稿，早于窗口。"
+          },
+          {
+            "name": "人工智能法草案",
+            "link": "https://www.jswx.gov.cn/chuanbo/wangluo/202612/t20261228_1382097.shtml",
+            "reason": "28 日 15:07 已公布。"
+          },
+          {
+            "name": "蔚来雪松 2.0",
+            "link": "https://www.ithome.com/1/048/324.htm",
+            "reason": "28 日上午已推送。"
+          },
+          {
+            "name": "小鹏图灵芯片合作",
+            "link": "https://m.ithome.com/mip/html/1048293.htm",
+            "reason": "28 日上午已公布。"
+          },
+          {
+            "name": "韩国全民 AI 故障回应",
+            "link": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850310.html",
+            "reason": "韩媒 28 日 16:44 KST 即北京时间 15:44 已有报道。"
+          },
+          {
+            "name": "小米录音设备",
+            "link": "https://www.ithome.com/1/048/454.htm",
+            "reason": "28 日下午 14:59 预热。"
+          },
+          {
+            "name": "魅族 AI 小方块",
+            "link": "https://www.ithome.com/1/048/462.htm",
+            "reason": "28 日 15:21 已报道。"
+          },
+          {
+            "name": "微软 Cowork 选项",
+            "link": "https://www.ithome.com/1/048/844.htm",
+            "reason": "原更新在 25 日。"
+          },
+          {
+            "name": "三星办公助手",
+            "link": "https://www.mk.co.kr/news/business/12245132",
+            "reason": "1 日已分发。"
+          },
+          {
+            "name": "英特尔推理卡",
+            "link": "https://www.ithome.com/1/049/107.htm",
+            "reason": "传闻缺正式信息。"
+          },
+          {
+            "name": "Grok 4.8",
+            "link": "https://www.ithome.com/1/048/890.htm",
+            "reason": "预测缺实测。"
+          },
+          {
+            "name": "MTT S6000",
+            "link": "https://news.mydrivers.com/1/1176/1176693.htm",
+            "reason": "已入 30 日，预告与会场数据合并。"
+          },
+          {
+            "name": "智元 NORA",
+            "link": "https://m.jiemian.com/article/15500397.html",
+            "reason": "已入 30 日。"
+          },
+          {
+            "name": "元点 M1",
+            "link": "https://feng.ifeng.com/c/8zFSde7RBUX",
+            "reason": "已入 30 日，截止前独立报道亦不足。"
+          }
+        ],
+        "remaining": []
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/leaderboard/daily/2026/12/28",
+        "checked": 11,
+        "eligible": 3,
+        "selected": 3,
+        "time": "美西 12 月 28 日已结日榜，截止北京时间 29 日 16:00，30 日 08:05 初查，08:20 复核；仅取历史名次。",
+        "method": "美西 PST（UTC−8）12 月28 日官方日榜可见全表。按平台规则以当日 00:01 的平台发布为事件，不推定全网首发。逐名对照产品页、官网或更新日志，旧功能重新上榜不收。只取原榜名次，不把活动分当作票数。第 10 名另用清单检索合并记录定时。",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "AI Engineering from Scratch",
+            "link": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+            "reason": "官网课程最后更新 26 日，未核到新增课程。",
+            "verify": "https://aiengineeringfromscratch.com/"
+          },
+          {
+            "rank": 2,
+            "name": "Conjuro",
+            "link": "https://www.producthunt.com/products/conjuro",
+            "reason": "入选，首次在平台发布通话承诺、跟进和开票流程。",
+            "verify": "https://conjuro.app/pricing"
+          },
+          {
+            "rank": 3,
+            "name": "World Model for Agentic Commerce",
+            "link": "https://www.producthunt.com/products/gordon-world-model",
+            "reason": "Gordon 已在 10 日发文推出同一模拟器。",
+            "verify": "https://withgordon.ai/blog/gordon-world-model"
+          },
+          {
+            "rank": 4,
+            "name": "AIWriteBook",
+            "link": "https://www.producthunt.com/products/aiwritebook",
+            "reason": "此前已售，未核到此次平台发布增加的写作或发行功能。",
+            "verify": "https://appsumo.com/products/aiwritebook/questions/will-you-be-back-1577252/"
+          },
+          {
+            "rank": 5,
+            "name": "Claude Cross-Project Messaging",
+            "link": "https://www.producthunt.com/products/claude",
+            "reason": "24 日已有跨项目通信公告报道。",
+            "verify": "https://logicfoundry.app/2026/12/24/claude-and-claude-code-add-cross-project-messaging-in-beta/"
+          },
+          {
+            "rank": 6,
+            "name": "ZigZag",
+            "link": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+            "reason": "刺绣设计工具，未核到本次 AI 发布。",
+            "verify": "https://zigzag.diy/"
+          },
+          {
+            "rank": 7,
+            "name": "Willow Notetaker for iOS",
+            "link": "https://www.producthunt.com/products/willow-voice",
+            "reason": "苹果版本 2.14.0 已于 27 日 15:49 UTC 发布会议记录。",
+            "verify": "https://apps.apple.com/us/app/willow-dictation-ai-keyboard/id6753057525",
+            "verifyTime": "2026-12-27T15:49:11Z",
+            "versionSource": "https://itunes.apple.com/lookup?id=6753057525&country=us"
+          },
+          {
+            "rank": 8,
+            "name": "Lanes by Polylane",
+            "link": "https://www.producthunt.com/products/polylane",
+            "reason": "官网 11 日已有监测指标的 Lanes，18 日已有告警与修复。",
+            "verify": "https://polylane.com/changelog/2026-12-11-lanes-watch-the-numbers-you-care-about/",
+            "also": "https://polylane.com/changelog/2026-12-18-lanes-work-your-alerts/"
+          },
+          {
+            "rank": 9,
+            "name": "NotClass",
+            "link": "https://www.producthunt.com/products/notclass",
+            "reason": "入选，本轮为可操作白板教学，和以前的课程整理区分。",
+            "verify": "https://notclass.com/"
+          },
+          {
+            "rank": 10,
+            "name": "visiongrep",
+            "link": "https://www.producthunt.com/products/visiongrep",
+            "reason": "入选，有窗口内合入主线的清单输入功能，仅报道源码。",
+            "verify": "https://github.com/udayj/visiongrep/commit/7d4d4282eb7955b58872ffa35f6bef180f7175cb"
+          },
+          {
+            "rank": 11,
+            "name": "Grind",
+            "link": "https://www.producthunt.com/products/grind-4",
+            "reason": "节拍素材库，未核到新 AI 功能。"
+          }
+        ]
+      },
+      "github": {
+        "source": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md",
+        "time": "UTC 12 月 28 日 22:42:15 （北京时间 29 日 06:42）Overall Trending 历史快照，12 月 30 日复读；历史日增和累计均冻结在该快照。",
+        "checked": 11,
+        "eligible": 10,
+        "selected": 3,
+        "method": "查可见总榜、项目 README 和提交记录。事件是归档时间所证实的新一轮日增长或上榜变化，不代表首次出现、发布、跨线的精确秒数。只按本栏 board 单一快照 Stars Today 排名，不以两次累计相减代替日增。",
+        "reference": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md",
+        "previous": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-27.md",
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/0x0funky/agent-sprite-forge",
+            "stars24h": 1490,
+            "total": 10634,
+            "change": "上份总榜 #2、累计 8784 → 本次定时归档 #1、累计 10634、日增 1490",
+            "reason": "合格，日增重排第 4，低于前三。"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/Thysrael/Horizon",
+            "stars24h": 1851,
+            "total": 22586,
+            "change": "上份总榜 #1、累计 20743 → 本次定时归档 #2、累计 22586、日增 1851",
+            "reason": "入选，日增重排第 2"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/thisnick/agent-wechat",
+            "stars24h": 873,
+            "total": 3432,
+            "change": "上份可见总榜未列 → 本次定时归档 #3、累计 3432、日增 873",
+            "reason": "合格，日增重排第 8，低于前三。"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/BitterSecurity/Decepticon",
+            "stars24h": 1547,
+            "total": 28047,
+            "change": "上份可见总榜未列 → 本次定时归档 #4、累计 28047、日增 1547",
+            "reason": "入选，日增重排第 3"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/NVIDIA/warp",
+            "stars24h": 680,
+            "total": 8657,
+            "change": "上份总榜 #12、累计 7946 → 本次定时归档 #5、累计 8657、日增 680",
+            "reason": "合格，日增重排第 9，低于前三。"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/lusor-ai/lusor",
+            "stars24h": 922,
+            "total": 2548,
+            "change": "上份总榜 #11、累计 1545 → 本次定时归档 #6、累计 2548、日增 922",
+            "reason": "合格，日增重排第 6，低于前三。"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/google/or-tools",
+            "stars24h": 604,
+            "total": 16494,
+            "change": "上份总榜 #5、累计 15836 → 本次定时归档 #7、累计 16494、日增 604",
+            "reason": "通用组合优化库，不以模型或智能体为主要功能。"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/yushui2022/Moltskin-Browser",
+            "stars24h": 532,
+            "total": 1654,
+            "change": "上份总榜 #9、累计 1017 → 本次定时归档 #8、累计 1654、日增 532",
+            "reason": "合格，日增重排第 10，低于前三。"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/Panniantong/Agent-Reach",
+            "stars24h": 2228,
+            "total": 128552,
+            "change": "上份总榜 #3、累计 126330 → 本次定时归档 #9、累计 128552、日增 2228",
+            "reason": "入选，日增重排第 1"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/opendatalab/MinerU",
+            "stars24h": 1076,
+            "total": 88253,
+            "change": "上份总榜 #6、累计 86991 → 本次定时归档 #10、累计 88253、日增 1076",
+            "reason": "合格，日增重排第 5，低于前三。"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/sergebulaev/linkedin-skills",
+            "stars24h": 911,
+            "total": 8880,
+            "change": "上份总榜 #4、累计 7849 → 本次定时归档 #11、累计 8880、日增 911",
+            "reason": "合格，日增重排第 7，低于前三。"
+          }
+        ],
+        "versions": [
+          "https://github.com/Panniantong/Agent-Reach/tree/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722",
+          "https://github.com/Thysrael/Horizon/tree/746636a825e737408178eb0a34d0ce55a13e160c",
+          "https://github.com/BitterSecurity/Decepticon/tree/v2.2.2"
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "Codex Cloud 支持在 iPhone 里试用 iOS 原型，签名安装仍要回到 Xcode",
+          "description": "在手机上改一个按钮，过去得等电脑端的任务跑完，再想办法把结果展示给同事看。北京时间 12 月 29 日 **02:38**，OpenAI 开发者账号公布了 **Codex Cloud** 的 iPhone 与 iPad 应用实时预览功能，本轮核到 **5 家媒体**报道。5 月推出的手机端入口允许用户远程跟进 Mac 上的任务。这次由云端提供运行环境，预览直接出现在聊天旁边。用户可以先描述一个小应用，要求显示预览，点几下控件，再告诉助手哪个操作不符合预期。官方示例在一款滑雪游戏中加入后空翻按钮，修改后可以当场接手试玩。需要换设备时，使用拥有该云环境的账号登录，再打开对话中的**私有链接**。据官方帮助页，这项功能向拥有云端访问权限的 **Plus、Pro 和 Business** 用户提供，当前不支持安卓与 Apple Watch 预览。窗口运行在浏览器里，打开链接不会把应用装进手机。要生成原生安装包并完成**构建与签名**，仍需使用装有 Xcode 的 Mac。对产品团队，最先省下的是等待一版可点击样稿的时间，真机权限、后台行为和性能验收依然要单独安排。",
+          "highlight": "先让同事用**可交互原型**走完一次真实流程，记下哪些地方点错或停顿，再花时间处理签名和设备适配，能减少错误设计进入开发后期的机会。",
+          "link": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+          "evidence": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+        },
+        {
+          "title": "图灵量子发布 QuSlim 1.0，GLM-5.3 压缩后吞吐提高约 25%，能力测试有回落",
+          "description": "北京时间 12 月 28 日 **18:45**，人民财讯报道图灵量子发布 **QuSlim 1.0**，随后 IT 之家和凤凰网科技分别披露测试细节。这款软件将量子优化和量子机器学习方法引入模型剪枝、能力恢复与多卡推理优化，目标是在现有 GPU 上用更少的资源处理同一批请求。厂商选取约 7530 亿参数的 **GLM-5.3** 做对照，压缩后减少约 1836 亿参数，降幅 **24.38%**。实际能省多少钱，还得看服务器单位时间吐出多少有效内容。在 8 路并发、输入长达 32 万个词元的测试中，输出速度从每秒 159.89 个词元提高到 199.96 个。固定显卡资源与小时单价后，把这两个速度代入每百万词元的成本计算，降幅约为 **20%**。速度提升也有代价，四项任务原模型答对 489 题，压缩后为 481 题，另一个按五项基准等权计算的平均分下降约 **2.8 个百分点**。这两种统计范围不同。现阶段开放的是企业测试预约，短输入、低并发服务能否复现这笔节省，还要用自己的负载验证。",
+          "highlight": "压缩前后都统计一次**每个成功任务的成本**，把重试、转人工和高价值题目的失误算进去，才能判断节省的显卡时间有没有被后续返工抵消。",
+          "link": "https://www.stcn.com/article/detail/4398879.html",
+          "evidence": "https://www.ithome.com/1/048/766.htm"
+        },
+        {
+          "title": "摩尔线程发布 MT LambdaX，演示用 S5000 训练、E300 在机器人端执行",
+          "description": "北京时间 12 月 29 日 **11:57**，人民财讯报道摩尔线程在开发者大会推出 **MT LambdaX**，IT 之家于 12:13 发回现场报道。这个具身智能平台把机器人仿真、模型训练和部署放进一条开发流程，同时发起伙伴联盟。现场人形机器人展示了一个具体分工。全身运动控制模型 **Anchor 1** 在云端使用 **S5000** 训练，到了机器人身上，执行推理的是 **E300 模组**。这能让开发者把计算量大的训练工作与受机身体积和电源约束的日常控制拆开。按现场报道，E300 基于长江芯片平台，集成八核 ARM 处理器、图形处理器和双核神经网络处理单元，另有视频和图像处理模块。摄像头输入与控制模型因而能在同一套设备上衔接，开发者需要确认的也从模型能否跑通，延伸到每一帧经过处理后还能给运动控制留下多少时间。源策未来已在 **11 月**推出 Anchor 1，本次新进展是这套端云组合公开演示。现场互动能证明具体配置可以运转，长时间满载时的温升、连续动作延迟和跨机型移植成本仍缺少可比数据。",
+          "highlight": "判断**端侧部署**是否值得复用，可以让同一套动作在电池电量偏低和长时间运行后各重复一遍，观察最慢几次响应对机器人稳定性的影响。",
+          "link": "https://www.stcn.com/article/detail/4399716.html",
+          "evidence": "https://www.ithome.com/1/049/001.htm"
+        },
+        {
+          "title": "英国 FCA 调查 667 名成年人，12% 愿让智能体不经逐笔确认投资 100 英镑",
+          "description": "北京时间 12 月 29 日 **08:01**，英国媒体 City AM 报道了金融行为监管局（FCA）对个人 AI 智能体的最新调查，路透社随后也报道了这项提醒。调查由 Attest 在 12 月面向 **667 名英国成年人**开展。研究人员让受访者设想自己有 **100 英镑**可以投资，询问是否愿意让智能体代办而无需逐笔确认，回答愿意的占 **12%**。这道题测的是特定金额下的态度，无法据此推算实际托管资金的人数。把权限分开看，差异更清楚。34% 的人看重节省研究时间，19% 能接受由助手提出更换金融产品的建议并在本人批准后执行，18% 能接受同样方式下的购物。涉及账户之间转钱时，**一半受访者**表示不放心。FCA 提醒，能代付账单或购物的智能体可能在首次授权后继续操作。用户需要弄清哪些账户对它可见、哪些动作仍会弹出确认、在哪里能撤销权限，且不要把银行登录信息交给助手。对于开发团队，**可撤销授权**需要覆盖后续任务，用户关闭一个聊天窗口后，已经安排的工作是否仍会执行也要交代清楚。",
+          "highlight": "把**查资料、拟定交易与实际付款**放在三个单独的授权步骤中，能让普通使用者保留省时的部分，也更容易看清自己究竟把哪一步交了出去。",
+          "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+          "evidence": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/"
+        },
+        {
+          "title": "腾讯混元让编程智能体操控双臂机器人，两项仿真测试平均成功率升至 64.7%",
+          "description": "北京时间 12 月 28 日晚，腾讯混元公布物理世界智能体 **Hypa** 的研究结果。IT 之家在 **22:47** 报道，次日动点科技也对照研究说明介绍了测试方法。研究团队要求编程助手在看不到模拟器内置坐标的情况下，自行判断夹爪是否已经拿起目标。他们保留了编程智能体调用工具、检查结果再调整方案的工作方式，改用**五个接口**读取规格、查询状态、观察画面、执行动作和结束任务。系统不会直接把成功标志交给模型，判断必须来自摄像头和机器人状态。为训练专用版本 **Hy4-Hypa**，团队混合了 30 万条通用智能体交互轨迹与 10 万条机器人操作轨迹。按腾讯公布的 RoboDojo 与 RoboTwin 2.0 C2R 双臂桌面仿真结果，平均成功率从 **34.0% 升至 64.7%**，相差 30.7 个百分点，单任务成本由 1.28 美元降至 **0.52 美元**。两项指标一起改善，但公开均值还无法说明每种操作分别需要尝试多少次。机械臂磨损、遮挡和抓取时的摩擦变化仍需通过真机实验评估。",
+          "highlight": "下次比较值得单列**误报成功的比例**，把抓取失败后主动重试与空手结束任务分开统计，才能判断视觉反馈究竟帮机器人纠正了多少错误。",
+          "link": "https://hy.tencent.com/research/hypa",
+          "evidence": "https://cn.technode.com/post/2026-12-29/tencent-hypa-robot-control/"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "Conjuro 把客户电话里的承诺接到工时表，开票前保留人工确认",
+          "description": "客户在电话里说要改一项配置，项目经理答应了，工程师周五做完。月底开票时，三个人却说不清这件事算在哪个项目里。面向按项目收费的工作室，**Conjuro** 在北京时间 12 月 28 日 16:01 参加 Product Hunt 当日发布，排在美西 28 日日榜 **第 2 名**。它把会议记录、任务跟进和待开票工时放在同一条流程里。团队可以先建一个测试项目，征得与会者同意后记录一次客户沟通，让系统从对话中提取明确承诺，生成带**负责人**的任务。经办人确认交付范围并登记实际用时，完成后检查哪些工时已获批准，再把它们带进发票。传统转写工具通常交给用户一份摘要，后续还得手工抄到项目管理和结算软件里。这里的 **Project Wizard** 会主动检查快要延期的工作和漏掉的计费项。使用支持 MCP 的助手时，团队还可以在外部查询项目，修改前由人确认。官网提供 **13 天试用**，两项活跃项目的方案起价为**每四周 15 美元**，按项目收费。客户随口提出的愿望未必属于合同约定，计费前仍应回看原话。",
+          "highlight": "用一周已结算的项目做**反向核账**，让项目负责人同时数出漏掉的工时和误判为可收费的讨论，两个数字一起看，才知道自动提取给团队省了多少事。",
+          "link": "https://conjuro.app/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/28"
+        },
+        {
+          "title": "NotClass 推出交互白板，让学生先预测，再动手验证自己的解释",
+          "description": "明明看懂了例题，合上书却写不出第一步。**NotClass** 把这个落差放进了白板课。北京时间 12 月 28 日 16:01，团队在 Product Hunt 发布本轮交互式教学体验，位列美西 28 日日榜 **第 9 名**。新版把学习者的判断放在讲解之前。以产品团队展示的火箭为例，先说出自己对高度和引力的理解，让老师把假设画到白板上，观看火箭沿指定方向运动，再试着解释结果与预想哪里不同。遇到抽象的设备结构，还能让白板生成**可操作的图示**，改变其中一个量，观察其余部分如何响应。习惯用教材的人可以把 **PDF** 放在白板旁边，指着具体一行公式或一幅图追问。做完纸笔练习后拍下过程，交给助手逐行检查。和直接向聊天框索取标准解答相比，学习者多了一次暴露错误直觉的机会。发布页明确说明课程需在**电脑或平板**上使用，手机暂不支持。产品提供免费试用，官网个人月付标价 **150 美元**，一次付六个月折合每月 100 美元。动画演示仍需和教材中的适用条件相互核对。",
+          "highlight": "把白板关掉再做一道**只换了条件的新题**，如果仍能独立预测结果、用自己的话写出依据并指出原先错在哪里，这次互动才真正帮助了理解。",
+          "link": "https://notclass.com/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/28"
+        },
+        {
+          "title": "visiongrep 新增文件清单检索，能只在 Git 跟踪的图片里找界面截图",
+          "description": "手头有几千张界面截图，却只想从当前项目纳入版本控制的那部分里找一张设置页。**visiongrep** 在 Product Hunt 美西 12 月 28 日日榜列 **第 10 名**。北京时间 29 日 **12:23**，项目合入了支持文件清单的改动。原来按目录查找时，缓存图、实验截图和正式素材可能混在一起。现在可以先让 Git 列出受版本控制的 PNG 文件，用零字节分隔路径，再把清单通过标准输入交给 **--files0-from**，附上一句画面描述，要求返回 JSON。想搜整个素材库则用 **--dir** 指定目录。这个用 Rust 编写的命令行工具在本机运行 CLIP，第一次准备模型需要下载约 **375 MB** 数据，之后可离线检索，向量会缓存在 SQLite 中。开发者也能给出一张参考图，先筛出一批相似素材，再交给设计师确认。它适合按视觉内容找图，遇到只差一个字的菜单，仍需逐张核对。截止时能确认清单参数已经合入源码，使用旧版二进制文件的人要先检查帮助信息，不能假定已安装版本支持这套用法。",
+          "highlight": "先用**文件范围**排除无关素材，再用画面相似度做排序，比在全部截图中反复改提示词更可控，也方便同事按同一份文件清单逐项复查结果。",
+          "link": "https://github.com/udayj/visiongrep",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/28"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "Agent Reach 日增 2228 星，公开网页与登录后字幕的可读范围有别",
+          "description": "北京时间 12 月 29 日 **06:42** 的 GitHub 日榜快照里，**Agent Reach** 从上一份总榜的 126330 星升至 **128552 星**，榜单记录的 24 小时增量为 **2228 星**。这是新一轮增长。这个 MIT 许可的 Python 项目为能执行本地命令的助手接入网页、视频和社区内容。研究者可以先给出公开视频链接，让助手区分标题、简介和**实际字幕**，再依据能取到的文字整理要点。不同来源对访问权限的要求不同，例如读取哔哩哔哩字幕需要登录，无法取到时应明确标注缺失。",
+          "highlight": "抽查一次**引用能否定位到原视频的对应片段**，尤其留意摘要中有没有只靠标题猜出的结论，能比单纯比较支持多少个平台更快识别采集缺口。",
+          "link": "https://github.com/Panniantong/Agent-Reach",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "title": "Horizon 日增 1851 星，让同一批订阅按不同阅读目标打分",
+          "description": "北京时间 29 日 **06:42** 的 GitHub 日榜归档显示，Horizon 累计 **22586 星**，较上一份总榜的 20743 星继续增长，榜上 24 小时新增 **1851 星**。这个采用 MIT 许可的简报工具适合同时关注行业新闻和工程实践的读者。它把 RSS、Hacker News 等渠道的内容交给不同评分配置，按 **0 至 10 分**筛选，再合并重复话题、平衡条数并生成摘要。命令行部署需要 **Python 3.11.5** 或更高版本并配置模型服务。使用者能改写评分规则，但原始订阅没覆盖的事件仍会漏掉。",
+          "highlight": "保留一小批**低分落选样本**，隔几天回看有没有后来证明很重要的更新，通常比只看入选文章是否合口味更容易发现评分规则遗漏的信号。",
+          "link": "https://github.com/Thysrael/Horizon",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        },
+        {
+          "title": "Decepticon 进入可见日榜，新增 1547 星，开源版与商业演示需分开看",
+          "description": "北京时间 12 月 29 日 **06:42**，GitHub 归档总榜出现了上一份可见列表中没有的 **Decepticon**，累计 **28047 星**，24 小时新增 **1547 星**。此次变化是进入这份日榜。它是面向获书面授权的专业安全团队的 Python 评估项目，采用 **Apache-2.0** 许可。项目将模型参与的任务与会话记录组织在一起，便于人员检查工作过程。已有开源版 v2.2.2 提供命令行界面，本地运行需要 Docker 与 Compose v2。仓库单独列出商业演示，评估开源版时需按发行清单确认实际可用范围。",
+          "highlight": "把**可审计性**列在采购清单前面，逐项确认谁批准任务、谁能查看记录以及如何留存证据，可以避免把产品演示当成已经具备的管控措施。",
+          "link": "https://github.com/BitterSecurity/Decepticon",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-28.md"
+        }
+      ]
+    }
+  }
+}
