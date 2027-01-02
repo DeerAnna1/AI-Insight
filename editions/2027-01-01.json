@@ -1,0 +1,475 @@
+{
+  "date": "2027-01-01",
+  "weekday": "星期五",
+  "generatedAt": "2027-01-02 08:22",
+  "backfill": true,
+  "selection": {
+    "cutoff": "2027-01-01 16:00",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://files.newsis.com/view/NISX20270101_0003932144",
+          "eventAt": "2027-01-01 08:13",
+          "eventSource": "https://files.newsis.com/view/NISX20270101_0003932144",
+          "reports": [
+            "https://www.news1.kr/industry/general-industry/6405187",
+            "https://news.einfomax.co.kr/news/articleView.html?idxno=4452182",
+            "https://biz.chosun.com/industry/company/2027/01/01/637GGSBJIZDIBH7UW2HUZ5HEXE/?outputType=amp",
+            "https://view.asiae.co.kr/article/2027010110260854782",
+            "https://www.koreajoongangdaily.com/business/sk-chief-sees-ai-flywheel-as-powering-groups-next-phase-of-growth/13049911"
+          ]
+        },
+        {
+          "link": "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+          "eventAt": "2027-01-01 06:34",
+          "eventSource": "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+          "reports": [
+            "https://i.ifeng.com/c/8zKGTY2REEb",
+            "https://www.ithome.com/1/050/719.htm",
+            "https://eu.36kr.com/zh/p/4137097086166792"
+          ]
+        },
+        {
+          "link": "https://spacexsi.com/news/grok-5",
+          "eventAt": "2027-01-01 04:43",
+          "eventSource": "https://x.com/SpaceXSI/status/2138737888007487986",
+          "reports": [
+            "https://www.ithome.com/1/050/682.htm",
+            "https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/"
+          ]
+        },
+        {
+          "link": "https://river.ai/river-1-base",
+          "eventAt": "2026-12-31 20:30",
+          "eventSource": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+          "reports": [
+            "https://neuralbrew.ai/en/articles/2027/01/river-ai-river-1-base-open-weights-2-66-trillion-gpu-cost-license/"
+          ]
+        },
+        {
+          "link": "https://github.com/openai/codex/issues/71902",
+          "eventAt": "2026-12-31 16:33",
+          "eventSource": "https://github.com/openai/codex/issues/71902",
+          "reports": [
+            "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/leaderboard/daily/2026/12/31",
+      "candidates": [
+        {
+          "link": "https://0.security/",
+          "eventAt": "2026-12-31 20:39",
+          "eventSource": "https://github.com/0sec-labs/0security/commit/f81390ec50002d7b5f89fd0c06b1d33a1aa08701",
+          "rank": 2
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md",
+      "candidates": [
+        {
+          "link": "https://github.com/mattpocock/skills",
+          "stars24h": 1482,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "stars24h": 1251,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/firecrawl/firecrawl",
+          "stars24h": 1192,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/opendatalab/MinerU",
+          "stars24h": 971,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/shinyobjectz/raea",
+          "stars24h": 430,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/bytedance/deer-flow",
+          "stars24h": 403,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/OpenBMB/MiniCPM-o",
+          "stars24h": 208,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/KeygraphHQ/shannon",
+          "stars24h": 178,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "link": "https://github.com/hatchet-dev/hatchet",
+          "stars24h": 22,
+          "eventAt": "2027-01-01 03:58",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "source": "历史补录。查公司公告、研究仓库、Hugging Face、Hacker News、Product Hunt、GitHub Trending，以及 Newsis、News1、Korea JoongAng Daily、IT之家、凤凰网、Digital Trends、CryptoSlate 等，复查中英文与韩文报道。",
+        "time": "北京时间 2026 年 12 月 31 日 16:00 后至 2027 年 1 月 1 日 16:00，按美西日榜结束时刻截取。1 月 2 日回查。",
+        "checked": 17,
+        "eligible": 5,
+        "selected": 5,
+        "method": "同源只计一次，新闻事件以最早可核实记录为准，独立报道数不含事件源域名。历史检索无法重现社区首页，超时、只给日期、疑似默认零时的稿件均未用于计分。只对本样本排序。",
+        "times": {
+          "sk": "韩时 09:13 Newsis，佐证依次为 09:18、09:45、10:24、10:26、14:09。ITDaily 20:12 未计。",
+          "math": "GitHub 合并时刻美西 12 月 31 日 14:34。北京时间 10:11、11:09、13:42，36 氪转载只归新智元一次。",
+          "grok": "原帖单页无法直读，以 Digital Trends 内嵌官方原帖及其公开编号换算 UTC 20:43:42，另核官网和同期转引。北京 08:01、12:21 两家报道，DoNews 与 IT 之家同文只计一次。",
+          "river": "模型库首批权重 12:30 UTC，另有官方社交公告在后。Neural Brew 欧洲中部 07:34。IT 之家 17:10 已超时。",
+          "codex": "GitHub 08:33 UTC 首次报告，CryptoSlate 23:30 GMT。官方确认按报道所链公开帖 18:33 UTC 核对，未以回应时间替代首报。另一个平台合成文件实验不单列。"
+        },
+        "extra": [
+          "https://elonmuskarchive.org/posts/rt-2138739742066037036",
+          "https://www.donews.com/news/detail/1/6857222.html",
+          "https://www.ithome.com/1/050/790.htm",
+          "https://x.com/thsottiaux/status/2138705110570336332",
+          "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md"
+        ],
+        "excluded": [
+          [
+            "SKT",
+            "https://news.sktelecom.com/234324",
+            "已由 1 月 2 日刊收录，重叠区去重。"
+          ],
+          [
+            "SK Broadband",
+            "https://news.einfomax.co.kr/news/articleView.html?idxno=4452187",
+            "已由 1 月 2 日刊收录，重叠区去重。"
+          ],
+          [
+            "韩国计算机出口",
+            "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=1",
+            "已于 1 月 2 日报道分项，不重发快讯。"
+          ],
+          [
+            "纽约州长说明",
+            "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+            "带时刻的报道晚于截止，归次日。"
+          ],
+          [
+            "Plaud",
+            "https://security.plaud.ai/notice",
+            "12 月 31 日通知没有可核准到本窗口的具体时间，次日问答已有原公告表述。"
+          ],
+          [
+            "Excel 访谈",
+            "https://www.ithome.com/1/050/681.htm",
+            "未能核准原播客首发和独立报道时刻。"
+          ],
+          [
+            "Claude Haiku",
+            "https://www.reuters.com/business/anthropic-launches-third-claude-55-model-expanding-ai-lineup-before-planned-ipo-2026-10-07/",
+            "旧闻。"
+          ],
+          [
+            "Xiaomi Robotics 2",
+            "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "未取得可复核的新版本时间与报道组合。"
+          ],
+          [
+            "Firecrawl 人物搜索",
+            "https://www.firecrawl.dev/changelog/people-search",
+            "12 月 28 日已发。"
+          ],
+          [
+            "Unsloth 创作套件",
+            "https://unsloth.ai/blog",
+            "12 月 30 日已有官方发布。"
+          ],
+          [
+            "联通元景",
+            "https://www.ithome.com/1/050/822.htm",
+            "已知报道晚于截止。"
+          ],
+          [
+            "Meta Stem Fission",
+            "https://github.com/facebookresearch/stem-fission/blob/main/CHANGELOG.md",
+            "此前已发布，本期未核到功能变动。"
+          ]
+        ]
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/leaderboard/daily/2026/12/31",
+        "time": "美西 2026 年 12 月 31 日 PST 结束日榜，截止北京时间 1 月 1 日 16:00。1 月 2 日 08:19 北京时间复核历史榜。",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "method": "平台本期发布起点为北京时间 12 月 31 日 16:01。入选项取可核实的实际代码变化时刻。仅用历史 Featured 可见名次，不补用次日榜单。",
+        "checked": 8,
+        "eligible": 1,
+        "selected": 1,
+        "extra": "https://github.com/0sec-labs/0security/commit/0e9e45755ea026ff2652eaafcc237cc5f8efbe6b",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "Firecrawl People Search",
+            "link": "https://www.producthunt.com/products/extract-by-firecrawl",
+            "reason": "12 月 28 日官方已发布，未见窗口内增量。",
+            "proof": "https://www.firecrawl.dev/changelog/people-search"
+          },
+          {
+            "rank": 2,
+            "name": "0security",
+            "link": "https://www.producthunt.com/products/0security",
+            "reason": "入选。平台发布之外有已合入的本地双模型评测示例与运行时支持变化，不以准备发行代替正式发版。",
+            "proof": "https://github.com/0sec-labs/0security/commit/f81390ec50002d7b5f89fd0c06b1d33a1aa08701"
+          },
+          {
+            "rank": 3,
+            "name": "blood-dav",
+            "link": "https://www.producthunt.com/products/blood-dav",
+            "reason": "通用 WebDAV 服务，非 AI。",
+            "proof": "https://blood-labs.github.io/blood-dav/"
+          },
+          {
+            "rank": 4,
+            "name": "Unsloth Creative Studio",
+            "link": "https://www.producthunt.com/products/unsloth",
+            "reason": "官方 12 月 30 日已介绍同一工作室，无窗口内实质更新证据。",
+            "proof": "https://unsloth.ai/blog"
+          },
+          {
+            "rank": 5,
+            "name": "Notion Custom Blocks",
+            "link": "https://www.producthunt.com/products/notion",
+            "reason": "12 月 16 日官方已开测试。",
+            "proof": "https://www.notion.com/en-gb/releases/2026-12-16"
+          },
+          {
+            "rank": 6,
+            "name": "Murror: Practice Care",
+            "link": "https://www.producthunt.com/products/murror",
+            "reason": "App Store 1.0.22 原始时间为 12 月 29 日 21:58 UTC，已有同组功能。",
+            "proof": "https://apps.apple.com/hn/app/murror-practice-care/id6741769381"
+          },
+          {
+            "rank": 7,
+            "name": "ActionMeshV2 by Meta",
+            "link": "https://www.producthunt.com/products/meta",
+            "reason": "权重仓库 12 月 21 日已有初次提交，22 日更新，未见窗口内新版。",
+            "proof": "https://huggingface.co/facebook/ActionMeshV2/commits/main"
+          },
+          {
+            "rank": 8,
+            "name": "Stem Fission by Meta",
+            "link": "https://www.producthunt.com/products/meta",
+            "reason": "12 月 26 日已有初稿，31 日 13:14 北京时间改网页徽标，窗口外且非功能更新。",
+            "proof": "https://github.com/facebookresearch/stem-fission/commits/main/"
+          }
+        ]
+      },
+      "github": {
+        "source": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md",
+        "time": "UTC 12 月 31 日 19:58:48（北京时间 1 日 03:58）Overall Trending 历史快照，1 月 2 日复读。",
+        "checked": 11,
+        "eligible": 9,
+        "selected": 3,
+        "method": "查可见总榜、README 和提交记录。事件是归档时间所证实的新一轮日增长或上榜变化，不代表首发。按本栏 board 单一快照 Stars Today 排名，不以两次累计相减代替日增。",
+        "reference": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md",
+        "previous": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-30.md",
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/0x0funky/agent-sprite-forge",
+            "stars24h": 1251,
+            "total": 15832,
+            "change": "上份总榜 #2、累计 14633 → 定时归档 #1、累计 15832、日增 1251",
+            "reason": "入选，日增重排第 2"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/mattpocock/skills",
+            "stars24h": 1482,
+            "total": 363472,
+            "change": "上份总榜 #3、累计 362186 → 定时归档 #2、累计 363472、日增 1482",
+            "reason": "入选，日增重排第 1"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/KeygraphHQ/shannon",
+            "stars24h": 178,
+            "total": 55922,
+            "change": "上份可见总榜未列 → 定时归档 #3、累计 55922、日增 178",
+            "reason": "合格，日增重排第 8，低于前三。"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/opendatalab/MinerU",
+            "stars24h": 971,
+            "total": 90450,
+            "change": "上份总榜 #10、累计 89557 → 定时归档 #4、累计 90450、日增 971",
+            "reason": "合格，日增重排第 4，低于前三。"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/soxoj/maigret",
+            "stars24h": 134,
+            "total": 42826,
+            "change": "上份可见总榜未列 → 定时归档 #5、累计 42826、日增 134",
+            "reason": "主功能为用户名查询，附带可选摘要，不计作 AI 核心项目。"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/firecrawl/firecrawl",
+            "stars24h": 1192,
+            "total": 227233,
+            "change": "上份总榜 #11、累计 226200 → 定时归档 #6、累计 227233、日增 1192",
+            "reason": "入选，日增重排第 3"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/shinyobjectz/raea",
+            "stars24h": 430,
+            "total": 9368,
+            "change": "上份可见总榜未列 → 定时归档 #7、累计 9368、日增 430",
+            "reason": "合格，日增重排第 5，低于前三。"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/hatchet-dev/hatchet",
+            "stars24h": 22,
+            "total": 8701,
+            "change": "上份可见总榜未列 → 定时归档 #8、累计 8701、日增 22",
+            "reason": "合格，日增重排第 9，低于前三。"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/bytedance/deer-flow",
+            "stars24h": 403,
+            "total": 88194,
+            "change": "上份可见总榜未列 → 定时归档 #9、累计 88194、日增 403",
+            "reason": "合格，日增重排第 6，低于前三。"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+            "stars24h": 1777,
+            "total": 7573,
+            "change": "上份总榜 #13、累计 5643 → 定时归档 #10、累计 7573、日增 1777",
+            "reason": "显卡固件工具，非 AI。"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/OpenBMB/MiniCPM-o",
+            "stars24h": 208,
+            "total": 27984,
+            "change": "上份可见总榜未列 → 定时归档 #11、累计 27984、日增 208",
+            "reason": "合格，日增重排第 7，低于前三。"
+          }
+        ],
+        "readmes": [
+          "https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581",
+          "https://github.com/0x0funky/agent-sprite-forge/tree/e751e86cf5dfb49845c9dc6c21ac4e26e4e11c95",
+          "https://github.com/firecrawl/firecrawl/tree/ec940138f15c4e46c958b498e635e1c55eb7bf74"
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "SK 集团明确新年 AI 路线，从存储芯片和供电延伸至模型服务",
+          "description": "北京时间 1 月 1 日 **08:13**，韩国纽西斯通讯社报道了 SK 集团会长崔泰源当天发给员工的新年邮件。去年 11 月，他在首席执行官研讨会上提出“AI 飞轮”，设想一个部门获得的资源能帮助另一个部门开拓市场。这封邮件进一步写清了业务扩展的次序。集团希望借助**存储半导体**技术和已有合作伙伴扩大 AI 基础设施业务，同步增强**电气化能力**，再向模型、服务以及按词元使用形成的经济活动延伸。背后的联系在于，同一项面向企业的推理服务，既要采购存储和计算设备，也要安排供电，最后还得有愿意为实际调用付钱的客户。邮件把**增长、挑战、信任和变化**列为四个关键词，要求重新审视企业内部如何运转。对管理团队来说，实际问题是能否让硬件供应、能源投入和服务端的需求预测互相校验，避免各部门只看自己的订单。现有材料属于**集团年度经营方向**，没有附带新模型规格、投产日期、供电合同规模或词元定价表。还不能据此推断集团已决定自行训练某一款模型，也无法估算各项业务会在当年贡献多少收入。",
+          "highlight": "同一集团内卖出的芯片和买入的设备可能记在两套业务账上，判断新路线有没有带来增量，应优先看**外部客户付费**和持续调用情况。",
+          "link": "https://files.newsis.com/view/NISX20270101_0003932144",
+          "evidence": "https://www.news1.kr/industry/general-industry/6405187"
+        },
+        {
+          "title": "OpenAI 一次合入 55 篇数学研究手稿，四组成果的验证进度各不相同",
+          "description": "北京时间 1 月 1 日 **06:34**，OpenAI 把跨年更新合入公开数学仓库。新增材料来自一个未具名的内部模型，按研究方向分为 **39 篇数论、6 篇广义相对论**，以及流体力学和牛顿多体引力各 5 篇。理解这 **55 篇手稿**，先要看仓库如何组织论证。研究者把相关工作编为同一个系列，主结论、支撑步骤和推论可能各自成篇。例如第 388 组讨论没有外力时三维流体方程的解如何演化，前三篇准备所需的数学结果，第四篇调用这些结果，尝试构造某些量在有限时间内发散的情形，第五篇继续讨论不同黏性条件下的构造。拆开来看，多份文档可能共享同一个关键前提。仓库同时提供**预印本、源文件和形式化目录**，读者可以从总览定位具体论文，再检查相应结论有没有可核验的 Lean 材料。项目维护者把这些产出定位为**原始研究资料**，提醒未经形式化的论证可能存在错误。因此一次合并可以确认的是材料已经公开，尚不能按文件数量统计解决了多少数学难题，更不能替代同行验证。",
+          "highlight": "阅读成组手稿时，先找被其他篇目反复引用的**共同前提**，再对照它的证明状态和适用范围，通常比从第一篇开始逐页顺读更快发现问题。",
+          "link": "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+          "evidence": "https://i.ifeng.com/c/8zKGTY2REEb"
+        },
+        {
+          "title": "Grok 5 开放有限测试，综合指数从 34 分升至 60 分",
+          "description": "北京时间 1 月 1 日 **04:43**，SpaceX Super Intelligence 在官方账号公布 Grok 5 评测结果，官网同步提供测试申请入口。此次开放的是**测试版**，重点放在编程、工程和知识工作。按开发方列出的 Artificial Analysis 智能指数 5.1.1 版，Grok 5 在最高推理设置下拿到 **60 分**，前代 Grok 4.7 在表中为 34 分。相同表格里，Claude Opus 5.6 和 GPT-6.3 Astra 分别为 65 分和 61 分。细分任务能看出差异，在 **CodeBench 4.1** 上，新旧两代的成绩分别是 67.5% 和 48.6%，而在终端任务上，Grok 5 的分数仍低于表中部分对手。团队还披露，Grok Bot 早期试用中的**首次回应速度**提升约 60%，一轮交互的提速约为 25% 至 40%。前者只描述发出消息后多久看见第一段回复，后者包含了更多过程，两者都不能直接换算成完成整个代码项目的耗时。官网把改进部分归因于针对助手工作环境的训练。这些数据来自开发方发布表格和早期观察，测试资格、推理设置和任务类型都会影响复现。",
+          "highlight": "把首次回复和最终交付拆开计时，再用同一仓库的测试结果判断任务是否真正完成，**一次通过所需的总时间**往往比开头几秒更影响体验。",
+          "link": "https://spacexsi.com/news/grok-5",
+          "evidence": "https://www.ithome.com/1/050/682.htm"
+        },
+        {
+          "title": "River AI 放出 2.66 万亿参数模型权重，每个词元激活 528 亿参数",
+          "description": "北京时间 12 月 31 日 **20:30**，River AI 在 Hugging Face 提交 River-1-Base 首批权重。按团队公开的技术说明，这是一款供进一步训练和评测的**基础模型**，原生上下文长度为 100 万词元。总参数量约 **2.66 万亿**，每次处理一个词元实际激活约 **528 亿**。这两个数之间相差约 50 倍，关键在于混合专家架构。每层设置 1536 个细粒度专家，路由器为当前词元挑选其中 16 个参与计算，模型可以在扩大总容量的同时控制每一步的计算量。代价是处理单个专家的矩阵运算变小，分布在不同设备上的专家还得交换数据。团队称其用 Rust 和 CUDA 构建训练系统，在 **2304 块 GB300** 上获得 57% 的模型浮点运算利用率。这个数字描述训练资源的使用情况，不能拿来预测单个用户的推理速度。即便每一步只动用部分参数，其余权重仍需要存放和调度。对想试用的团队来说，先确认硬件容量、推理框架支持和模型许可，再决定是否下载全部分片，会比只看激活规模更可靠。",
+          "highlight": "对部署方最有用的对照是固定上下文和并发量，分别测出**完整权重的驻留成本**与每秒生成量，稀疏计算节省的开销未必能抵消跨设备通信。",
+          "link": "https://river.ai/river-1-base",
+          "evidence": "https://neuralbrew.ai/en/articles/2027/01/river-ai-river-1-base-open-weights-2-66-trillion-gpu-cost-license/"
+        },
+        {
+          "title": "Codex 桌面端确认分析开关失效，未提交的代码差异也可能被发送",
+          "description": "北京时间 12 月 31 日 **16:33**，一名开发者在 OpenAI 的公开问题库提交第 **71902 号报告**，记录了关闭本地分析和账户模型改进选项后，桌面应用仍向分析服务发送代码差异的现象。测试者在隔离环境里使用合成文件，让助手只改一个状态项。任务结束时，发送内容还包括任务开始前就存在的修改，以及没有纳入版本跟踪的新文件。报告显示，模型请求本身已经识别到本地分析处于关闭状态，另一条负责收集 **Git 差异**的路径却仍然发出请求，并收到服务器成功响应。北京时间 1 月 1 日 **02:33**，OpenAI 负责人确认存在缺陷，表示相关功能已经停用。公司称差异数据经过单独的处理路径，遗漏了必要检查，并称服务端仍执行用户的训练偏好。这里需要分别判断**传输、存储和训练用途**。测试能证明部分内容离开了本机，不能据此断定被用于训练，也无法推算所有用户受到影响的范围。这次公开报告的新证据是实际传输记录，此前对后台读取文件的观察本身还不能得出同样的结论。",
+          "highlight": "企业验收隐私设置时，应分别核对功能请求和使用统计是否遵守选择，尤其要检查**与当前任务无关的内容**会不会进入另一条数据处理流程。",
+          "link": "https://github.com/openai/codex/issues/71902",
+          "evidence": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "0security 位列日榜第二，用五道题离线复查本地模型的回答",
+          "description": "准备给桌面应用换一个本地模型，最怕的是新模型写作更流畅，却连原来能答对的筛选题也做错了。Product Hunt 美西 12 月 31 日日榜**第 2 名** 0security 提供了一个低成本的检查办法。北京时间 12 月 31 日 **20:39**，团队把一份本地模型对照示例放进公开代码库。它适合需要验证提示词和模型改动的开发者，核心功能按 Apache-2.0 许可开放。使用时先取包含示例的源码，进入 **AI Evals** 的本地模型对照示例，读一遍五个问题和预期答案。题目覆盖算术、筛选、排序、代码执行结果和信息不足时按要求拒答。先让评测程序读取附带的离线回答，不必先下载两个模型，就能看到两组样例分别通过 **4 题和 3 题**。再用 LM Studio 换成自己能在本机运行的两个模型，保持题目不变，逐题对照原始输出。与肉眼浏览两段聊天记录相比，这个过程可以反复执行，失败原因也容易定位。评分只去掉首尾空白，再做**精确匹配**，多写一句解释也可能失分。示例成绩只用于验证评测流程，无法推断通用能力。",
+          "highlight": "先给自己的业务补几道**必须保持正确的老题**，把答案真的变错和格式不合要求分别统计，才知道该改提示词、调整解析程序还是换模型。",
+          "link": "https://0.security/",
+          "evidence": "https://www.producthunt.com/leaderboard/daily/2026/12/31"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "mattpocock/skills 日增 1482 星，把项目术语留给下一次会话",
+          "description": "北京时间 1 月 1 日 **03:58** 的 GitHub 日榜归档中，这个以 **Shell** 为主的技能仓库累计 **363472 星**，24 小时新增 **1482 星**，按日增排在本期 AI 项目首位。它采用 MIT 许可，适合多人维护同一个代码库的团队。以 **/grill-with-docs** 为例，助手先追问一个业务名词到底指什么，再把约定整理成项目共用的术语，难解释的取舍可以留下架构决策记录。装好 Claude Code 或 Codex 对应的技能后，还要为每个项目确定文档位置、工单系统和分类标签。",
+          "highlight": "把整理好的术语表交给一个没有聊天历史的新会话，让它解释两条容易混淆的需求，能否**独立复述边界条件**比文档篇幅更有参考价值。",
+          "link": "https://github.com/mattpocock/skills",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "title": "Agent Sprite Forge 升到总榜第一，按日增 1251 星排第二",
+          "description": "北京时间 1 月 1 日 **03:58**，Agent Sprite Forge 在可见日榜从第二升到第一，累计 **15832 星**，24 小时新增 **1251 星**。这套以 **Python** 为主的技能面向独立游戏作者，能让编程助手把角色设定变成连续动作帧。团队建议先从一小块场景画出几种风格，确定比例与色彩，再扩展到角色和地图。使用者需要兼容的助手、相应生成能力和图像处理依赖。仓库采用 **MIT** 许可，作者另外展示的游戏代码和美术并未包含在授权中。",
+          "highlight": "先把同一角色的站立、跑动和转身放进实际游戏循环，逐帧检查**脚底落点和比例**，比只看一帧精美的立绘更容易估出后续修图的工作量。",
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        },
+        {
+          "title": "Firecrawl 从总榜第十一升到第六，日增 1192 星",
+          "description": "北京时间 1 月 1 日 **03:58** 的归档显示，Firecrawl 累计 **227233 星**，24 小时新增 **1192 星**，高于上份归档的 504 星。这套以 **TypeScript** 为主的工具能把网页整理成智能体可以继续处理的文本。维护技术文档库时，可以先用本机程序把一篇公开页面转为 **Markdown**，检查标题、列表和代码块，再决定是否批量处理同类页面。基础本地读取无需云端密钥，搜索等托管能力另有条件。服务主体采用 AGPL-3.0，部分开发包采用 MIT，团队需按具体目录核对。",
+          "highlight": "先保留原网址和读取时间，再给内容做版本对照，后面模型引用了过期文档时，就能区分是**采集版本太旧**还是检索选错了片段。",
+          "link": "https://github.com/firecrawl/firecrawl",
+          "evidence": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md"
+        }
+      ]
+    }
+  }
+}
