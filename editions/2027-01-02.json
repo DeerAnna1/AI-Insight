@@ -1,0 +1,722 @@
+{
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "generatedAt": "2027-01-02 08:16",
+  "selection": {
+    "cutoff": "2027-01-02 08:16",
+    "news": {
+      "candidates": [
+        {
+          "link": "https://news.sktelecom.com/234324",
+          "eventAt": "2027-01-01 08:22",
+          "eventSource": "https://www.newswhoplus.com/news/articleView.html?idxno=78624",
+          "reports": [
+            "https://news.einfomax.co.kr/news/articleView.html?idxno=4452183",
+            "https://www.hansbiz.co.kr/news/articleView.html?idxno=900459",
+            "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726839",
+            "https://www.mt.co.kr/tech/2027/01/01/2027010109340134060",
+            "https://www.itdaily.kr/news/articleView.html?idxno=244083",
+            "https://www.newsis.com/view/NISX20270101_0003932209",
+            "https://biz.chosun.com/en/en-it/2027/01/01/UGU7NUQ6DBCMXJDLPICE7VSIOE/",
+            "https://www.mk.co.kr/news/it/12247707"
+          ]
+        },
+        {
+          "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78625",
+          "eventAt": "2027-01-01 08:26",
+          "eventSource": "https://www.newswhoplus.com/news/articleView.html?idxno=78625",
+          "reports": [
+            "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726843",
+            "https://www.mt.co.kr/tech/2027/01/01/2027010109393782658",
+            "https://news.einfomax.co.kr/news/articleView.html?idxno=4452187",
+            "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000004653",
+            "https://www.finomy.com/news/articleView.html?idxno=271632",
+            "https://www.techm.kr/news/articleView.html?idxno=158843",
+            "https://www.etnews.com/20270101000076"
+          ]
+        },
+        {
+          "link": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=1",
+          "eventAt": "2027-01-01 08:48",
+          "eventSource": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452184",
+          "reports": [
+            "https://m5.inews24.com/v/9994336",
+            "https://www.vlsi.kr/en/korea-semiconductor-exports-december-2026-flash-en/",
+            "https://www.newsis.com/view/NISX20270101_0003932231",
+            "https://www.cls.cn/detail/2579210",
+            "https://www.famtimes.co.kr/news/articleView.html?idxno=708149"
+          ]
+        },
+        {
+          "link": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+          "eventAt": "2027-01-01 19:10",
+          "eventSource": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+          "reports": [
+            "https://fortune.com/article/hochul-raise-act-ai-safety-72-hours-openai-google-spacex/",
+            "https://www.cbsnews.com/newyork/news/new-york-new-laws-2027/"
+          ]
+        }
+      ]
+    },
+    "tools": {
+      "board": "https://www.producthunt.com/",
+      "candidates": [
+        {
+          "link": "https://skope.fyi/",
+          "rank": 1,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/skope-4"
+        },
+        {
+          "link": "https://metalcomputers.com/",
+          "rank": 3,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/metal-3"
+        },
+        {
+          "link": "https://grumbo.vercel.app/",
+          "rank": 4,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/grumbo"
+        },
+        {
+          "link": "https://trykelvin.app/",
+          "rank": 6,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/kelvin-2"
+        },
+        {
+          "link": "https://spotyum.vercel.app/",
+          "rank": 8,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/spotyum"
+        },
+        {
+          "link": "https://hum.does.rest/",
+          "rank": 10,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/hum-9"
+        },
+        {
+          "link": "https://teamup.builditomi.com/",
+          "rank": 11,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/omi-teamup"
+        },
+        {
+          "link": "https://autumnbot.site/",
+          "rank": 13,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/autumn-5"
+        },
+        {
+          "link": "https://dotell.eu/",
+          "rank": 14,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/dotell"
+        },
+        {
+          "link": "https://vmbridge.ordinity.com/",
+          "rank": 15,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/vm-bridge"
+        },
+        {
+          "link": "https://www.lucebox.com/",
+          "rank": 16,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/lucebox"
+        },
+        {
+          "link": "https://shin4.github.io/starvessel/en/",
+          "rank": 17,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/starvessel"
+        },
+        {
+          "link": "https://www.audialmusic.ai/",
+          "rank": 19,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/audialmusic-ai"
+        },
+        {
+          "link": "https://rajparekhinc.com/mindmirror/",
+          "rank": 22,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/mindmirror-4"
+        },
+        {
+          "link": "https://appsbymo.app/convoza",
+          "rank": 23,
+          "eventAt": "2027-01-01 16:01",
+          "eventSource": "https://www.producthunt.com/products/convoza-2"
+        }
+      ]
+    },
+    "github": {
+      "board": "https://github.com/trending",
+      "candidates": [
+        {
+          "link": "https://github.com/mattpocock/skills",
+          "stars24h": 1051,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/firecrawl/firecrawl",
+          "stars24h": 909,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/KeygraphHQ/shannon",
+          "stars24h": 444,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/OpenBMB/MiniCPM-o",
+          "stars24h": 362,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/hatchet-dev/hatchet",
+          "stars24h": 309,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/unslothai/unsloth",
+          "stars24h": 200,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/huggingface/speech-to-speech",
+          "stars24h": 195,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/NVIDIA/SkillEvaluator",
+          "stars24h": 177,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/t8y2/motty",
+          "stars24h": 124,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        },
+        {
+          "link": "https://github.com/AlexsJones/llmfit",
+          "stars24h": 45,
+          "eventAt": "2027-01-02 04:03",
+          "eventSource": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md"
+        }
+      ]
+    },
+    "notes": {
+      "news": {
+        "source": "公司公告、政府公报、开发者提交与模型卡、Reuters、Fortune、CBS、韩联社、Newsis、财联社、IT之家等。中英文检索并用韩文反查，另查 Hacker News、Hugging Face、Product Hunt、GitHub Trending 及科技媒体，社区热度未折算媒体数。",
+        "time": "北京时间 1 月 2 日早间至本期 cutoff。韩国减一小时，美东冬令加十三小时。eventAt 为最早查实的相关披露，非邮件发送或法条开始时刻。",
+        "checked": 17,
+        "eligible": 4,
+        "selected": 4,
+        "method": "逐篇核时间与署名，按可确认独立报道域名计，剔除事件源、通稿镜像和同集团转载。两个运营主体的负责人、公告及业务范围不同。仅代表可核样本，缺 1 条。",
+        "times": {
+          "skt": "韩国时间 09:22 披露。计入报道依次为 09:45、09:45、09:47、09:48、09:59、10:45、11:33、14:42。另有近通稿版本未计。",
+          "skb": "韩国时间 09:26 披露。其余 09:48、09:49、10:03、11:03、11:54、12:20、13:04。",
+          "chip": "只取企业级 SSD 与计算机分项。韩时 09:04 芯片快讯不计，09:48 已有分项，详报标 11:00。报道换算北京时间 08:50、09:31、10:37、14:59、16:03。",
+          "ny": "1 月 1 日美东 06:10 路透社报道州长说明，17:37 Fortune、17:43 CBS 首发。IT 之家转述路透不计。"
+        },
+        "extra": [
+          "https://www.streetinsider.com/Reuters/New%2BYork%E2%80%99s%2BAI%2Bsafety%2Blaw%2Btakes%2Beffect%2C%2Brequiring%2Bdevelopers%2Bto%2Breport%2Bcritical%2Bincidents%2Bwithin%2B72%2Bhours/27531927.html",
+          "https://www.nysenate.gov/legislation/laws/GBS/1420",
+          "https://www.nysenate.gov/legislation/laws/GBS/1421",
+          "https://stock.mk.co.kr/news/view/1226566"
+        ],
+        "excluded": [
+          [
+            "SK 集团整体战略",
+            "https://files.newsis.com/view/NISX20270101_0003932144",
+            "北京时间 08:13 已报道，成稿时已在窗口外。与两家业务公司不同，留元旦期核实。"
+          ],
+          [
+            "联通元景接入 WorkBuddy",
+            "https://www.ithome.com/1/050/822.htm",
+            "第二篇明确注明综合自 IT 之家，凤凰等转载不另计，未取得独立佐证。",
+            "https://www.itsdw.cn/news/67305.html"
+          ],
+          [
+            "Plaud",
+            "https://security.plaud.ai/notice",
+            "12 月 31 日通知已有修复及设备安全表述，1 日答询无可确认的新处置。",
+            "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore/"
+          ],
+          [
+            "OpenAI 数学手稿",
+            "https://github.com/openai/math/commit/a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+            "06:34 已合并，窗口外。"
+          ],
+          [
+            "Codex 遥测",
+            "https://github.com/openai/codex/issues/71902",
+            "首次报告与回应均超时。"
+          ],
+          [
+            "Grok 5 测试",
+            "https://www.ithome.com/1/050/682.htm",
+            "08:01 已有中文报道，发布更早。"
+          ],
+          [
+            "River-1-Base",
+            "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+            "模型仓库早于窗口。"
+          ],
+          [
+            "Excel Copilot 访谈",
+            "https://www.ithome.com/1/050/681.htm",
+            "元旦 07:57 已有报道。"
+          ],
+          [
+            "Claude Haiku",
+            "https://www.reuters.com/business/anthropic-launches-third-claude-55-model-expanding-ai-lineup-before-planned-ipo-2026-10-07/",
+            "旧公告，列表日期非发布。"
+          ],
+          [
+            "Xiaomi Robotics 2",
+            "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "无窗口内新版本时间及独立报道组合。"
+          ],
+          [
+            "Claude 翻译",
+            "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+            "去年 12 月 17 日已发。"
+          ],
+          [
+            "Graphify",
+            "https://graphify.com/blog/150000-users",
+            "官网已有相同核心能力。"
+          ],
+          [
+            "Grok 更新说法",
+            "https://m.ithome.com/html/1050731.htm",
+            "无可复核的具体版本变化，并入测试发布线索。"
+          ]
+        ]
+      },
+      "tools": {
+        "source": "https://www.producthunt.com/",
+        "dated": "https://www.producthunt.com/leaderboard/daily/2027/1/1",
+        "rule": "https://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date",
+        "time": "美西 1 月 1 日 PST，观察于北京时间 2027-01-02 08:15",
+        "checked": 23,
+        "eligible": 15,
+        "selected": 4,
+        "method": "首页 Today 可见 23 位，逐位查产品页与可访问的官网，日期榜另核前 17 位。eventAt 按平台规定的 00:01 PST 记本期产品发布，仅指该次平台发布。AI 编程配套工具计入。Spotyum 官网正文未能读取，仅以平台发布说明判定功能。未以积分、评论相对时间或全球首发推算。",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "Skope",
+            "link": "https://skope.fyi/",
+            "eventSource": "https://www.producthunt.com/products/skope-4",
+            "reason": "入选。"
+          },
+          {
+            "rank": 2,
+            "name": "Claude Live Translation",
+            "link": "https://claude.com/product/claude-duet",
+            "eventSource": "https://www.producthunt.com/products/claude",
+            "source": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+            "reason": "官方更新日志已于 12 月 17 日发布同款面对面翻译，未证实新功能。"
+          },
+          {
+            "rank": 3,
+            "name": "Metal",
+            "link": "https://metalcomputers.com/",
+            "eventSource": "https://www.producthunt.com/products/metal-3",
+            "reason": "入选。"
+          },
+          {
+            "rank": 4,
+            "name": "Grumbo",
+            "link": "https://grumbo.vercel.app/",
+            "eventSource": "https://www.producthunt.com/products/grumbo",
+            "reason": "入选。"
+          },
+          {
+            "rank": 5,
+            "name": "Graphify",
+            "link": "https://graphify.com/",
+            "eventSource": "https://www.producthunt.com/products/graphify-4",
+            "source": "https://graphify.com/blog/150000-users",
+            "reason": "团队共享知识图谱已有 12 月官方博文，未核到区别于原功能的新版。"
+          },
+          {
+            "rank": 6,
+            "name": "Kelvin",
+            "link": "https://trykelvin.app/",
+            "eventSource": "https://www.producthunt.com/products/kelvin-2",
+            "source": "https://github.com/hridaya423/kelvin/commit/058084855b3fae14197c7da4e81217f3e8e96f08",
+            "reason": "入选。"
+          },
+          {
+            "rank": 7,
+            "name": "ZipTwig",
+            "link": "https://ziptwig.github.io/",
+            "eventSource": "https://www.producthunt.com/products/ziptwig",
+            "reason": "常规短链托管。"
+          },
+          {
+            "rank": 8,
+            "name": "Spotyum",
+            "link": "https://spotyum.vercel.app/",
+            "eventSource": "https://www.producthunt.com/products/spotyum",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 9,
+            "name": "DevRevenue",
+            "link": "https://devrevenue.net/",
+            "eventSource": "https://www.producthunt.com/products/devrevenue",
+            "reason": "浏览器扩展收款服务。"
+          },
+          {
+            "rank": 10,
+            "name": "Hum",
+            "link": "https://hum.does.rest/",
+            "eventSource": "https://www.producthunt.com/products/hum-9",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 11,
+            "name": "Omi TeamUp",
+            "link": "https://teamup.builditomi.com/",
+            "eventSource": "https://www.producthunt.com/products/omi-teamup",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 12,
+            "name": "Sturdy",
+            "link": "https://www.producthunt.com/products/sturdy-2",
+            "eventSource": "https://www.producthunt.com/products/sturdy-2",
+            "reason": "通用工作流可靠性组件，未见独立 AI 发布。"
+          },
+          {
+            "rank": 13,
+            "name": "Autumn",
+            "link": "https://autumnbot.site/",
+            "eventSource": "https://www.producthunt.com/products/autumn-5",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 14,
+            "name": "DoTell",
+            "link": "https://dotell.eu/",
+            "eventSource": "https://www.producthunt.com/products/dotell",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 15,
+            "name": "VM Bridge",
+            "link": "https://vmbridge.ordinity.com/",
+            "eventSource": "https://www.producthunt.com/products/vm-bridge",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 16,
+            "name": "Lucebox",
+            "link": "https://www.lucebox.com/",
+            "eventSource": "https://www.producthunt.com/products/lucebox",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 17,
+            "name": "StarVessel",
+            "link": "https://shin4.github.io/starvessel/en/",
+            "eventSource": "https://www.producthunt.com/products/starvessel",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 18,
+            "name": "meadow",
+            "link": "https://meadow.page/",
+            "eventSource": "https://www.producthunt.com/products/meadow-4",
+            "reason": "主要发布可分享的网页程序运行环境，AI 为辅助创作入口。"
+          },
+          {
+            "rank": 19,
+            "name": "Audial Audio to MIDI",
+            "link": "https://www.audialmusic.ai/",
+            "eventSource": "https://www.producthunt.com/products/audialmusic-ai",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 20,
+            "name": "Blober.io",
+            "link": "https://blober.io/",
+            "eventSource": "https://www.producthunt.com/products/blober-io",
+            "reason": "跨云文件搬运。"
+          },
+          {
+            "rank": 21,
+            "name": "Xiaomi-Robotics-2",
+            "link": "https://www.mi.com/",
+            "eventSource": "https://www.producthunt.com/products/xiaomi",
+            "source": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "reason": "已有 12 月评测基线，未能从本次平台记录核实模型首次开放或更新的时刻。"
+          },
+          {
+            "rank": 22,
+            "name": "mindmirror",
+            "link": "https://rajparekhinc.com/mindmirror/",
+            "eventSource": "https://www.producthunt.com/products/mindmirror-4",
+            "reason": "合格，原名次低于第 6 名。"
+          },
+          {
+            "rank": 23,
+            "name": "Convoza",
+            "link": "https://appsbymo.app/convoza",
+            "eventSource": "https://www.producthunt.com/products/convoza-2",
+            "reason": "合格，原名次低于第 6 名。"
+          }
+        ]
+      },
+      "github": {
+        "source": "https://github.com/trending",
+        "time": "北京时间 2027-01-02 08:15 读取 GitHub Trending Today。",
+        "checked": 15,
+        "eligible": 10,
+        "selected": 3,
+        "method": "查可见总榜、README 和提交记录。事件是归档时间所证实的新一轮日增长或上榜变化，不代表首发。按本栏 board 单一快照 Stars Today 排名，不以两次累计相减代替日增。",
+        "reference": "https://github.com/jastfan/github-trending/blob/main/archives/2027-01/2027-01-01.md",
+        "previous": "https://github.com/jastfan/github-trending/blob/main/archives/2026-12/2026-12-31.md",
+        "rows": [
+          {
+            "rank": 1,
+            "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+            "stars24h": 1564,
+            "total": 9549,
+            "change": "上份总榜 #10、累计 7573 → 定时归档 #1、累计 9242、日增 1568",
+            "reason": "显卡固件工具，非 AI。"
+          },
+          {
+            "rank": 2,
+            "link": "https://github.com/mattpocock/skills",
+            "stars24h": 1051,
+            "total": 364804,
+            "change": "上份总榜 #2、累计 363472 → 定时归档 #2、累计 364549、日增 1052",
+            "reason": "入选，日增重排第 1"
+          },
+          {
+            "rank": 3,
+            "link": "https://github.com/firecrawl/firecrawl",
+            "stars24h": 909,
+            "total": 228324,
+            "change": "上份总榜 #6、累计 227233 → 定时归档 #3、累计 228162、日增 912",
+            "reason": "入选，日增重排第 2"
+          },
+          {
+            "rank": 4,
+            "link": "https://github.com/t8y2/motty",
+            "stars24h": 124,
+            "total": 6900,
+            "change": "上份可见总榜未列 → 定时归档 #4、累计 6833、日增 160",
+            "reason": "合格，日增重排第 9，低于前三。"
+          },
+          {
+            "rank": 5,
+            "link": "https://github.com/AlexsJones/llmfit",
+            "stars24h": 45,
+            "total": 42467,
+            "change": "上份可见总榜未列 → 定时归档 #5、累计 42398、日增 37",
+            "reason": "合格，日增重排第 10，低于前三。"
+          },
+          {
+            "rank": 6,
+            "link": "https://github.com/OpenBMB/MiniCPM-o",
+            "stars24h": 362,
+            "total": 28367,
+            "change": "上份总榜 #11、累计 27984 → 定时归档 #6、累计 28305、日增 365",
+            "reason": "合格，日增重排第 4，低于前三。"
+          },
+          {
+            "rank": 7,
+            "link": "https://github.com/KeygraphHQ/shannon",
+            "stars24h": 444,
+            "total": 56458,
+            "change": "上份总榜 #3、累计 55922 → 定时归档 #7、累计 56362、日增 450",
+            "reason": "入选，日增重排第 3"
+          },
+          {
+            "rank": 8,
+            "link": "https://github.com/soxoj/maigret",
+            "stars24h": 684,
+            "total": 43748,
+            "change": "上份总榜 #5、累计 42826 → 定时归档 #8、累计 43593、日增 683",
+            "reason": "主功能为用户名查询，附带可选摘要，不计作 AI 核心项目。"
+          },
+          {
+            "rank": 9,
+            "link": "https://github.com/google/osv-scanner",
+            "stars24h": 144,
+            "total": 12626,
+            "change": "上份可见总榜未列 → 定时归档 #9、累计 12554、日增 160",
+            "reason": "常规依赖扫描。"
+          },
+          {
+            "rank": 10,
+            "link": "https://github.com/LadybirdBrowser/ladybird",
+            "stars24h": 161,
+            "total": 73608,
+            "change": "上份可见总榜未列 → 定时归档 #10、累计 73545、日增 168",
+            "reason": "通用浏览器。"
+          },
+          {
+            "rank": 11,
+            "link": "https://github.com/unslothai/unsloth",
+            "stars24h": 200,
+            "total": 86591,
+            "change": "上份可见总榜未列 → 定时归档 #11、累计 86514、日增 244",
+            "reason": "合格，日增重排第 6，低于前三。"
+          },
+          {
+            "rank": 12,
+            "link": "https://github.com/huggingface/speech-to-speech",
+            "stars24h": 195,
+            "total": 14748,
+            "change": "上份可见总榜未列 → 定时归档 #12、累计 14653、日增 225",
+            "reason": "合格，日增重排第 7，低于前三。"
+          },
+          {
+            "rank": 13,
+            "link": "https://github.com/hatchet-dev/hatchet",
+            "stars24h": 309,
+            "total": 9130,
+            "change": "上份总榜 #8、累计 8701 → 定时归档 #13、累计 9068、日增 313",
+            "reason": "合格，日增重排第 5，低于前三。"
+          },
+          {
+            "rank": 14,
+            "link": "https://github.com/NVIDIA/SkillEvaluator",
+            "stars24h": 177,
+            "total": 5857,
+            "change": "上份可见总榜未列 → 定时归档 #14、累计 5712、日增 153",
+            "reason": "合格，日增重排第 8，低于前三。"
+          },
+          {
+            "rank": 15,
+            "link": "https://github.com/DavidHDev/react-bits",
+            "stars24h": 397,
+            "total": 56678,
+            "change": "上份可见总榜未列 → 定时归档 #15、累计 56498、日增 374",
+            "reason": "以 React 动画组件为主，智能体辅助并非核心。"
+          }
+        ]
+      }
+    }
+  },
+  "modules": {
+    "news": {
+      "title": "AI 热点新闻",
+      "icon": "news",
+      "color": "#ef4444",
+      "items": [
+        {
+          "title": "SK 电讯公布三项年度任务，AI 从内部提效走向通信网络和企业服务",
+          "description": "北京时间 1 月 1 日 **08:22**，韩国媒体披露 SK 电讯首席执行官在新年致辞中列出的三项任务。公司新闻室公开的原文给出了区别于上一年的衡量办法。按管理层回顾，2026 年主要在恢复客户信任、改善经营基础，同时确定 AI 业务方向，为数据中心做准备。到了 2027 年，第一项任务是把 **AI 改造**从员工的工作方式推向产品、服务、营销和网络，判断标准是客户能否感受到变化。第二项是把通信能力和已有技术结合，争取**企业 AI 服务**订单，同时扩大 **AI 数据中心**业务。前者直接面对购买服务的企业，后者提供支撑服务运行的基础设施，二者的需求和建设节奏未必一致。第三项是把**客户与社会信任**作为单独目标，强调团队要遵循基本原则。对企业采购方而言，这份文件可以用来区分两类问题，运营商能否改善原有网络服务，以及它能否为新应用提供长期支持。致辞没有公布新增机柜数量、合同金额、网络故障率目标或具体产品交付日，现阶段能确认的是经营任务的变化，兑现程度仍要等后续运营数据。",
+          "highlight": "一家运营商同时经营网络和算力，最有说服力的证据是**端到端服务质量**，把接入失败率、响应延迟和故障恢复时间放在一起看，才能判断整合价值。",
+          "link": "https://news.sktelecom.com/234324",
+          "evidence": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452183"
+        },
+        {
+          "title": "SK Broadband 成立 30 周年，把员工使用 AI 的经验转向固网和媒体服务",
+          "description": "北京时间 1 月 1 日 **08:26**，韩国媒体披露 SK Broadband 社长的新年致辞。公司将在成立 **30 周年**之际调整业务重点，把上一年员工在工作中使用 AI 的经验，转成能交给客户的差异化服务，并寻找新的收入来源。这家宽带和媒体运营商给出的对照基准有两层。管理层称，2026 年全员参与 AI 应用，生产率有所改善，但没有公布每人节省多少工时。同一时期，公司还称重大事故、大规模服务中断和安全事故三项记录均为零。新方案要同时接受**效率和服务稳定性**的检验。韩国《电子新闻》补充了组织背景，去年 12 月的调整设立了统筹全公司 **AI 转型**的部门，同时数据中心和海底电缆业务向 SK Horizon 分拆。随着基础设施业务边界变化，留下的**固定通信和媒体业务**需要找出用户愿意持续使用的功能。对宽带客户来说，报障能否更快解决、同一问题是否需要反复说明，都是能观察到的结果。这些只是评估建议，公司尚未给出新产品名单、资费、上线计划或新增收入目标。",
+          "highlight": "内部工具能省工时，面向家庭的产品还得证明用户愿意继续使用，最好把**重复报障率**和续订率与原有服务对照，免得提速掩盖了返工。",
+          "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78625",
+          "evidence": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726843"
+        },
+        {
+          "title": "韩国 12 月计算机出口首破 100 亿美元，AI 服务器用固态硬盘拉动增长",
+          "description": "北京时间 1 月 1 日 **08:48**，韩联社旗下 Infomax 披露了芯片快讯之外的计算机出口明细。韩国产业部门的详报标注发布时点为北京时间 10:00。2026 年 12 月，韩国计算机类出口达到 **106.7 亿美元**，同比增长 **421.9%**，首次单月超过百亿美元。报告把主要动力指向 AI 服务器使用的**企业级固态硬盘**。这个分类包含存储设备，不能把出口额直接解释成整机销量。另一边，半导体出口从上年同期 207.7 亿美元增至 **744.5 亿美元**，同比增长 258.5%，约占当月全部出口的 52.7%。报告同时提到 AI 基础设施持续投入以及年末出货集中，单月高点包含交付节奏的影响。对照消费电子，显示器件和无线通信设备出口分别下降 **5.2% 和 13.3%**。产业部门认为，存储器价格上涨推高产品价格，部分需求受到抑制。对跟踪 AI 硬件供应链的人来说，这组分项揭示了同一轮需求在不同环节的表现。数据中心扩大存储采购，消费终端却要消化零件成本。报告列的是金额，价格、产品结构和数量都能改变结果，尚不足以推算新增服务器台数。",
+          "highlight": "下一期可以把企业级硬盘出口额同出货容量、单位容量价格分开对照，只有剔除**涨价和年末集中交付**的影响，才能看清新增需求有多少。",
+          "link": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=1",
+          "evidence": "https://m5.inews24.com/v/9994336"
+        },
+        {
+          "title": "纽约州 RAISE 法生效，前沿模型重大安全事件有 72 小时和 24 小时两种期限",
+          "description": "纽约州的 **RAISE 法**于当地 1 月 1 日生效。北京时间 1 月 1 日 19:10，路透社报道了州长霍楚尔当天说明的前沿模型开发者要承担的披露义务。普通用户遇到的每一次答错或服务中断，并不会自动触发这套报告制度。按纽约州《一般商业法》第 1420 条，模型失控导致人身伤害属于列明情形，模型在专门测试以外欺骗开发者、规避监控并显著增加灾难性风险，也可能落入定义。第 1422 条规定，适用的开发者确认发生重大安全事件，或已经掌握足以**合理相信事件发生**的事实后，须在 **72 小时**内向主管办公室报告。若发现事件带来迫在眉睫的死亡或严重身体伤害风险，向适当主管机关披露的期限缩短至 **24 小时**。初报之后发现新信息，可以提交修订报告。另一项义务发生在发布环节。按第 1421 条，部署新前沿模型或对现有模型作出重大修改的版本时，开发者须在部署之前或同时公布**透明度报告**，列明发布日期、支持的语言、输出形式和使用限制等。大型开发者另有额外要求。这里的适用对象有法定门槛，不能直接套用于所有调用模型接口的应用团队。",
+          "highlight": "对研发团队而言，最容易被忽视的是**何时已掌握足够事实**，把首次告警、人工确认和升级处理分开留痕，才能在事后解释当时的判断。",
+          "link": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+          "evidence": "https://fortune.com/article/hochul-raise-act-ai-safety-72-hours-openai-google-spacex/"
+        }
+      ]
+    },
+    "tools": {
+      "title": "AI 技能发掘",
+      "icon": "tools",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "title": "Skope 登上日榜第一，让编程助手先看设计参考再写页面",
+          "description": "同样一句“把首页做得更有阅读欲”，有人想到大幅插画，有人想到更宽的行距。北京时间 1 月 1 日 **16:01** 开启的 Product Hunt 美西元旦日榜上，**第 1 名 Skope** 给了设计师和前端工程师一套对齐审美的办法。它把网站、应用界面、交互动效和发布视频放进可以检索的参考库。按团队介绍，每个案例都经过**人工审核**，标出创作者，还能沿链接回到原作。拿改版一个新闻列表来说，先在站内找一张层级清楚的长文页面，再选一段展开卡片的动效，把喜欢的案例收藏起来。接着通过 **MCP** 连接 Claude Code、Codex 或 Cursor，请助手先比较两份参考的标题比例、留白和展开方式，再用自己的文字和组件做一个小样。过去要逐张截图、粘贴，再解释想借鉴哪一处，现在助手可以直接检索，也可以从收藏开始。官网支持**免注册免费浏览**，这项条件不能推及外部模型的调用费用。案例入库也不等于素材获得再用许可，正式上线前还要核对图片授权，用真实的中文长标题和手机窄屏试排。",
+          "highlight": "挑参考时可以附上一张反例，写清楚哪些元素会干扰阅读，让助手把偏好变成**能逐条验收的版式要求**，比单纯增加参考图更容易收敛。",
+          "link": "https://skope.fyi/",
+          "evidence": "https://www.producthunt.com/"
+        },
+        {
+          "title": "Metal 排名第三，在 Mac 上给并行编码任务各留一份工作目录",
+          "description": "一个助手在修搜索，另一个在改标签栏，两边同时保存同一份代码，最后很难追清哪次修改引发回归。北京时间 1 月 1 日 **16:01** 开启的 Product Hunt 美西元旦日榜上，**第 3 名 Metal** 把这个问题放进一款 Mac 桌面应用里处理。开发者可沿用已有的编程助手订阅，在同一个项目里开两个会话，分别指定助手、模型和权限，再用 **Git worktree** 为两个任务分开工作目录。先让修搜索的会话复现失败用例，另一个会话只处理界面。在窗口里查看终端输出、预览页面，最后按文件查看差异，分别决定哪些改动可以合并。比起在多个终端间切换，任务上下文和**代码差异**可以一起核对。官网提供的是 **Mac 测试版**，远程连接需账号已开通相应权限，才可通过 SSH 到代码所在的机器运行任务。定时提示还要求取得 Fleets 测试资格。独立目录隔开了文件改动，两个会话仍可能共用数据库、端口和模型额度，联调前要另行安排测试资源，合并后也要重跑整套检查。",
+          "highlight": "并行工作的瓶颈很容易转到审查环节，先挑两个互不依赖的小改动，记录从派发到**合并后测试通过**的总耗时，才能看出多开会话是否省时。",
+          "link": "https://metalcomputers.com/",
+          "evidence": "https://www.producthunt.com/"
+        },
+        {
+          "title": "Grumbo 排名第四，编程助手等你答复时把编辑器推回前台",
+          "description": "让编程助手改一段代码，顺手点开视频，回过神才发现它早就停在一道确认题上。北京时间 1 月 1 日 **16:01** 开启的 Product Hunt 美西元旦日榜中，**第 4 名 Grumbo** 专门处理这段容易漏掉的等待时间。它是一款 Mac 桌面提醒工具，产品页列出 Claude Code、Codex、Cursor、Copilot、Antigravity、OpenCode 和 Gemini CLI。装好后，可以先交给助手一项需要你确认选择的小任务，再切到浏览器看看演示中的三种情形。助手**完成任务或停下来提问**时，如果你正在刷 X、Reddit 或 YouTube，屏幕上的小怪物会把分心的窗口挪开，让编辑器回到前台。若你已经在工作应用里，它只短暂举牌，通话中则保持安静。普通桌面通知容易堆在屏幕角落，Grumbo 直接改变**窗口焦点**，适合经常错过提示的个人开发者。官网当前标价**一次付费 5 美元**，无需注册或订阅。它不会替你判断修改是否正确，若社交网站本来就是工作资料来源，先试试这种打断会不会妨碍阅读。",
+          "highlight": "把助手等待答复的分钟数和自己被误打断的次数一起记下来，只有**少等的时间**足以抵消重新进入工作状态的成本，这种提醒才值得常开。",
+          "link": "https://grumbo.vercel.app/",
+          "evidence": "https://www.producthunt.com/"
+        },
+        {
+          "title": "Kelvin 排名第六，AI 改完电路板后能在同一个窗口复查",
+          "description": "硬件团队让助手改电路板，费时间的环节往往是找出它到底改了哪段走线。北京时间 1 月 1 日 **16:01** 开启的 Product Hunt 美西元旦日榜中，**第 6 名 Kelvin** 把支持智能体的编辑器和人工看板放到一起。它用 Rust 编写，可直接打开 **KiCad** 的项目、原理图和电路板文件。先复制一份已经验证过的工程，在 Kelvin 打开副本，通过 **MCP** 把 Claude Code 或 Codex 接入当前窗口。可以先请助手检查现有设计，再限定它只改一处走线，重新运行规则检查并渲染结果，最后自己对照原图检查连接关系。与来回导出文件、粘贴报错相比，助手和工程师能围绕同一版设计讨论。北京时间 1 月 2 日 **07:50** 的源码提交还加入悬停走线后高亮同一网络铜箔的行为，便于跟踪连接，下载版是否包含这项变化要按版本核对。编辑器、命令行和 MCP 服务均免费，外部模型另计。官方仍将软件标为**早期测试版**，提醒可能崩溃，重要工程应先纳入版本管理，再回到原工具核验。",
+          "highlight": "让助手先读一块你已经熟悉的板子，检查它能否解释关键走线和约束，再考虑开放编辑权限，**规则检查通过**也不能代替实物验证。",
+          "link": "https://trykelvin.app/",
+          "evidence": "https://www.producthunt.com/"
+        }
+      ]
+    },
+    "github": {
+      "title": "GitHub 热门 AI 项目",
+      "icon": "github",
+      "color": "#8b5cf6",
+      "items": [
+        {
+          "title": "mattpocock/skills 日增 1051 星，写代码前先把需求问清楚",
+          "description": "北京时间 1 月 2 日 **04:03** 的榜单归档里，mattpocock/skills 仍在总榜第二。早报复查日榜时累计 **364804 星**，24 小时新增 **1051 星**。这个以 **Shell** 为主、采用 **MIT** 许可的仓库，把工程习惯拆成能独立调用的技能。接到含糊的改版要求时，可以让 **/grill-me** 逐个追问使用场景，再把确定的约束交给编程助手。Claude Code 和 Codex 用户可以装自动更新的插件，也可以把可编辑文件复制进项目，后者要手动维护。同一助手选一种即可，两种都装会出现重复条目。",
+          "highlight": "拿一张曾经返工的工单做对照，看看助手能否提前问出当时遗漏的条件，**提前消除的歧义**比它生成了多少页需求文档更值得记录。",
+          "link": "https://github.com/mattpocock/skills",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Firecrawl 日增 909 星，给智能体读网页有三种部署选择",
+          "description": "北京时间 1 月 2 日 **04:03**，Firecrawl 从上份归档的第六位升到第三位。复查时日榜显示累计 **228324 星**，24 小时新增 **909 星**。这个以 **TypeScript** 为主的项目能把网页正文整理为 Markdown。做知识库的团队可先用 **Local** 单个程序在本机读取公开文档，通过 MCP 交给助手，也可自行部署服务端。要同时发现未知网址，需留意官网把搜索列在云服务的额外能力中。主体采用 **AGPL-3.0**，SDK 等部分目录另有许可，使用时还得遵守来源网站的规则。",
+          "highlight": "选十篇含表格、脚注和代码的文档，逐项核对抓取结果，再决定是否接入检索系统，**表头和数据错位**往往比整页失败更难发现。",
+          "link": "https://github.com/firecrawl/firecrawl",
+          "evidence": "https://github.com/trending"
+        },
+        {
+          "title": "Shannon 日增 444 星，自动化安全评估的边界值得先看",
+          "description": "北京时间 1 月 2 日 **04:03** 的日榜归档中，Shannon 的当日增量从上份的 178 星变为 450 星。早报复查时累计 **56458 星**，24 小时新增 **444 星**。这个采用 **AGPL-3.0** 的 TypeScript 项目面向有明确授权的应用安全团队。它把源码分析和主动验证纳入同一份评估，区别于只列静态告警的检查。开源版的工作容器依赖 **Docker**，还需模型服务权限。由于验证可能改变应用状态，评估前应先确认书面授权、隔离环境、费用限制和数据恢复安排。",
+          "highlight": "评估这类工具时，应把**验证造成的副作用**也写进成本表，逐项复核授权范围、审计记录和环境复原情况，再判断报告能否用于交付。",
+          "link": "https://github.com/KeygraphHQ/shannon",
+          "evidence": "https://github.com/trending"
+        }
+      ]
+    }
+  }
+}
